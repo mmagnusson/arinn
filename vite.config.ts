@@ -23,7 +23,7 @@ export default defineConfig({
     rollupOptions: {
       output: {
         entryFileNames: 'app.js', chunkFileNames: '[name].js',
-        assetFileNames: a => /\.mp3$/.test(a.names?.[0] ?? '') ? 'audio/[name][extname]' : 'assets/[name][extname]',
+        assetFileNames: a => /\.mp3$/.test(a.names?.[0] ?? '') ? (/\/steinn\//.test(a.originalFileNames?.[0] ?? '') ? 'audio/man/[name][extname]' : 'audio/[name][extname]') : 'assets/[name][extname]',
       },
     },
   },

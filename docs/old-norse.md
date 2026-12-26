@@ -77,7 +77,7 @@ voice speaks it. Doing it well would take a scholar's recordings.
 
 | Kind | Made by | Used for |
 |---|---|---|
-| Practice | Computer voices trained on Icelandic speakers (`tools/voice`) | Tap a line or a word to learn it. Always labeled as a computer voice |
+| Practice | Two computer voices, a woman's and a man's, trained on Icelandic speakers (`tools/voice`) | Tap a line or a word to learn it. Always labeled as a computer voice |
 | Human | A fluent reader, one session | The rites themselves, and the final word on how anything sounds |
 
 Practice audio isn't checked by a fluent reader yet. Until it is, treat it as

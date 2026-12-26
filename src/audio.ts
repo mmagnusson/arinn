@@ -1,11 +1,12 @@
 import { useSyncExternalStore } from 'react'
-import { get } from './store.ts'
+import { get, type Voice } from './store.ts'
 
-const files = import.meta.glob(['../content/audio/practice/**/*.mp3', '!**/steinn-*'], { eager: true, query: '?url', import: 'default' }) as Record<string, string>
+const files = import.meta.glob('../content/audio/practice/**/*.mp3', { eager: true, query: '?url', import: 'default' }) as Record<string, string>
 const urlOf = (k: string) => files[`../content/audio/practice/${k}.mp3`]
 /** One recording: a base name with -n and -s versions, or a single file that is slowed down for slow speed. */
-export type Clip = { files: string[]; pair: boolean; cues?: { n: number[][]; s: number[][] } }
-export const has = (k: string) => !!urlOf(k)
+export type Clip = { files: string[]; pair: boolean; cues?: Record<Voice, { n: number[][]; s: number[][] }> }
+/** File names are the woman's. The man's recordings have the same names in their own folder. */
+const inVoice = (k: string) => get().voice === 'man' ? (k.startsWith('salka-') ? k.replace('salka-', 'steinn-') : 'steinn/' + k) : k
 
 let S: { id: string; line: number; state: 'play' | 'load' | 'fail' } | null = null
 const subs = new Set<() => void>()
@@ -16,7 +17,7 @@ const A = new Audio()
 const cache = new Map<string, Promise<string>>()
 // One build puts the recordings in a few packs, for hosts that limit how many files a page can have.
 const PACK = import.meta.env.MODE === 'pack', packs = new Map<string, Promise<Record<string, string>>>()
-const packOf = (k: string) => { const m = k.match(/^verses\/day(\d+)-([ns])$/); return m ? `verses-${Math.floor((+m[1] - 1) / 10)}-${m[2]}` : k.startsWith('names/') ? 'names' : k.startsWith('w-') ? 'words' : 'lines' }
+const packOf = (key: string) => { const man = key.startsWith('steinn'), k = key.replace('steinn/', ''), p = man ? 'man-' : '', m = k.match(/^verses\/day(\d+)-([ns])$/); return p + (m ? `verses-${Math.floor((+m[1] - 1) / 10)}-${m[2]}` : k.startsWith('names/') ? 'names' : k.startsWith('w-') ? 'words' : 'lines') }
 const fromPack = (k: string) => {
   const n = packOf(k); let p = packs.get(n)
   if (!p) { p = fetch(`./packs/${n}.json`).then(r => { if (!r.ok) throw new Error(n); return r.json() }); p.catch(() => packs.delete(n)); packs.set(n, p) }
@@ -30,7 +31,7 @@ const load = (k: string) => {
   }
   return p
 }
-const name = (c: Clip, i: number, slow: boolean) => c.files[i] + (c.pair ? (slow ? '-s' : '-n') : '')
+const name = (c: Clip, i: number, slow: boolean) => inVoice(c.files[i]) + (c.pair ? (slow ? '-s' : '-n') : '')
 export const warm = (c?: Clip) => { if (c) c.files.forEach((_, i) => { load(name(c, i, get().slow)).catch(() => {}) }) }
 
 let run = 0, blessed = false, timer = 0
@@ -49,7 +50,7 @@ export async function play(id: string, c: Clip, line: number | null = null) {
     for (const i of list) {
       const u = await load(name(c, i, slow)); if (me !== run) return
       A.src = u; A.playbackRate = slow && !c.pair ? 0.7 : 1
-      const q = c.cues?.[slow ? 's' : 'n'], from = q && line !== null ? Math.max(0, q[line][0] - 0.03) : 0
+      const q = c.cues?.[get().voice][slow ? 's' : 'n'], from = q && line !== null ? Math.max(0, q[line][0] - 0.03) : 0
       const end = q && line !== null ? q[line][1] + 0.12 : Infinity
       if (A.readyState < 1) await new Promise(r => A.addEventListener('loadedmetadata', r, { once: true }))
       if (me !== run) return

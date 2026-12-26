@@ -2,14 +2,14 @@ import { useMemo, useState } from 'react'
 import { play } from './audio.ts'
 import { nameClip, phrases, riteVerse, runes, words, type Verse } from './content.ts'
 import { get, set, useStore } from './store.ts'
-import { go, LangSwitch, Lines, Play, Screen, Seg, SpeedSwitch } from './ui.tsx'
+import { go, LangSwitch, Lines, Play, Screen, Seg, SpeedSwitch, VoiceSwitch } from './ui.tsx'
 
 let tab: 'hear' | 'heart' | 'drill' | 'runes' = 'hear'
 export function NorseScreen() {
   const [t, setT] = useState(tab), s = useStore(); tab = t
   return <Screen title="Old Norse" on="Norrœna"><div className="pad">
     <Seg label="Section" value={t} onPick={setT} opts={[['hear', 'Hear'], ['heart', 'By heart'], ['drill', 'Practice'], ['runes', 'Runes']]} />
-    {t === 'hear' && <><p className="lead">Nine lines for the hearth. Every one comes from a medieval source.</p><SpeedSwitch />
+    {t === 'hear' && <><p className="lead">Nine lines for the hearth. Every one comes from a medieval source.</p><SpeedSwitch /><VoiceSwitch />
       <ol className="ph">{phrases.map(p => <li key={p.id}><button type="button" className="t" onClick={() => go('phrase-' + p.id)}><b lang="non">{p.old_norse}</b><span>{p.english}</span><small>{p.use}{s.known.includes(p.id) ? '. You know this one' : ''}</small></button><Play id={p.id} clip={p.verse.clip!} label={p.old_norse} /></li>)}</ol>
       <h2>How to say hail</h2><p>The word changes with what you’re greeting.</p>
       <dl className="hail">{[['heill', 'dagr', 'one man, or a masculine word'], ['heil', 'nótt', 'one woman, or a feminine word'], ['heilir', 'æsir', 'several men, or the gods'], ['heilar', 'ásynjur', 'several women']].map(([a, b, c]) => <div key={a}><dt lang="non"><b>{a}</b> {b}</dt><dd>{c}</dd></div>)}</dl></>}
@@ -23,7 +23,7 @@ export function PhraseScreen({ id }: { id: string }) {
   const s = useStore(), i = Math.max(0, phrases.findIndex(p => p.id === id)), p = phrases[i], k = s.known.includes(p.id)
   return <Screen title={`Line ${i + 1} of nine`} up="norse"><div className="pad">
     <div className="card green"><div className="v"><Lines v={p.verse} id={p.id} big /><Play id={p.id} clip={p.verse.clip!} label={p.old_norse} /></div><p className="src">{p.verse.title}</p></div>
-    <p className="lead">{p.use}.</p><SpeedSwitch /><h2>Word by word</h2><Words lines={p.verse.on} />
+    <p className="lead">{p.use}.</p><SpeedSwitch /><VoiceSwitch /><h2>Word by word</h2><Words lines={p.verse.on} />
     <button type="button" className={'main' + (k ? ' off' : '')} onClick={() => set({ known: k ? get().known.filter(x => x !== p.id) : [...get().known, p.id] })}><span>{k ? 'I’m still learning this' : 'I know this one'}</span></button>
     <div className="pn"><button type="button" disabled={i === 0} onClick={() => go('phrase-' + phrases[i - 1].id)}>Line before</button><span /><button type="button" disabled={i === 8} onClick={() => go('phrase-' + phrases[i + 1].id)}>Line after</button></div>
   </div></Screen>
@@ -41,7 +41,7 @@ function Heart() {
     <p>{T[lv]}</p>
     <div className="card green">{lv === 0 ? <div className="v"><Lines v={v} id={'h-' + k} big /><Play id={'h-' + k} clip={v.clip!} label={v.title} /></div>
       : <div className="lines big">{v.on.map((l, i) => <button type="button" className={peek === i ? 'ln cur' : 'ln'} key={i} onClick={() => { setPeek(i); play('h-' + k, v.clip!, i) }}><span className="on" lang="non">{peek === i ? l : fade(l, lv, i) || '\u00a0'}</span>{lv === 3 && <span className="en">{v.en[i]}</span>}</button>)}</div>}<p className="src">{v.title}</p></div>
-    {lv === 0 && <><div className="sw"><LangSwitch /><SpeedSwitch /></div><h2>Word by word</h2><Words lines={v.on} /></>}
+    {lv === 0 && <><div className="sw"><LangSwitch /><SpeedSwitch /><VoiceSwitch /></div><h2>Word by word</h2><Words lines={v.on} /></>}
     {lv < 3 && <button type="button" className="main" onClick={() => { setLv(lv + 1); setPeek(-1) }}><span>Hide a little more</span></button>}</>
 }
 

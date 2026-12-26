@@ -3,7 +3,7 @@ import { hearth } from './content.ts'
 import { addDays } from './feasts.ts'
 import { ReckPick } from './feasts-screen.tsx'
 import { backup, get, now, restore, set, storage, today, uid, useStore, wipe } from './store.ts'
-import { copy, go, LangSwitch, Screen, Seg, Sheet, SpeedSwitch } from './ui.tsx'
+import { copy, go, LangSwitch, Screen, Seg, Sheet, SpeedSwitch, VoiceSwitch } from './ui.tsx'
 import { upcoming } from './feasts.ts'
 
 const loc = (d: Date) => { const p = (n: number) => String(n).padStart(2, '0'); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}` }
@@ -11,7 +11,7 @@ export function SettingsScreen() {
   const s = useStore(), [paste, setPaste] = useState(''), [msg, setMsg] = useState(''), [sure, setSure] = useState(false)
   const f = upcoming(addDays(today(), 1), s.reck, s.weekend, s.own)[0]
   return <Screen title="Settings" up="today"><div className="pad">
-    <h2>Reading</h2><LangSwitch /><SpeedSwitch /><Seg label="Text size" value={s.size} onPick={v => set({ size: v })} opts={[[0, 'Normal'], [1, 'Large'], [2, 'Larger']]} />
+    <h2>Reading</h2><LangSwitch /><SpeedSwitch /><VoiceSwitch /><Seg label="Text size" value={s.size} onPick={v => set({ size: v })} opts={[[0, 'Normal'], [1, 'Large'], [2, 'Larger']]} />
     <h2>Words you say when you give</h2><p className="fine">Used in the evening rite and the blót. Make them your household’s.</p>
     <textarea id="offer" className="ta" rows={3} aria-label="Offering words" value={s.offering || hearth.offering.join('\n')} onChange={e => set({ offering: e.target.value })} />{s.offering && <button type="button" className="lk" onClick={() => set({ offering: '' })}>Use the original words</button>}
     <h2>How you count the year</h2><ReckPick />
@@ -25,7 +25,7 @@ export function SettingsScreen() {
     <button type="button" className="line" disabled={!paste.trim()} onClick={() => { const ok = restore(paste.trim()); setMsg(ok ? 'Restored.' : 'That doesn’t look like a copy from this app.'); if (ok) setPaste('') }}>Restore</button>{msg && <p role="status">{msg}</p>}
     {sure ? <p className="undo">Erase everything, including your roll of names? This can’t be undone. <button type="button" className="line red" onClick={() => { wipe(); go('today') }}>Erase it all</button> <button type="button" className="line" onClick={() => setSure(false)}>Keep it</button></p> : <button type="button" className="line red" onClick={() => setSure(true)}>Erase everything</button>}
     <h2>About this version</h2><p>Arinn is Old Norse for hearth. This is a first test version. The verses, notes, answers and rites are drafts, and no fluent reader has checked the Old Norse or the voices.</p>
-    <p className="fine">Old Norse: Guðni Jónsson, from Heimskringla.no, and Hildebrand and Gering. English: Henry Adams Bellows, 1923, and Arinn’s own plain drafts. Voices: Piper’s Icelandic voice, trained on the Talrómur recordings from Reykjavík University (CC BY 4.0). Fonts: EB Garamond, Archivo and Noto Sans Runic (Open Font License).</p>
+    <p className="fine">Old Norse: Guðni Jónsson, from Heimskringla.no, and Hildebrand and Gering. English: Henry Adams Bellows, 1923, and Arinn’s own plain drafts. Voices: Piper’s Icelandic voices Salka and Steinn, trained on the Talrómur recordings from Reykjavík University (CC BY 4.0). Fonts: EB Garamond, Archivo and Noto Sans Runic (Open Font License).</p>
   </div></Screen>
 }
 

@@ -7,6 +7,8 @@ connection and no per-use fee.
 - Lines: `<voice>-<line>-n.mp3` (normal) and `-s.mp3` (slow). Line ids are in
   `lines.py`.
 - Single words: `w-<word>.mp3`, looked up in `content/audio/words.json`.
+- Two voices: `salka` (a woman) and `steinn` (a man). His verses, names and words
+  sit in `practice/steinn/` under the same names. Record both when a text changes.
 
 ## Run it
 
@@ -17,6 +19,8 @@ connection and no per-use fee.
 3. `python build.py` for the phrases, prayer and words
 4. `python verses_audio.py` for the daily verses. It also writes
    `content/audio/verse-cues.json`, the start and end of each line in seconds
+5. `python names.py` for the powers, runes, feasts and weekdays
+6. Steps 4 and 5 again with `steinn` after the script name, for the man's voice
 
 ## How the text is prepared
 

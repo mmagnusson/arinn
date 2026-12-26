@@ -29,7 +29,7 @@ A first test version of every screen was built on 2026-12-26, early and on Mike'
 critique it while Phase 0 runs. Ticked means built, not approved: all the writing is still a draft.
 
 - [x] Every text in Old Norse and English, with a switch: Old Norse, both, English
-- [x] Practice audio for the nine phrases, the prayer and Hávamál 76
+- [x] Practice audio in a woman's and a man's voice for the nine phrases, the rites, all daily verses, names and words
 - [ ] Tap any line or word to hear it, at normal or slow speed (done for the rites, the nine phrases and the daily verses; most full-poem stanzas have no recording)
 - [ ] Human recordings of the rite and the nine hearth phrases
 - [x] Daily rite, morning and evening

@@ -1,5 +1,6 @@
 from gen import *
-import subprocess,shutil,unicodedata
+import subprocess,shutil,unicodedata,sys
+WHO='steinn' if 'steinn' in sys.argv[1:] else 'salka'; SUB='steinn/' if WHO=='steinn' else ''  # his files sit in practice/steinn/
 src=json.load; R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../content/')
 ST={}
 for f in os.listdir(R+'stanzas'):
@@ -15,7 +16,7 @@ def phon(t):
     for a,b in OV: x=x.replace(a,b)
     return unicodedata.normalize('NFC',re.sub('ər','r',x))
 if __name__=='__main__':
-    O=R+'audio/practice/verses/'; os.makedirs(O,exist_ok=True); cf=R+'audio/verse-cues.json'; cues=json.load(open(cf)) if os.path.exists(cf) else {}; v=V('salka'); log=[]
+    O=R+'audio/practice/'+SUB+'verses/'; os.makedirs(O,exist_ok=True); cf=R+'audio/verse-cues'+('-steinn' if SUB else '')+'.json'; cues=json.load(open(cf)) if os.path.exists(cf) else {}; v=V(WHO); log=[]
     for d in D:  # makes only what's missing: delete an MP3 to redo it
         if all(f"day{d['day']:02d}-{t}" in cues and os.path.exists(O+f"day{d['day']:02d}-{t}.mp3") for t in 'ns'): continue
         s=ST[d['stanza']]; a,b=d['card_lines']

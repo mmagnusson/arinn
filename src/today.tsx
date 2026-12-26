@@ -5,7 +5,7 @@ import { moonAge, moonName } from './astro.ts'
 import { dailyVerse, feasts, nameClip, nights, phrase, weekdays } from './content.ts'
 import { addDays, day, daysBetween, upcoming } from './feasts.ts'
 import { get, isEvening, logDay, now, set, today, useStore } from './store.ts'
-import { go, LangSwitch, Lines, Play, Screen, SpeedSwitch, Tools } from './ui.tsx'
+import { go, LangSwitch, Lines, Play, Screen, SpeedSwitch, Tools, VoiceSwitch } from './ui.tsx'
 
 export const inDays = (n: number) => n === 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`
 export function Today() {
@@ -15,7 +15,7 @@ export function Today() {
   const [w, means] = weekdays[d.getDay()], kept = eve ? log.e : log.m, [open, setOpen] = useState(false)
   const kin = s.kin.filter(k => k.md === t.slice(5)), last30 = Array.from({ length: 30 }, (_, i) => addDays(t, i - 29))
   const n30 = last30.filter(x => s.days[x]?.m || s.days[x]?.e).length, wc = nameClip(w.toLowerCase())
-  useEffect(() => { warm(v.clip) }, [v.key, s.slow])
+  useEffect(() => { warm(v.clip) }, [v.key, s.slow, s.voice])
   const night = s.path.length < 9 ? nights.find(n => !s.path.includes(n.night)) : undefined
   return <Screen className="today">
     <section className="hero" data-dark={['dusk', 'night'].includes(hourOf(d.getHours())) || undefined}>
@@ -45,7 +45,7 @@ export function Today() {
         {off === 0 && (log.deed ? <p className="mine">Yours: “{log.deed}” {log.done === 'yes' ? 'Done.' : ''} <button type="button" className="lk" onClick={() => logDay({ deed: '', done: undefined })}>Clear</button></p>
           : <button type="button" className="line" onClick={() => logDay({ deed: v.deed })}>I’ll do this one</button>)}
         {off === 0 && log.deed && log.done !== 'yes' && <button type="button" className="line" onClick={() => logDay({ done: 'yes' })}>It’s done</button>}</div>
-      <div className="sw"><LangSwitch /><SpeedSwitch /></div>
+      <div className="sw"><LangSwitch /><SpeedSwitch /><VoiceSwitch /></div>
       <button type="button" className="lk" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? 'Hide' : 'Show'} the 1923 Bellows translation</button>
       {open && <p className="bel">{v.more!.english.bellows.map((x, i) => <span key={i}>{x}</span>)}</p>}
       <button type="button" className="lk" onClick={() => go(`poem-${v.poem}.${v.n}`)}>Read it in the full poem</button>

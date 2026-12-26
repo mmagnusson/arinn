@@ -1,5 +1,5 @@
 import { useEffect, useRef, type ReactNode } from 'react'
-import { play, usePlaying, type Clip } from './audio.ts'
+import { play, stop, usePlaying, type Clip } from './audio.ts'
 import type { Claim, Label, Verse } from './content.ts'
 import { icons } from './art.tsx'
 import { set, useStore } from './store.ts'
@@ -32,7 +32,8 @@ export function Lines({ v, id, big }: { v: Verse; id: string; big?: boolean }) {
   })}</div>
 }
 export const LangSwitch = () => { const { lang } = useStore(); return <Seg label="Language" value={lang} onPick={l => set({ lang: l })} opts={[[0, 'Old Norse'], [1, 'Both'], [2, 'English']]} /> }
-export const SpeedSwitch = () => { const { slow } = useStore(); return <Seg label="Speed" value={slow} onPick={v => set({ slow: v })} opts={[[false, 'Normal'], [true, 'Slow']]} /> }
+export const VoiceSwitch = () => { const { voice } = useStore(); return <Seg label="Voice" value={voice} onPick={v => { stop(); set({ voice: v }) }} opts={[['woman', 'Woman’s voice'], ['man', 'Man’s voice']]} /> }
+export const SpeedSwitch = () => { const { slow } = useStore(); return <Seg label="Speed" value={slow} onPick={v => { stop(); set({ slow: v }) }} opts={[[false, 'Normal'], [true, 'Slow']]} /> }
 export function Seg<T extends string | number | boolean>({ label, value, opts, onPick }: { label: string; value: T; opts: [T, string][]; onPick: (v: T) => void }) {
   return <div className="seg" role="group" aria-label={label}>{opts.map(([v, t]) => <button type="button" key={String(v)} aria-pressed={v === value} onClick={() => onPick(v)}>{t}</button>)}</div>
 }

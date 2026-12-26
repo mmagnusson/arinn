@@ -1,5 +1,6 @@
 import type { Clip } from './audio.ts'
 import cues from '../content/audio/verse-cues.json'
+import cuesMan from '../content/audio/verse-cues-steinn.json'
 import wordFiles from '../content/audio/words.json'
 import nameFiles from '../content/audio/names.json'
 import d1 from '../content/daily/first-thirty.json'
@@ -27,7 +28,7 @@ const mods = import.meta.glob('../content/stanzas/*.json', { eager: true, import
 const stanzas = new Map<string, { s: Stanza; poem: string; slug: string }>()
 for (const [f, m] of Object.entries(mods)) for (const s of m.stanzas) stanzas.set(s.id, { s, poem: m.poem, slug: f.split('/').pop()!.replace('.json', '') })
 
-const Q = cues as Record<string, number[][]>
+const Q = cues as Record<string, number[][]>, QM = cuesMan as Record<string, number[][]>
 export const daily = [...d1.days, ...d2.days, ...d3.days].sort((a, b) => a.day - b.day)
 const pad = (n: number) => String(n).padStart(2, '0')
 const rite: Record<string, string> = { 'sigrdrifumal-hail-day': 'd', 'sigrdrifumal-hail-gods': 'g', 'havamal-cattle-die': 'h' }
@@ -37,7 +38,7 @@ export function dailyVerse(i: number): Verse & { theme: string; context: string;
   return {
     key: k, day: d.day, theme: d.theme, context: d.context, deed: d.deed, title: `${x.poem} ${x.s.numbering.jonsson}`, poem: x.slug, n: x.s.numbering.jonsson,
     on: x.s.old_norse.slice(a - 1, b), en: x.s.english.plain.slice(a - 1, b), more: x.s,
-    clip: { files: [`verses/${k}`], pair: true, cues: { n: Q[k + '-n'], s: Q[k + '-s'] } },
+    clip: { files: [`verses/${k}`], pair: true, cues: { woman: { n: Q[k + '-n'], s: Q[k + '-s'] }, man: { n: QM[k + '-n'], s: QM[k + '-s'] } } },
   }
 }
 export function riteVerse(id: string): Verse {
