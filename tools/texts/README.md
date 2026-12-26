@@ -12,4 +12,6 @@ Editions number stanzas differently, so each one is paired with Bellows by compa
 `FORCE` holds the pairs set by hand. Where Jónsson's file has no matching stanza (Hávamál's spell list, for
 one), the stanza uses Hildebrand and Gering's text and is marked `"hg": 1`.
 
-Nobody has read all the pairs yet. Two stanzas in Rígsþula and one in Völuspá have no English partner.
+`audit.py` measures every pair against the Old Norse text Bellows' numbering belongs to. On 2026-12-26 it flagged
+157 of 846 stanzas and Claude read each one. The fixes are in `SPLIT`, `INSIDE`, `STRAY`, `WHOLE` and `WHO` in
+`poems.py`, and are listed in `docs/poem-pairs.md`. Völuspá 34 is the only stanza with no English partner.

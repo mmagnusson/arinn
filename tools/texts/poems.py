@@ -8,6 +8,51 @@ AB={'h':'Odin\'s advice on guests, friends, drink, love and fame, then the runes
 FORCE={('h',80):79,('h',134):134,('h',137):137,('j',4):4}
 mac=lambda t:unicodedata.normalize('NFC',unicodedata.normalize('NFD',t).replace('\u0304','\u0301'))
 tok=lambda L:set(nz(L).split())
+# Pairs set by hand, 2026-12-26, after reading every stanza that didn't match cleanly.
+# {poem: {our stanza: ([(Bellows stanza, first line, last line), ...], label, note)}}. Lines count from 1; None = to the end.
+A=(1,None)
+SPLIT={
+ 'voluspa':{46:([(46,*A)],None,"Bellows trades the last line here with the one about Mim's head in the next stanza."),47:([(47,*A)],None,"Bellows' third line belongs with the stanza before, and that stanza's last line belongs here."),
+   54:([(58,*A)],'58, the same refrain',None),56:([(55,*A),(56,*A)],'55–56',None)},
+ 'vafthrudnismal':{40:([(40,*A)],None,None)},
+ 'sigrdrifumal':{7:([(7,1,4)],None,None),8:([(7,5,None)],None,None)},
+ 'fafnismal':{3:([(3,*A)],None,"Bellows' last two lines aren't in this Old Norse text."),18:([(18,*A)],None,"Bellows' last two lines aren't in this Old Norse text.")},
+ 'skirnismal':{30:([(30,1,2),(35,3,None),(30,3,None)],'30 and 35',None),35:([(35,1,2),(36,*A)],'35–36',None)},
+ 'hymiskvida':{17:([(17,*A),(18,1,2)],'17–18',None),18:([(18,3,None),(19,1,2)],'18–19',None),19:([(19,3,None),(20,*A)],'19–20',None),26:([(27,*A)],None,"Bellows' last line belongs with the next stanza.")},
+ 'thrymskvida':{4:([(4,1,2)],None,None),5:([(4,3,None)],None,None)},
+ 'rigsthula':{14:([(14,1,3),(15,1,1)],'14–15',None),15:([(15,2,None)],None,None),16:([(16,*A),(14,4,4)],'16 and 14',None),26:([(26,1,3)],None,None),27:([(26,4,4),(27,1,2)],'26–27',None),28:([(27,3,None),(28,1,2)],'27–28',None),29:([(28,3,None)],None,None),
+   33:([(32,*A),(33,*A)],'32–33',"Two of Bellows' lines about the bed aren't in this Old Norse text."),46:([(47,1,2)],None,None),47:([(47,3,None),(48,*A)],'47–48',None)},
+ 'hyndluljod':{22:([(22,1,2)],None,None),25:([(22,3,None),(25,*A)],'22 and 25',None)},
+ 'hamdismal':{13:([(14,*A),(15,*A)],'14–15',None),26:([(27,1,2)],None,None),27:([(27,3,None)],None,None)}}
+# Hildebrand and Gering stanzas that turned out to be inside a longer stanza of ours
+INSIDE={'voluspa':[55],'vafthrudnismal':[40],'skirnismal':[35],'hymiskvida':[18],'rigsthula':[32],'hamdismal':[14]}
+# loose half-stanzas at the end of the source file that repeat lines from stanzas 23 and 29
+STRAY={'rigsthula':[49,50]}
+# the digital Bellows drops the second speaker's lines in these four, so take them whole from the other copy
+WHOLE={'sigrdrifumal':[1],'hymiskvida':[6],'thrymskvida':[6],'baldrs-draumar':[13]}
+WHO={('lokasenna',53):'Sif',('lokasenna',54):'Loki',('lokasenna',57):'Þórr',('skirnismal',10):'Skírnir',('hamdismal',27):'Sörli'}
+def mend(sl,out,S,Jx):
+    full={int(re.sub(r'\D','',k)):v for k,v in Jx.items() if re.sub(r'\D','',k or '')}
+    for i in range(len(out)-1,-1,-1):
+        s=out[i]
+        if s.get('hg') and s['b'] in INSIDE.get(sl,[]): del out[i]
+        elif s['n'] in STRAY.get(sl,[]):
+            rest=nz(sum((x['on'] for x in out if x is not s),[])); assert all(nz([l]) in rest for l in s['on']),s; del out[i]
+    for s in out:
+        if s.get('b') in WHOLE.get(sl,[]) and not s.get('hg'): s['en']=[x.replace("'","’") for x in full[s['b']]['translation']]
+        f=SPLIT.get(sl,{}).get(s['n'])
+        if f:
+            pr,lab,note=f; s['en']=sum((S[b][i-1:j] for b,i,j in pr),[]); s['b']=pr[0][0]; s.pop('bs',None)
+            if lab: s['bs']=lab
+            if note: s['note']=note
+        # stage directions left at the end of a stanza
+        while re.match(r'(þá gekk Sif|Hann tók við|Þá kom Þórr|Skírnir mælti|Sörli Kvað|Þetta eru)',s['on'][-1]): s['on'].pop()
+        if (sl,s['n']) in WHO: s['who']=WHO[(sl,s['n'])]
+    seen={}
+    for s in out:  # the same English twice is only right where the Old Norse repeats too, as in a refrain
+        t=' '.join(s.get('en',[]))
+        if t in seen: assert difflib.SequenceMatcher(None,nz(s['on']),nz(seen[t]['on'])).ratio()>.6,(sl,s['n'],seen[t]['n'])
+        if t: seen[t]=s
 rep=[]
 for p,sl in SL.items():
     on,S,J=D[p]; J={int(re.sub(r'\D','',k)):v.get('original',[]) for k,v in J.items() if re.sub(r'\D','',k or '')}
@@ -61,5 +106,6 @@ for p,sl in SL.items():
         out.insert(after+1,{'n':None,'hg':1,'on':[mac(x) for x in J[k]],'b':k,'en':S[k]})
     print(sl,len(out),'extra',miss,'low',[(s['n'],s.get('b'),s['_']) for s in out if s.get('_',1)<.6])
     for s in out: s.pop('_',None)
+    mend(sl,out,S,D[p][2])
     json.dump({'id':sl,'title':PO[p][0],'english':EN[p],'about':AB[p],'stanzas':out},open(O+sl+'.json','w'),ensure_ascii=False,separators=(',',':'))
 print('unpaired',rep)

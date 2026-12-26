@@ -8,7 +8,7 @@ progress: 0/6
 progress_unit: steps
 next: Try the test app and send back notes (pencil on each screen), then review the 90 verses
 blocked_on:
-resume: Test app is live for Mike and its citations were checked (docs/source-check.md); next for Claude is the poem pairings, then Mike's app notes and his answers on the 90 verses.
+resume: Test app is live for Mike; its citations (docs/source-check.md) and poem pairs (docs/poem-pairs.md) were checked. Next for Claude is home-screen hosting if Mike says yes, then his app notes and his answers on the 90 verses.
 details: docs/decisions.md
 cadence: weekly
 url:

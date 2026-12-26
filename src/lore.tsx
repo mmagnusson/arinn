@@ -51,8 +51,8 @@ export function PoemScreen({ id, at }: { id: string; at?: string }) {
         <header><b>{z.n ?? `Bellows ${z.b}`}</b>{z.who && <span>{z.who} speaks</span>}<i>{v && <Play small id={'z' + v.key} clip={v.clip!} label={`${p.title} ${z.n}`} />}<button type="button" className={'ib st' + (on ? ' on' : '')} aria-pressed={on} aria-label={`Save stanza ${num(z)}`} onClick={() => set({ saved: on ? get().saved.filter(x => x !== k) : [...get().saved, k] })}>{icons.star}</button></i></header>
         {(s.lang !== 2 || !z.en) && <p className="on" lang="non">{z.on.map((l, y) => <span key={y}>{l}</span>)}</p>}
         {s.lang !== 0 && (z.en ? <p className="en">{z.en.map((l, y) => <span key={y}>{l}</span>)}</p> : <p className="fine">Bellows has no matching stanza here.</p>)}
-        <small>{z.hg ? 'Old Norse from Hildebrand and Gering, in their older spelling. ' : ''}{z.en && (z.bs || (z.n && z.b !== z.n)) ? `Bellows ${z.bs ?? z.b}` : ''}</small></section> })}
-      <p className="fine">Old Norse: Guðni Jónsson’s edition, from Heimskringla.no. English: Bellows, 1923. The pairing was done by computer, so a few stanzas may sit beside the wrong neighbor. Leave a note if you see one.</p></>}
+        <small>{z.hg ? 'Old Norse from Hildebrand and Gering, in their older spelling. ' : ''}{z.en && (z.bs || (z.n && z.b !== z.n)) ? `Bellows ${z.bs ?? z.b}. ` : ''}{z.note?.replace(/'/g, '’')}</small></section> })}
+      <p className="fine">Old Norse: Guðni Jónsson’s edition, from Heimskringla.no. English: Bellows, 1923. The two editions divide some stanzas differently, so a Bellows number is shown where it isn’t the same. A computer paired them, and Claude read through every pair that didn’t clearly match.</p></>}
   </div></Screen>
 }
 export function PowerScreen({ id }: { id: string }) {

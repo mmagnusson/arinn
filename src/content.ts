@@ -69,7 +69,7 @@ export const blot = blotJ
 
 export const weekdays = [['Sunnudagr', 'the sun’s day'], ['Mánadagr', 'the moon’s day'], ['Týsdagr', 'Tyr’s day'], ['Óðinsdagr', 'Odin’s day'], ['Þórsdagr', 'Thor’s day'], ['Frjádagr', 'Frigg’s day'], ['Laugardagr', 'washing day']]
 
-export type PoemStanza = { n: number | null; hg?: 1; who?: string; on: string[]; b?: number; bs?: string; en?: string[] }
+export type PoemStanza = { n: number | null; hg?: 1; who?: string; on: string[]; b?: number; bs?: string; note?: string; en?: string[] }
 export type Poem = { id: string; title: string; english: string; about: string; stanzas: PoemStanza[] }
 export const poemList = ['havamal', 'voluspa', 'grimnismal', 'vafthrudnismal', 'sigrdrifumal', 'thrymskvida', 'skirnismal', 'lokasenna', 'hymiskvida', 'harbardsljod', 'alvissmal', 'rigsthula', 'baldrs-draumar', 'hyndluljod', 'fafnismal', 'hamdismal']
 const loaders = import.meta.glob('../content/poems/*.json', { import: 'default' }) as Record<string, () => Promise<Poem>>
