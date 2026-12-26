@@ -30,7 +30,7 @@ React, Vite and TypeScript, installable, fully offline, no account.
 - [ ] Tap any line or word to hear it, at normal or slow speed
 - [ ] Human recordings of the rite and the nine hearth phrases
 - [ ] Daily rite, morning and evening
-- [ ] Verse of the day with context (90 to start; 60 drafted, waiting for Mike's review)
+- [ ] Verse of the day with context (90 to start; 90 drafted, waiting for Mike's review)
 - [ ] Feast calendar with a choice of reckoning
 - [ ] Lore reader and search
 - [ ] Blót builder

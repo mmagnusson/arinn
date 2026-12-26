@@ -27,6 +27,49 @@
   },
   "stanzas": [
     {
+      "id": "havamal-2",
+      "numbering": {
+        "jonsson": 2,
+        "bellows": 2
+      },
+      "old_norse": [
+        "Gefendr heilir!",
+        "Gestr er inn kominn,",
+        "hvar skal sitja sjá?",
+        "Mjök er bráðr,",
+        "sá er á bröndum skal",
+        "síns of freista frama."
+      ],
+      "old_norse_gering": [
+        "Gefendr heilir! gestr's inn kominn;",
+        "hvar skal sitja sjá?",
+        "mjǫk es bráþr sás á brǫndum skal",
+        "síns of freista frama."
+      ],
+      "english": {
+        "plain": [
+          "Hail to the givers!",
+          "A guest has come in.",
+          "Where shall he sit?",
+          "He is in a great hurry,",
+          "the one who must, by the fire,",
+          "try his luck."
+        ],
+        "bellows": [
+          "Hail to the giver! a guest has come;",
+          "Where shall the stranger sit?",
+          "Swift shall he be who with swords shall try",
+          "The proof of his might to make."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "hospitality",
+      "checked": true
+    },
+    {
       "id": "havamal-3",
       "numbering": {
         "jonsson": 3,
@@ -206,6 +249,49 @@
         "daily"
       ],
       "theme": "hospitality",
+      "checked": true
+    },
+    {
+      "id": "havamal-9",
+      "numbering": {
+        "jonsson": 9,
+        "bellows": 9
+      },
+      "old_norse": [
+        "Sá er sæll,",
+        "er sjalfr of á",
+        "lof ok vit, meðan lifir;",
+        "því at ill ráð",
+        "hefr maðr oft þegit",
+        "annars brjóstum ór."
+      ],
+      "old_norse_gering": [
+        "[Sá es sæll es sjalfr of á",
+        "lof ok vit meþan lifir,",
+        "þvít ill rǫ́þ hefr maþr opt þegit",
+        "annars brjóstum ór.]"
+      ],
+      "english": {
+        "plain": [
+          "Happy is he",
+          "who has in himself",
+          "praise and good sense while he lives;",
+          "for bad advice",
+          "has often been taken",
+          "from another man's heart."
+        ],
+        "bellows": [
+          "Happy the man who has while he lives",
+          "Wisdom and praise as well,",
+          "For evil counsel a man full oft",
+          "Has from another’s heart."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "wisdom",
       "checked": true
     },
     {
@@ -550,6 +636,49 @@
         "daily"
       ],
       "theme": "moderation",
+      "checked": true
+    },
+    {
+      "id": "havamal-30",
+      "numbering": {
+        "jonsson": 30,
+        "bellows": 30
+      },
+      "old_norse": [
+        "At augabragði",
+        "skal-a maðr annan hafa,",
+        "þótt til kynnis komi;",
+        "margr þá fróðr þykkisk,",
+        "ef hann freginn er-at",
+        "ok nái hann þurrfjallr þruma."
+      ],
+      "old_norse_gering": [
+        "At augabragþi skala maþr annan hafa,",
+        "þót til kynnis komi;",
+        "margr þá fróþr þykkisk, ef hann freginn esat,",
+        "ok naï hann þurrfjallr þruma."
+      ],
+      "english": {
+        "plain": [
+          "Into a laughingstock",
+          "no one should turn another",
+          "who comes on a visit;",
+          "many a man seems wise",
+          "if no one questions him",
+          "and he gets to sit there with a dry skin."
+        ],
+        "bellows": [
+          "In mockery no one a man shall hold,",
+          "Although he fare to the feast;",
+          "Wise seems one oft, if nought he is asked,",
+          "And safely he sits dry-skinned."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "hospitality",
       "checked": true
     },
     {
@@ -940,6 +1069,49 @@
       "checked": true
     },
     {
+      "id": "havamal-51",
+      "numbering": {
+        "jonsson": 51,
+        "bellows": 51
+      },
+      "old_norse": [
+        "Eldi heitari",
+        "brennr með illum vinum",
+        "friðr fimm daga,",
+        "en þá sloknar,",
+        "er inn sétti kemr,",
+        "ok versnar allr vinskapr."
+      ],
+      "old_norse_gering": [
+        "Eldi heitari brinnr meþ illum vinum",
+        "friþr fimm daga,",
+        "en þá sloknar, es enn sétti kømr,",
+        "ok versnar vinskapr allr."
+      ],
+      "english": {
+        "plain": [
+          "Hotter than fire",
+          "between bad friends",
+          "affection burns for five days,",
+          "but then it dies down",
+          "when the sixth one comes,",
+          "and the whole friendship sours."
+        ],
+        "bellows": [
+          "Hotter than fire between false friends",
+          "Does friendship five days burn;",
+          "When the sixth day comes the fire cools,",
+          "And ended is all the love."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "friendship",
+      "checked": true
+    },
+    {
       "id": "havamal-52",
       "numbering": {
         "jonsson": 52,
@@ -1155,6 +1327,96 @@
       "checked": true
     },
     {
+      "id": "havamal-59",
+      "numbering": {
+        "jonsson": 59,
+        "bellows": 59
+      },
+      "old_norse": [
+        "Ár skal rísa,",
+        "sá er á yrkjendr fáa,",
+        "ok ganga síns verka á vit;",
+        "margt of dvelr,",
+        "þann er um morgin sefr,",
+        "hálfr er auðr und hvötum."
+      ],
+      "old_norse_gering": [
+        "Ár skal rísa sás á yrkjendr faa",
+        "ok ganga síns verka á vit;",
+        "mart of dvelr þanns of morgin sefr,",
+        "halfr es auþr und hvǫtum."
+      ],
+      "english": {
+        "plain": [
+          "He should rise early",
+          "who has few to work for him,",
+          "and go to see to his own work;",
+          "much is held up",
+          "for the one who sleeps through the morning;",
+          "half of wealth belongs to the keen."
+        ],
+        "bellows": [
+          "He must early go forth whose workers are few,",
+          "Himself his work to seek;",
+          "Much remains undone for the morning-sleeper,",
+          "For the swift is wealth half won."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "work and home",
+      "checked": true
+    },
+    {
+      "id": "havamal-61",
+      "numbering": {
+        "jonsson": 61,
+        "bellows": 61
+      },
+      "old_norse": [
+        "Þveginn ok mettr",
+        "ríði maðr þingi at,",
+        "þótt hann sé-t væddr til vel;",
+        "skúa ok bróka",
+        "skammisk engi maðr",
+        "né hests in heldr,",
+        "þótt hann hafi-t góðan"
+      ],
+      "old_norse_gering": [
+        "Þveginn ok mettr rípi maþr þingi at,",
+        "þót sét vædr til vel;",
+        "skua ok bróka skammisk engi maþr,",
+        "né hests in heldr,",
+        "[þót hann hafit góþan.]"
+      ],
+      "english": {
+        "plain": [
+          "Washed and fed",
+          "a man should ride to the Thing,",
+          "though he isn't dressed too well;",
+          "of his shoes and breeches",
+          "no one should be ashamed,",
+          "nor of his horse either,",
+          "though he hasn't a good one."
+        ],
+        "bellows": [
+          "Washed and fed to the council fare,",
+          "But care not too much for thy clothes;",
+          "Let none be ashamed of his shoes and hose,",
+          "Less still of the steed he rides,",
+          "(Though poor be the horse he has.)"
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "honor",
+      "checked": true
+    },
+    {
       "id": "havamal-63",
       "numbering": {
         "jonsson": 63,
@@ -1241,6 +1503,49 @@
       "checked": true
     },
     {
+      "id": "havamal-66",
+      "numbering": {
+        "jonsson": 66,
+        "bellows": 66
+      },
+      "old_norse": [
+        "Mikilsti snemma",
+        "kom ek í marga staði,",
+        "en til síð í suma;",
+        "öl var drukkit,",
+        "sumt var ólagat,",
+        "sjaldan hittir leiðr í líð."
+      ],
+      "old_norse_gering": [
+        "Mikilsti snimma kvamk í marga staþi,",
+        "en til síþ í suma;",
+        "ǫl vas drukkit, sumt vas ólagat:",
+        "hittira leiþr í liþ."
+      ],
+      "english": {
+        "plain": [
+          "Much too early",
+          "I came to many places,",
+          "and too late to some;",
+          "the ale was drunk,",
+          "or else it wasn't brewed yet;",
+          "an unwelcome man seldom times it right."
+        ],
+        "bellows": [
+          "Too early to many a meeting I came,",
+          "And some too late have I sought;",
+          "The beer was all drunk, or not yet brewed;",
+          "Little the loathed man finds."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "joy",
+      "checked": true
+    },
+    {
       "id": "havamal-68",
       "numbering": {
         "jonsson": 68,
@@ -1317,6 +1622,49 @@
           "Some from their sons have joy,",
           "Some win it from kinsmen, and some from their wealth,",
           "And some from worthy works."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "joy",
+      "checked": true
+    },
+    {
+      "id": "havamal-70",
+      "numbering": {
+        "jonsson": 70,
+        "bellows": 70
+      },
+      "old_norse": [
+        "Betra er lifðum",
+        "en sé ólifðum,",
+        "ey getr kvikr kú;",
+        "eld sá ek upp brenna",
+        "auðgum manni fyrir,",
+        "en úti var dauðr fyr durum."
+      ],
+      "old_norse_gering": [
+        "Betra's lifþum an sé ólifþum,",
+        "ey getr kvikr kú;",
+        "eld sák upp brinna auþgum manni fyrir,",
+        "en úti vas dauþr fyr durum."
+      ],
+      "english": {
+        "plain": [
+          "Better to be living",
+          "than not to be living;",
+          "the living man always gets a cow;",
+          "I saw a fire blaze up",
+          "for a rich man,",
+          "and he lay dead outside the door."
+        ],
+        "bellows": [
+          "It is better to live than to lie a corpse,",
+          "The live man catches the cow;",
+          "I saw flames rise for the rich man’s pyre,",
+          "And before his door he lay dead."
         ]
       },
       "label": "attested",
@@ -1496,6 +1844,90 @@
         "daily"
       ],
       "theme": "moderation",
+      "checked": true
+    },
+    {
+      "id": "havamal-81",
+      "numbering": {
+        "jonsson": 81,
+        "bellows": 81
+      },
+      "old_norse": [
+        "At kveldi skal dag leyfa,",
+        "konu, er brennd er,",
+        "mæki, er reyndr er,",
+        "mey, er gefin er,",
+        "ís, er yfir kemr,",
+        "öl, er drukkit er."
+      ],
+      "old_norse_gering": [
+        "At kveldi skal dag leyfa, konu es brend es,",
+        "mæki es reyndr es, mey es gefin es,",
+        "ís es yfir kømr, ǫl es drukkit es."
+      ],
+      "english": {
+        "plain": [
+          "At evening praise the day,",
+          "a woman, when she is on the pyre,",
+          "a blade, when it is tested,",
+          "a girl, when she is married,",
+          "ice, when it is crossed,",
+          "ale, when it is drunk."
+        ],
+        "bellows": [
+          "Give praise to the day at evening, to a woman on her pyre,",
+          "To a weapon which is tried, to a maid at wedlock,",
+          "To ice when it is crossed, to ale that is drunk."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "wisdom",
+      "checked": true
+    },
+    {
+      "id": "havamal-88",
+      "numbering": {
+        "jonsson": 88,
+        "bellows": 89
+      },
+      "old_norse": [
+        "Akri ársánum",
+        "trúi engi maðr",
+        "né til snemma syni,",
+        "- veðr ræðr akri.",
+        "en vit syni;",
+        "hætt er þeira hvárt."
+      ],
+      "old_norse_gering": [
+        "Akri ársǫ́num trui engi maþr",
+        "né til snimma syni:",
+        "veþr ræþr akri, en vit syni,",
+        "hætt es þeira hvárt."
+      ],
+      "english": {
+        "plain": [
+          "An early-sown field",
+          "no one should trust,",
+          "nor a son too soon;",
+          "weather rules the field,",
+          "and good sense rules the son;",
+          "there is a risk in both."
+        ],
+        "bellows": [
+          "Hope not too surely for early harvest,",
+          "Nor trust too soon in thy son;",
+          "The field needs good weather, the son needs wisdom,",
+          "And oft is either denied."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "work and home",
       "checked": true
     },
     {
@@ -1951,6 +2383,61 @@
         "daily"
       ],
       "theme": "joy",
+      "checked": true
+    },
+    {
+      "id": "havamal-131",
+      "numbering": {
+        "jonsson": 131,
+        "bellows": 131
+      },
+      "old_norse": [
+        "Ráðumk þér, Loddfáfnir,",
+        "en þú ráð nemir, -",
+        "njóta mundu, ef þú nemr,",
+        "þér munu góð, ef þú getr -:",
+        "varan bið ek þik vera",
+        "ok eigi ofvaran;",
+        "ver þú við öl varastr",
+        "ok við annars konu",
+        "ok við þat it þriðja,",
+        "at þjófar né leiki."
+      ],
+      "old_norse_gering": [
+        "Rǫ́þumk þér, Loddfáfnir! en þú rǫ́þ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "varan biþk þik vesa ok eigi ofvaran;",
+        "ves viþ ǫl varastr ok viþ annars konu",
+        "ok viþ þat et þriþja, at þik þjófar né leiki."
+      ],
+      "english": {
+        "plain": [
+          "I counsel you, Loddfáfnir,",
+          "and you should take the counsel;",
+          "you'll profit if you learn it,",
+          "it will do you good if you keep it:",
+          "be careful, I ask you,",
+          "but not too careful;",
+          "be most careful with ale",
+          "and with another man's wife,",
+          "and third,",
+          "that thieves don't make a fool of you."
+        ],
+        "bellows": [
+          "I rede thee, Loddfafnir! and hear thou my rede—",
+          "Profit thou hast if thou hearest,",
+          "Great thy gain if thou learnest:",
+          "I bid thee be wary, but be not fearful;",
+          "(Beware most with ale or another’s wife,",
+          "And third beware lest a thief outwit thee.)"
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "moderation",
       "checked": true
     },
     {

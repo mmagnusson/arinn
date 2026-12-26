@@ -70,6 +70,231 @@
       "checked": true
     },
     {
+      "id": "grimnismal-12",
+      "numbering": {
+        "jonsson": 12,
+        "bellows": 12
+      },
+      "old_norse": [
+        "Breiðablik eru in sjaundu,",
+        "en þar Baldr hefir",
+        "sér of gerva sali,",
+        "á því landi,",
+        "er ek liggja veit",
+        "fæsta feiknstafi."
+      ],
+      "old_norse_gering": [
+        "Breiþablik 'rú en sjaundu, en þar Baldr hefr",
+        "sér of gǫrva sali:",
+        "á því landi es ek liggja veit",
+        "fæsta feiknstafi."
+      ],
+      "english": {
+        "plain": [
+          "Breidablik is the seventh,",
+          "and there Baldr has",
+          "made himself a hall,",
+          "in that land",
+          "where I know there lie",
+          "the fewest evils."
+        ],
+        "bellows": [
+          "The seventh is Breithablik; Baldr has there",
+          "For himself a dwelling set,",
+          "In the land I know that lies so fair,",
+          "And from evil fate is free."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the gods",
+      "checked": true
+    },
+    {
+      "id": "grimnismal-14",
+      "numbering": {
+        "jonsson": 14,
+        "bellows": 14
+      },
+      "old_norse": [
+        "Fólkvangr er inn níundi,",
+        "en þar Freyja ræðr",
+        "sessa kostum í sal;",
+        "halfan val",
+        "hon kýss hverjan dag,",
+        "en halfan Óðinn á."
+      ],
+      "old_norse_gering": [
+        "Folkvangr 's enn niundi, en þar Freyja ræþr",
+        "sessa kostum í sal:",
+        "halfan val hón kýss hverjan dag,",
+        "en halfan Óþinn á."
+      ],
+      "english": {
+        "plain": [
+          "Folkvang is the ninth,",
+          "and there Freyja decides",
+          "who sits where in the hall;",
+          "half of the slain",
+          "she chooses every day,",
+          "and Odin has the other half."
+        ],
+        "bellows": [
+          "The ninth is Folkvang, where Freyja decrees",
+          "Who shall have seats in the hall;",
+          "The half of the dead each day does she choose,",
+          "And half does Othin have."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the gods",
+      "checked": true
+    },
+    {
+      "id": "grimnismal-15",
+      "numbering": {
+        "jonsson": 15,
+        "bellows": 15
+      },
+      "old_norse": [
+        "Glitnir er inn tíundi,",
+        "hann er gulli studdr",
+        "ok silfri þakðr it sama;",
+        "en þar Forseti",
+        "byggir flestan dag",
+        "ok svæfir allar sakir."
+      ],
+      "old_norse_gering": [
+        "Glitnir 's enn tiundi, hann es golli studdr",
+        "ok silfri þakþr et sama:",
+        "en þar Forseti byggvir flestan dag",
+        "ok svæfir allar sakar."
+      ],
+      "english": {
+        "plain": [
+          "Glitnir is the tenth,",
+          "it is propped with gold",
+          "and thatched with silver too;",
+          "there Forseti",
+          "lives most of his days",
+          "and puts every quarrel to sleep."
+        ],
+        "bellows": [
+          "The tenth is Glitnir; its pillars are gold,",
+          "And its roof with silver is set;",
+          "There most of his days does Forseti dwell,",
+          "And sets all strife at end."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the gods",
+      "checked": true
+    },
+    {
+      "id": "grimnismal-20",
+      "numbering": {
+        "jonsson": 20,
+        "bellows": 20
+      },
+      "old_norse": [
+        "Huginn ok Muninn",
+        "fljúga hverjan dag",
+        "Jörmungrund yfir;",
+        "óumk ek of Hugin,",
+        "at hann aftr né komi-t,",
+        "þó sjámk meir of Munin."
+      ],
+      "old_norse_gering": [
+        "Huginn ok Muninn fljúga hverjan dag",
+        "jǫrmungrund yfir:",
+        "oumk of Hugin, at hann aptr né komi,",
+        "þó seumk meirr of Munin."
+      ],
+      "english": {
+        "plain": [
+          "Hugin and Munin",
+          "fly every day",
+          "over the wide earth;",
+          "I fear for Hugin",
+          "that he may not come back,",
+          "yet I fear more for Munin."
+        ],
+        "bellows": [
+          "O’er Mithgarth Hugin and Munin both",
+          "Each day set forth to fly;",
+          "For Hugin I fear lest he come not home,",
+          "But for Munin my care is more."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the gods",
+      "checked": true
+    },
+    {
+      "id": "grimnismal-29",
+      "numbering": {
+        "jonsson": 29,
+        "bellows": 29
+      },
+      "old_norse": [
+        "Körmt ok Örmt",
+        "ok Kerlaugar tvær,",
+        "þær skal Þórr vaða",
+        "dag hvern,",
+        "er hann dæma ferr",
+        "at aski Yggdrasils,",
+        "því at ásbrú",
+        "brenn öll loga,",
+        "heilög vötn hlóa."
+      ],
+      "old_norse_gering": [
+        "Kǫrmt ok Ǫrmt ok Kerlaugar tvær,",
+        "þær skal Þórr vaþa",
+        "dag hverjan, es hann dœma ferr",
+        "at aski Yggdrasils;",
+        "þvít ásbrú brinnr ǫll loga,",
+        "heilǫg vǫtn hloa."
+      ],
+      "english": {
+        "plain": [
+          "Kormt and Ormt",
+          "and the two Kerlaugs,",
+          "these Thor must wade",
+          "every day",
+          "when he goes to give judgment",
+          "at the ash Yggdrasil,",
+          "for the bridge of the gods",
+          "burns all aflame,",
+          "and the holy waters seethe."
+        ],
+        "bellows": [
+          "Kormt and Ormt and the Kerlaugs twain",
+          "Shall Thor each day wade through,",
+          "(When dooms to give he forth shall go",
+          "To the ash-tree Yggdrasil;)",
+          "For heaven’s bridge burns all in flame,",
+          "And the sacred waters seethe."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the gods",
+      "checked": true
+    },
+    {
       "id": "grimnismal-35",
       "numbering": {
         "jonsson": 35,

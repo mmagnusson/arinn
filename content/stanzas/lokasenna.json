@@ -1,0 +1,73 @@
+{
+  "poem": "Lokasenna",
+  "editions": {
+    "old_norse": {
+      "editor": "Guðni Jónsson",
+      "source": "https://heimskringla.no",
+      "rights": "Medieval text. Editor's rights in this edition not cleared: clear it before release, or use old_norse_gering"
+    },
+    "old_norse_gering": {
+      "editor": "Karl Hildebrand and Hugo Gering",
+      "title": "Die Lieder der älteren Edda",
+      "source": "https://github.com/fjarri/poetic_edda",
+      "rights": "Editors died in 1875 and 1925: public domain by age. Long vowels changed from macrons to accents"
+    },
+    "bellows": {
+      "translator": "Henry Adams Bellows",
+      "title": "The Poetic Edda",
+      "year": 1923,
+      "source": "https://www.gutenberg.org/ebooks/73533",
+      "rights": "Public domain in the USA"
+    },
+    "plain": {
+      "translator": "Arinn draft",
+      "rights": "Folkshaven's own",
+      "reviewed": false
+    }
+  },
+  "stanzas": [
+    {
+      "id": "lokasenna-37",
+      "numbering": {
+        "jonsson": 37,
+        "bellows": 37
+      },
+      "old_norse": [
+        "Freyr er beztr",
+        "allra ballriða",
+        "ása görðum í;",
+        "mey hann né grætir",
+        "né manns konu",
+        "ok leysir ór höftum hvern."
+      ],
+      "old_norse_gering": [
+        "Freyr es baztr allra ballriþa",
+        "ása gǫrþum í;",
+        "mey né grœtir né manns konu,",
+        "ok leysir ór hǫptum hvern."
+      ],
+      "english": {
+        "plain": [
+          "Frey is the best",
+          "of all the bold riders",
+          "in the courts of the gods;",
+          "he makes no girl weep,",
+          "nor any man's wife,",
+          "and he frees everyone from bonds."
+        ],
+        "bellows": [
+          "Of the heroes brave is Freyr the best",
+          "Here in the home of the gods;",
+          "He harms not maids nor the wives of men,",
+          "And the bound from their fetters he frees."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the gods",
+      "checked": true
+    }
+  ]
+}

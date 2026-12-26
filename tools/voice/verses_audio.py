@@ -8,9 +8,10 @@ D=sorted((d for f in os.listdir(R+'daily') for d in json.load(open(R+'daily/'+f)
 def spell(t):
     t=re.sub(r'[\[\]?!“”"]','',t); t=re.sub(r'(?<=\w)-(?=\w)','',t).replace('- ',' ').replace(' -','').replace(':',',').replace(';',',')
     return re.sub(r'(?<=[bdðfghklmnpstvxþj])r\b','ur',t).strip()
-OV=[('ˌalˈɪn','ˈaːlɪn'),('ˌœlˈyːr','ˈœːlyr'),('ˌalfˈyːm','ˈalʋym'),('ˌaldərˈeɪːjɪ','ˈaldreɪːjɪ'),('ˌalˈaː','ˈaːla'),('ɡhnjˈɛː','knjˈɛː')]
+OV=[('ˌalˈɪn','ˈaːlɪn'),('ˌœlˈyːr','ˈœːlyr'),('ˌalfˈyːm','ˈalʋym'),('ˌaldərˈeɪːjɪ','ˈaldreɪːjɪ'),('ˌalˈaː','ˈaːla'),('ɡhnjˈɛː','knjˈɛː'),('ˈɛda','ˈɛdda'),('ˌaldˈaː','ˈalda'),('ˌaldˈɪn','ˈaldɪn'),('ˌaldərdˈaːɣa','ˈaldrˌdaːɣa'),('ˌalfˈaːr','ˈalʋar')]
 def phon(t):
-    x=' '.join(''.join(q) for q in P.phonemize('is',spell(t))).replace('#','')
+    x=' '.join(''.join(q) for q in P.phonemize('is',spell(t)))
+    x=re.sub(r'(^|\s|θ)l#',r'\1hl',x).replace('#','')  # the voice drops the h in hl- unless it is spelled out
     for a,b in OV: x=x.replace(a,b)
     return unicodedata.normalize('NFC',re.sub('ər','r',x))
 if __name__=='__main__':

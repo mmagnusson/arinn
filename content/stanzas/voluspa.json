@@ -27,6 +27,159 @@
   },
   "stanzas": [
     {
+      "id": "voluspa-4",
+      "numbering": {
+        "jonsson": 4,
+        "bellows": 4
+      },
+      "old_norse": [
+        "Áðr Burs synir",
+        "bjöðum of yppðu,",
+        "þeir er Miðgarð",
+        "mæran skópu;",
+        "sól skein sunnan",
+        "á salar steina,",
+        "þá var grund gróin",
+        "grænum lauki."
+      ],
+      "old_norse_gering": [
+        "Áþr Burs synir bjǫþum of ypþu,",
+        "þeir es miþgarþ mæran skópu;",
+        "sól skein sunnan á salar steina,",
+        "þa vas grund groïn grœnum lauki."
+      ],
+      "english": {
+        "plain": [
+          "Then the sons of Bur",
+          "lifted up the lands,",
+          "they who made",
+          "glorious Midgard;",
+          "the sun shone from the south",
+          "on the stones of the hall,",
+          "and the ground was grown over",
+          "with green leeks."
+        ],
+        "bellows": [
+          "Then Bur’s sons lifted the level land,",
+          "Mithgarth the mighty there they made;",
+          "The sun from the south warmed the stones of earth,",
+          "And green was the ground with growing leeks."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the world",
+      "checked": true
+    },
+    {
+      "id": "voluspa-5",
+      "numbering": {
+        "jonsson": 5,
+        "bellows": 5
+      },
+      "old_norse": [
+        "Sól varp sunnan,",
+        "sinni mána,",
+        "hendi inni hægri",
+        "um himinjöður;",
+        "sól þat né vissi,",
+        "hvar hon sali átti,",
+        "máni þat né vissi,",
+        "hvat hann megins átti,",
+        "stjörnur þat né vissu",
+        "hvar þær staði áttu."
+      ],
+      "old_norse_gering": [
+        "Sól varp sunnan, sinni mána,",
+        "hendi hœgri umb himinjǫþur;",
+        "sól né vissi, hvar sali átti,",
+        "máni né vissi, hvat megins átti,",
+        "stjǫrnur né vissu, hvar staþi ǫ́ttu."
+      ],
+      "english": {
+        "plain": [
+          "The sun from the south,",
+          "companion of the moon,",
+          "laid her right hand",
+          "over the rim of heaven;",
+          "the sun did not know",
+          "where she had her halls,",
+          "the moon did not know",
+          "what power he had,",
+          "the stars did not know",
+          "where they had their places."
+        ],
+        "bellows": [
+          "The sun, the sister of the moon, from the south",
+          "Her right hand cast over heaven’s rim;",
+          "No knowledge she had where her home should be,",
+          "The moon knew not what might was his,",
+          "The stars knew not where their stations were."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the world",
+      "checked": true
+    },
+    {
+      "id": "voluspa-6",
+      "numbering": {
+        "jonsson": 6,
+        "bellows": 6
+      },
+      "old_norse": [
+        "Þá gengu regin öll",
+        "á rökstóla,",
+        "ginnheilög goð,",
+        "ok um þat gættusk;",
+        "nótt ok niðjum",
+        "nöfn of gáfu,",
+        "morgin hétu",
+        "ok miðjan dag,",
+        "undorn ok aftan,",
+        "árum at telja."
+      ],
+      "old_norse_gering": [
+        "Gengu regin ǫll á røkstóla,",
+        "ginnheilug goþ, ok of þat gættusk:",
+        "nǫ́tt ok niþjum nǫfn of gǫ́fu,",
+        "morgin hétu ok miþjan dag,",
+        "undorn ok aptan, ǫ́rum at telja."
+      ],
+      "english": {
+        "plain": [
+          "Then all the powers went",
+          "to their judgment seats,",
+          "the most holy gods,",
+          "and took counsel on it;",
+          "to night and the waning moons",
+          "they gave names,",
+          "they named morning",
+          "and midday,",
+          "afternoon and evening,",
+          "to count the years."
+        ],
+        "bellows": [
+          "Then sought the gods their assembly-seats,",
+          "The holy ones, and council held;",
+          "Names then gave they to noon and twilight,",
+          "Morning they named, and the waning moon,",
+          "Night and evening, the years to number."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the world",
+      "checked": true
+    },
+    {
       "id": "voluspa-18",
       "numbering": {
         "jonsson": 18,
@@ -121,6 +274,65 @@
       "checked": true
     },
     {
+      "id": "voluspa-20",
+      "numbering": {
+        "jonsson": 20,
+        "bellows": 20
+      },
+      "old_norse": [
+        "Þaðan koma meyjar",
+        "margs vitandi",
+        "þrjár ór þeim sæ,",
+        "er und þolli stendr;",
+        "Urð hétu eina,",
+        "aðra Verðandi,",
+        "- skáru á skíði, -",
+        "Skuld ina þriðju;",
+        "þær lög lögðu,",
+        "þær líf kuru",
+        "alda börnum,",
+        "örlög seggja."
+      ],
+      "old_norse_gering": [
+        "Þaþan koma meyjar, margs vitandi",
+        "þriar ór þeim sal es und þolli stendr;",
+        "[Urþ hétu eina, aþra Verþandi,",
+        "—skǫ́ru á skíþi— Skuld ena þriþju;]",
+        "þær lǫg lǫgþu, þær líf kuru",
+        "alda bǫrnum, ørlǫg seggja."
+      ],
+      "english": {
+        "plain": [
+          "From there come maidens",
+          "who know many things,",
+          "three, from the water",
+          "that lies beneath the tree;",
+          "one is called Urd,",
+          "the second Verdandi,",
+          "(they carved on wood)",
+          "Skuld the third;",
+          "they laid down laws,",
+          "they chose lives",
+          "for the children of people,",
+          "the fates of men."
+        ],
+        "bellows": [
+          "Thence come the maidens mighty in wisdom,",
+          "Three from the dwelling down ’neath the tree;",
+          "Urth is one named, Verthandi the next—",
+          "On the wood they scored— and Skuld the third.",
+          "Laws they made there, and life allotted",
+          "To the sons of men, and set their fates."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "fate",
+      "checked": true
+    },
+    {
       "id": "voluspa-59",
       "numbering": {
         "jonsson": 59,
@@ -168,6 +380,53 @@
       "checked": true
     },
     {
+      "id": "voluspa-60",
+      "numbering": {
+        "jonsson": 60,
+        "bellows": 60
+      },
+      "old_norse": [
+        "Finnask æsir",
+        "á Iðavelli",
+        "ok um moldþinur",
+        "máttkan dæma",
+        "ok minnask þar",
+        "á megindóma",
+        "ok á Fimbultýs",
+        "fornar rúnir."
+      ],
+      "old_norse_gering": [
+        "Finnask æsir á Iþavelli",
+        "ok of moldþinur mǫ́ttkan dœma,",
+        "ok minnask þar á megindóma",
+        "ok á Fimbultýs fornar rúnar."
+      ],
+      "english": {
+        "plain": [
+          "The gods meet",
+          "on Idavoll,",
+          "and of the earth's great girdle,",
+          "the mighty one, they speak,",
+          "and there they remember",
+          "the great events",
+          "and the Great God's",
+          "ancient runes."
+        ],
+        "bellows": [
+          "The gods in Ithavoll meet together,",
+          "Of the terrible girdler of earth they talk,",
+          "And the mighty past they call to mind,",
+          "And the ancient runes of the Ruler of Gods."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "renewal",
+      "checked": true
+    },
+    {
       "id": "voluspa-62",
       "numbering": {
         "jonsson": 62,
@@ -205,6 +464,53 @@
           "All ills grow better, and Baldr comes back;",
           "Baldr and Hoth dwell in Hropt’s battle-hall,",
           "And the mighty gods: would you know yet more?"
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "renewal",
+      "checked": true
+    },
+    {
+      "id": "voluspa-64",
+      "numbering": {
+        "jonsson": 64,
+        "bellows": 64
+      },
+      "old_norse": [
+        "Sal sér hon standa",
+        "sólu fegra,",
+        "gulli þakðan",
+        "á Gimléi;",
+        "þar skulu dyggvar",
+        "dróttir byggja",
+        "ok um aldrdaga",
+        "ynðis njóta."
+      ],
+      "old_norse_gering": [
+        "Sal sék standa sólu fegra,",
+        "golli þakþan, á Gimleï:",
+        "þar skulu dyggvar dróttir byggva",
+        "ok of aldrdaga ynþis njóta."
+      ],
+      "english": {
+        "plain": [
+          "She sees a hall standing,",
+          "fairer than the sun,",
+          "thatched with gold,",
+          "at Gimlé;",
+          "there the faithful",
+          "companies shall live",
+          "and through all their days",
+          "enjoy delight."
+        ],
+        "bellows": [
+          "More fair than the sun, a hall I see,",
+          "Roofed with gold, on Gimle it stands;",
+          "There shall the righteous rulers dwell,",
+          "And happiness ever there shall they have."
         ]
       },
       "label": "attested",

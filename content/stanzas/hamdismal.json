@@ -1,0 +1,112 @@
+{
+  "poem": "Hamðismál",
+  "editions": {
+    "old_norse": {
+      "editor": "Guðni Jónsson",
+      "source": "https://heimskringla.no",
+      "rights": "Medieval text. Editor's rights in this edition not cleared: clear it before release, or use old_norse_gering"
+    },
+    "old_norse_gering": {
+      "editor": "Karl Hildebrand and Hugo Gering",
+      "title": "Die Lieder der älteren Edda",
+      "source": "https://github.com/fjarri/poetic_edda",
+      "rights": "Editors died in 1875 and 1925: public domain by age. Long vowels changed from macrons to accents"
+    },
+    "bellows": {
+      "translator": "Henry Adams Bellows",
+      "title": "The Poetic Edda",
+      "year": 1923,
+      "source": "https://www.gutenberg.org/ebooks/73533",
+      "rights": "Public domain in the USA"
+    },
+    "plain": {
+      "translator": "Arinn draft",
+      "rights": "Folkshaven's own",
+      "reviewed": false
+    }
+  },
+  "stanzas": [
+    {
+      "id": "hamdismal-27",
+      "numbering": {
+        "jonsson": 27,
+        "bellows": 27
+      },
+      "old_norse": [
+        "Hug hefðir þú, Hamðir,",
+        "ef þú hefðir hyggjandi;",
+        "mikils er á mann hvern vant,",
+        "er mannvits er!"
+      ],
+      "old_norse_gering": [
+        "Bǫl vanntu, bróþir! es þann belg leystir:",
+        "opt ór belg orþgum bǫll rǫ́þ koma;",
+        "hug hefr þú, Hamþér! ef hefþir hyggjandi!",
+        "mikils es á mann hvern vant, es mannvits es."
+      ],
+      "english": {
+        "plain": [
+          "You'd have courage, Hamdir,",
+          "if you had good sense too;",
+          "much is missing in a man",
+          "when good sense is missing."
+        ],
+        "bellows": [
+          "Ill didst win, brother, when the bag thou didst open,",
+          "Oft from that bag came baleful counsel;",
+          "Heart hast thou, Hamther, if knowledge thou hadst!",
+          "A man without wisdom is lacking in much."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "courage",
+      "checked": true
+    },
+    {
+      "id": "hamdismal-29",
+      "numbering": {
+        "jonsson": 29,
+        "bellows": 29
+      },
+      "old_norse": [
+        "Ekki hygg ek okkr",
+        "vera ulfa dæmi,",
+        "at vit mynim sjalfir of sakask",
+        "sem grey norna,",
+        "þá er gráðug eru",
+        "í auðn of alin."
+      ],
+      "old_norse_gering": [
+        "[Ulfa dœmi hykkak okkr vesa,",
+        "at mynim sjalfir of sakask,",
+        "sem grey norna þaus grǫ́þug eru",
+        "í auþn of alin.]"
+      ],
+      "english": {
+        "plain": [
+          "I do not think it is for us two",
+          "to follow the wolves' example",
+          "and fight among ourselves,",
+          "like the hounds of the Norns,",
+          "greedy things",
+          "reared in the wilderness."
+        ],
+        "bellows": [
+          "In fashion of wolves it befits us not",
+          "Amongst ourselves to strive,",
+          "Like the hounds of the Norns, that nourished were",
+          "In greed mid wastes so grim."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "kin",
+      "checked": true
+    }
+  ]
+}

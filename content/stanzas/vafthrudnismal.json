@@ -27,6 +27,49 @@
   },
   "stanzas": [
     {
+      "id": "vafthrudnismal-4",
+      "numbering": {
+        "jonsson": 4,
+        "bellows": 4
+      },
+      "old_norse": [
+        "Heill þú farir!",
+        "heill þú aftr komir!",
+        "heill þú á sinnum sér!",
+        "æði þér dugi,",
+        "hvars þú skalt, Aldaföðr,",
+        "orðum mæla jötun."
+      ],
+      "old_norse_gering": [
+        "Heill þú farir! heill aptr komir!",
+        "heill þu á sinnum sér!",
+        "œþi þér dugi, hvars skalt, Aldafǫþr!",
+        "orþum mæla jǫtun."
+      ],
+      "english": {
+        "plain": [
+          "Go safe!",
+          "Come back safe!",
+          "Be safe on the way!",
+          "May your mind serve you",
+          "when you, Father of Ages,",
+          "must trade words with the giant."
+        ],
+        "bellows": [
+          "Safe mayst thou go, safe come again,",
+          "And safe be the way thou wendest!",
+          "Father of men, let thy mind be keen",
+          "When speech with the giant thou seekest."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "kin",
+      "checked": true
+    },
+    {
       "id": "vafthrudnismal-25",
       "numbering": {
         "jonsson": 25,
@@ -60,6 +103,49 @@
           "And the night was begotten by Nor;",
           "Full moon and old by the gods were fashioned,",
           "To tell the time for men."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the world",
+      "checked": true
+    },
+    {
+      "id": "vafthrudnismal-37",
+      "numbering": {
+        "jonsson": 37,
+        "bellows": 37
+      },
+      "old_norse": [
+        "Hræsvelgr heitir,",
+        "er sitr á himins enda,",
+        "jötunn í arnar ham;",
+        "af hans vængjum",
+        "kvæða vind koma",
+        "alla menn yfir."
+      ],
+      "old_norse_gering": [
+        "Hræsvelgr heitir es sitr á himins enda,",
+        "jǫtunn í arnar ham;",
+        "af hans vængjum kveþa vind koma",
+        "alla menn yfir."
+      ],
+      "english": {
+        "plain": [
+          "Hræsvelg he is called,",
+          "who sits at heaven's end,",
+          "a giant in the shape of an eagle;",
+          "from his wings,",
+          "they say, the wind comes",
+          "over all people."
+        ],
+        "bellows": [
+          "In an eagle’s guise at the end of heaven",
+          "Hræsvelg sits, they say;",
+          "And from his wings does the wind come forth",
+          "To move o’er the world of men."
         ]
       },
       "label": "attested",

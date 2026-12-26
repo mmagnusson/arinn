@@ -1,0 +1,83 @@
+{
+  "poem": "Rígsþula",
+  "editions": {
+    "old_norse": {
+      "editor": "Guðni Jónsson",
+      "source": "https://heimskringla.no",
+      "rights": "Medieval text. Editor's rights in this edition not cleared: clear it before release, or use old_norse_gering"
+    },
+    "old_norse_gering": {
+      "editor": "Karl Hildebrand and Hugo Gering",
+      "title": "Die Lieder der älteren Edda",
+      "source": "https://github.com/fjarri/poetic_edda",
+      "rights": "Editors died in 1875 and 1925: public domain by age. Long vowels changed from macrons to accents"
+    },
+    "bellows": {
+      "translator": "Henry Adams Bellows",
+      "title": "The Poetic Edda",
+      "year": 1923,
+      "source": "https://www.gutenberg.org/ebooks/73533",
+      "rights": "Public domain in the USA"
+    },
+    "plain": {
+      "translator": "Arinn draft",
+      "rights": "Folkshaven's own",
+      "reviewed": false
+    }
+  },
+  "stanzas": [
+    {
+      "id": "rigsthula-2",
+      "numbering": {
+        "jonsson": 2,
+        "bellows": 2
+      },
+      "old_norse": [
+        "Gekk hann meir at þat",
+        "miðrar brautar;",
+        "kom hann at húsi,",
+        "hurð var á gætti;",
+        "inn nam at ganga,",
+        "eldr var á golfi;",
+        "hjón sátu þar",
+        "hár at arni,",
+        "Ái ok Edda,",
+        "aldinfalda."
+      ],
+      "old_norse_gering": [
+        "Gekk meirr at þat miþrar brautar;",
+        "kvam hann at húsi, hurþ vas á gætti;",
+        "inn nam ganga, eldr vas á golfi,",
+        "hjón sǫ́tu þar hǫ́r at arni.",
+        "Ai ok Edda aldinfalda."
+      ],
+      "english": {
+        "plain": [
+          "He walked on after that",
+          "down the middle of the road;",
+          "he came to a house,",
+          "the door stood ajar;",
+          "he went in,",
+          "there was a fire on the floor;",
+          "a couple sat there,",
+          "gray-haired, at the hearth,",
+          "Great-Grandfather and Great-Grandmother,",
+          "she in an old-fashioned hood."
+        ],
+        "bellows": [
+          "Forward he went on the midmost way,",
+          "He came to a dwelling, a door on its posts;",
+          "In did he fare, on the floor was a fire,",
+          "Two hoary ones by the hearth there sat,",
+          "Ai and Edda, in olden dress."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "hospitality",
+      "checked": true
+    }
+  ]
+}
