@@ -1,0 +1,116 @@
+{
+  "poem": "Grímnismál",
+  "editions": {
+    "old_norse": {
+      "editor": "Guðni Jónsson",
+      "source": "https://heimskringla.no",
+      "rights": "Medieval text. Editor's rights in this edition not cleared: clear it before release, or use old_norse_gering"
+    },
+    "old_norse_gering": {
+      "editor": "Karl Hildebrand and Hugo Gering",
+      "title": "Die Lieder der älteren Edda",
+      "source": "https://github.com/fjarri/poetic_edda",
+      "rights": "Editors died in 1875 and 1925: public domain by age. Long vowels changed from macrons to accents"
+    },
+    "bellows": {
+      "translator": "Henry Adams Bellows",
+      "title": "The Poetic Edda",
+      "year": 1923,
+      "source": "https://www.gutenberg.org/ebooks/73533",
+      "rights": "Public domain in the USA"
+    },
+    "plain": {
+      "translator": "Arinn draft",
+      "rights": "Folkshaven's own",
+      "reviewed": false
+    }
+  },
+  "stanzas": [
+    {
+      "id": "grimnismal-4",
+      "numbering": {
+        "jonsson": 4,
+        "bellows": 4
+      },
+      "old_norse": [
+        "Land er heilagt,",
+        "er ek liggja sé",
+        "ásum ok alfum nær;",
+        "en í Þrúðheimi",
+        "skal Þórr vera",
+        "unz of rjúfask regin."
+      ],
+      "old_norse_gering": [
+        "Land es heilagt es ek liggja sé",
+        "ǫ́sum ok ǫlfum nær:",
+        "en í Þrúþheimi skal Þórr vesa,",
+        "unz of rjúfask regin."
+      ],
+      "english": {
+        "plain": [
+          "The land is holy",
+          "that I see lying",
+          "near the gods and the elves;",
+          "and in Thrudheim",
+          "Thor shall live",
+          "until the powers are torn apart."
+        ],
+        "bellows": [
+          "The land is holy that lies hard by",
+          "The gods and the elves together;",
+          "And Thor shall ever in Thruthheim dwell,",
+          "Till the gods to destruction go."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the world",
+      "checked": true
+    },
+    {
+      "id": "grimnismal-35",
+      "numbering": {
+        "jonsson": 35,
+        "bellows": 35
+      },
+      "old_norse": [
+        "Askr Yggdrasils",
+        "drýgir erfiði",
+        "meira en menn um viti:",
+        "hjörtr bítr ofan,",
+        "en á hliðu fúnar,",
+        "skerðir Niðhöggr neðan."
+      ],
+      "old_norse_gering": [
+        "Askr Yggdrasils drýgir erfiþi",
+        "meira an menn viti:",
+        "hjǫrtr bítr ofan, en á hliþu fúnar,",
+        "skerþir Niþhǫggr neþan."
+      ],
+      "english": {
+        "plain": [
+          "The ash Yggdrasil",
+          "bears hardship",
+          "more than people know:",
+          "a hart bites it from above,",
+          "its side is rotting,",
+          "and Nidhogg gnaws it from below."
+        ],
+        "bellows": [
+          "Yggdrasil’s ash great evil suffers,",
+          "Far more than men do know;",
+          "The hart bites its top, its trunk is rotting,",
+          "And Nithhogg gnaws beneath."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the world",
+      "checked": true
+    }
+  ]
+}

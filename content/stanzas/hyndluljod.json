@@ -1,0 +1,77 @@
+{
+  "poem": "Hyndluljóð",
+  "editions": {
+    "old_norse": {
+      "editor": "Guðni Jónsson",
+      "source": "https://heimskringla.no",
+      "rights": "Medieval text. Editor's rights in this edition not cleared: clear it before release, or use old_norse_gering"
+    },
+    "old_norse_gering": {
+      "editor": "Karl Hildebrand and Hugo Gering",
+      "title": "Die Lieder der älteren Edda",
+      "source": "https://github.com/fjarri/poetic_edda",
+      "rights": "Editors died in 1875 and 1925: public domain by age. Long vowels changed from macrons to accents"
+    },
+    "bellows": {
+      "translator": "Henry Adams Bellows",
+      "title": "The Poetic Edda",
+      "year": 1923,
+      "source": "https://www.gutenberg.org/ebooks/73533",
+      "rights": "Public domain in the USA"
+    },
+    "plain": {
+      "translator": "Arinn draft",
+      "rights": "Folkshaven's own",
+      "reviewed": false
+    }
+  },
+  "stanzas": [
+    {
+      "id": "hyndluljod-3",
+      "numbering": {
+        "jonsson": 3,
+        "bellows": 3
+      },
+      "old_norse": [
+        "Gefr hann sigr sumum,",
+        "en sumum aura,",
+        "mælsku mörgum",
+        "ok mannvit firum;",
+        "byri gefr hann brögnum,",
+        "en brag skaldum,",
+        "gefr hann mannsemi",
+        "mörgum rekki."
+      ],
+      "old_norse_gering": [
+        "Gefr sigr sumum, en sumum aura,",
+        "mælsku mǫrgum ok mannvit firum;",
+        "byri gefr brǫgnum en brag skǫldum,",
+        "gefr mannsemi mǫrgum rekki."
+      ],
+      "english": {
+        "plain": [
+          "He gives victory to some,",
+          "to some he gives riches,",
+          "ready speech to many",
+          "and good sense to people;",
+          "fair winds he gives to men",
+          "and verse to poets;",
+          "he gives courage",
+          "to many a fighter."
+        ],
+        "bellows": [
+          "Triumph to some, and treasure to others,",
+          "To many wisdom and skill in words,",
+          "Fair winds to the sailor, to the singer his art,",
+          "And a manly heart to many a hero."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the gods",
+      "checked": true
+    }
+  ]
+}

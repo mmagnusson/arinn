@@ -111,6 +111,135 @@
       ],
       "notes": "'okkr mærum tveim' is dual: 'to us two, renowned'. The prayer was spoken for two people. Bellows leaves this out.",
       "checked": true
+    },
+    {
+      "id": "sigrdrifumal-22",
+      "numbering": {
+        "jonsson": 22,
+        "bellows": 22
+      },
+      "old_norse": [
+        "Þat ræð ek þér it fyrsta,",
+        "at þú við frændr þína",
+        "vammalaust verir;",
+        "síðr þú hefnir,",
+        "þótt þeir sakar geri;",
+        "þat kveða dauðum duga."
+      ],
+      "old_norse_gering": [
+        "Þat ræþk þer et fyrsta, at viþ frændr þína",
+        "vammalaust vesir;",
+        "síþr þú hefnir, þót þeir sakar gørvi:",
+        "þat kveþa dauþum duga."
+      ],
+      "english": {
+        "plain": [
+          "This is my first counsel:",
+          "toward your kin",
+          "be without fault;",
+          "be slow to take revenge,",
+          "though they give you cause;",
+          "that, they say, serves you when you are dead."
+        ],
+        "bellows": [
+          "Then first I rede thee, that free of guilt",
+          "Toward kinsmen ever thou art;",
+          "No vengeance have, though they work thee harm,",
+          "Reward after death thou shalt win."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "kin",
+      "checked": true
+    },
+    {
+      "id": "sigrdrifumal-23",
+      "numbering": {
+        "jonsson": 23,
+        "bellows": 23
+      },
+      "old_norse": [
+        "Þat ræð ek þér annat,",
+        "at þú eið né sverir,",
+        "nema þann er saðr sé;",
+        "grimmar limar",
+        "ganga at tryggðrofi;",
+        "armr er vára vargr."
+      ],
+      "old_norse_gering": [
+        "Þat ræþk þér annat, at þu eiþ né sverir,",
+        "nema þanns saþr seï;",
+        "grimmar limar fylgja griþrofi,",
+        "armr es vára vargr."
+      ],
+      "english": {
+        "plain": [
+          "This is my second counsel:",
+          "swear no oath",
+          "unless it is a true one;",
+          "grim branches",
+          "grow from a broken pledge;",
+          "wretched is the wolf of vows."
+        ],
+        "bellows": [
+          "Then second I rede thee, to swear no oath",
+          "If true thou knowest it not;",
+          "Bitter the fate of the breaker of troth,",
+          "And poor is the wolf of his word."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "honor",
+      "checked": true
+    },
+    {
+      "id": "sigrdrifumal-33",
+      "numbering": {
+        "jonsson": 33,
+        "bellows": 33
+      },
+      "old_norse": [
+        "Þat ræð ek þér it níunda,",
+        "at þú náum bjargir,",
+        "hvars þú á foldu finnr,",
+        "hvárts eru sóttdauðir",
+        "eða eru sædauðir",
+        "eða eru vápndauðir verar."
+      ],
+      "old_norse_gering": [
+        "Þat ræþk þer et niunda, at þú nǫum bjargir,",
+        "hvars þu á foldu fiþr,",
+        "hvárts eru sóttdauþir eþa eru sædauþir",
+        "eþa vápndauþir verar."
+      ],
+      "english": {
+        "plain": [
+          "This is my ninth counsel:",
+          "care for the dead",
+          "wherever on earth you find them,",
+          "whether they died of sickness",
+          "or died at sea",
+          "or died by weapons."
+        ],
+        "bellows": [
+          "Then ninth I rede thee: burial render",
+          "If thou findest a fallen corpse,",
+          "Of sickness dead, or dead in the sea,",
+          "Or dead of weapons’ wounds."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "honor",
+      "checked": true
     }
   ]
 }

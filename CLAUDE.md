@@ -26,8 +26,9 @@ no goði can open it, keep a good rite in a few minutes, and put the phone down.
 - Modern translations (Larrington, Crawford, Orchard, Faulkes) are copyrighted.
   Don't copy from them.
 - Daily verses reach people at their lowest. Leave out any stanza that could
-  tell a lonely or despairing reader that their life isn't worth much. Hávamál
-  50 is excluded for this reason.
+  tell a lonely or despairing reader that their life isn't worth much, that
+  shows self-harm, or that mocks eating or bodies. Excluded so far: Hávamál 20,
+  50 and 138. The full poems in the lore reader still include them.
 - Each stanza carries two English versions (`plain`, line for line, and
   `bellows`) and two Old Norse editions. `old_norse_gering` is the one that's
   clearly free to publish.

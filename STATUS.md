@@ -6,9 +6,9 @@ state: active
 phase: "Phase 0: Prove the rite"
 progress: 0/6
 progress_unit: steps
-next: Review the first 30 daily verses (keep, change or cut), and start the 30 days
+next: Review the 60 daily verses (keep, change or cut), and start the 30 days
 blocked_on:
-resume: First 30 daily verses are drafted with audio; apply Mike's keep, change and cut answers, then draft the next 30.
+resume: 60 daily verses are drafted with audio; apply Mike's keep, change and cut answers, then draft the last 30 to reach 90.
 details: docs/decisions.md
 cadence: weekly
 url:

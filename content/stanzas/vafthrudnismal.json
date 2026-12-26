@@ -1,0 +1,73 @@
+{
+  "poem": "Vafþrúðnismál",
+  "editions": {
+    "old_norse": {
+      "editor": "Guðni Jónsson",
+      "source": "https://heimskringla.no",
+      "rights": "Medieval text. Editor's rights in this edition not cleared: clear it before release, or use old_norse_gering"
+    },
+    "old_norse_gering": {
+      "editor": "Karl Hildebrand and Hugo Gering",
+      "title": "Die Lieder der älteren Edda",
+      "source": "https://github.com/fjarri/poetic_edda",
+      "rights": "Editors died in 1875 and 1925: public domain by age. Long vowels changed from macrons to accents"
+    },
+    "bellows": {
+      "translator": "Henry Adams Bellows",
+      "title": "The Poetic Edda",
+      "year": 1923,
+      "source": "https://www.gutenberg.org/ebooks/73533",
+      "rights": "Public domain in the USA"
+    },
+    "plain": {
+      "translator": "Arinn draft",
+      "rights": "Folkshaven's own",
+      "reviewed": false
+    }
+  },
+  "stanzas": [
+    {
+      "id": "vafthrudnismal-25",
+      "numbering": {
+        "jonsson": 25,
+        "bellows": 25
+      },
+      "old_norse": [
+        "Dellingr heitir,",
+        "hann er Dags faðir,",
+        "en Nótt var Nörvi borin;",
+        "ný ok nið",
+        "skópu nýt regin",
+        "öldum at ártali."
+      ],
+      "old_norse_gering": [
+        "Dellingr heitir, hann es Dags faþir,",
+        "en Nǫ́tt vas Nǫrvi borin;",
+        "ný ok niþ skópu nýt regin",
+        "ǫldum at ártali."
+      ],
+      "english": {
+        "plain": [
+          "Delling is his name,",
+          "he is Day's father,",
+          "but Night was born to Nörr;",
+          "new moon and old",
+          "the kindly powers made",
+          "for people to count the year by."
+        ],
+        "bellows": [
+          "The father of day is Delling called,",
+          "And the night was begotten by Nor;",
+          "Full moon and old by the gods were fashioned,",
+          "To tell the time for men."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the world",
+      "checked": true
+    }
+  ]
+}

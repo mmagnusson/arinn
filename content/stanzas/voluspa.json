@@ -27,6 +27,100 @@
   },
   "stanzas": [
     {
+      "id": "voluspa-18",
+      "numbering": {
+        "jonsson": 18,
+        "bellows": 18
+      },
+      "old_norse": [
+        "Önd þau né áttu,",
+        "óð þau né höfðu,",
+        "lá né læti",
+        "né litu góða;",
+        "önd gaf Óðinn,",
+        "óð gaf Hænir,",
+        "lá gaf Lóðurr",
+        "ok litu góða."
+      ],
+      "old_norse_gering": [
+        "Ǫnd né ǫ́ttu, óþ né hǫfþu,",
+        "lǫ́ né læti né litu góþa;",
+        "ǫnd gaf Óþinn, óþ gaf Hœnir,",
+        "lǫ́ gaf Lóþurr ok litu goþa."
+      ],
+      "english": {
+        "plain": [
+          "Breath they did not have,",
+          "spirit they did not have,",
+          "no warmth, no bearing,",
+          "no healthy color;",
+          "breath Odin gave,",
+          "spirit Hœnir gave,",
+          "warmth Lóðurr gave,",
+          "and healthy color."
+        ],
+        "bellows": [
+          "Soul they had not, sense they had not,",
+          "Heat nor motion, nor goodly hue;",
+          "Soul gave Othin, sense gave Hönir,",
+          "Heat gave Lothur and goodly hue."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the gods",
+      "checked": true
+    },
+    {
+      "id": "voluspa-19",
+      "numbering": {
+        "jonsson": 19,
+        "bellows": 19
+      },
+      "old_norse": [
+        "Ask veit ek standa,",
+        "heitir Yggdrasill,",
+        "hár baðmr, ausinn",
+        "hvíta auri;",
+        "þaðan koma döggvar,",
+        "þærs í dala falla,",
+        "stendr æ yfir grænn",
+        "Urðarbrunni."
+      ],
+      "old_norse_gering": [
+        "Ask veitk standa, heitir Yggdrasils,",
+        "hǫ́r baþmr ausinn hvíta auri;",
+        "þaþan koma dǫggvar es í dali falla,",
+        "stendr æ of grœnn Urþar brunni."
+      ],
+      "english": {
+        "plain": [
+          "I know an ash that stands,",
+          "Yggdrasil is its name,",
+          "a tall tree, washed",
+          "with white clay;",
+          "from it come the dews",
+          "that fall in the valleys;",
+          "always green, it stands above",
+          "the well of Urd."
+        ],
+        "bellows": [
+          "An ash I know, Yggdrasil its name,",
+          "With water white is the great tree wet;",
+          "Thence come the dews that fall in the dales,",
+          "Green by Urth’s well does it ever grow."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "the world",
+      "checked": true
+    },
+    {
       "id": "voluspa-59",
       "numbering": {
         "jonsson": 59,
@@ -64,6 +158,53 @@
           "Rise all green from the waves again;",
           "The cataracts fall, and the eagle flies,",
           "And fish he catches beneath the cliffs."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "renewal",
+      "checked": true
+    },
+    {
+      "id": "voluspa-62",
+      "numbering": {
+        "jonsson": 62,
+        "bellows": 62
+      },
+      "old_norse": [
+        "Munu ósánir",
+        "akrar vaxa,",
+        "böls mun alls batna,",
+        "Baldr mun koma;",
+        "búa þeir Höðr ok Baldr",
+        "Hrofts sigtoftir,",
+        "vé valtíva.",
+        "Vituð ér enn - eða hvat?"
+      ],
+      "old_norse_gering": [
+        "Munu ósánir akrar vaxa,",
+        "bǫls mun alls batna, mun Baldr koma;",
+        "bua Hǫþr ok Baldr Hropts sigtoptir,",
+        "vé valtíva: vituþ enn eþa hvat?"
+      ],
+      "english": {
+        "plain": [
+          "Unsown",
+          "fields will grow,",
+          "all harm will be healed,",
+          "Baldr will come back;",
+          "Hod and Baldr will live",
+          "in Hropt's halls of victory,",
+          "the holy place of the gods.",
+          "Would you know more, or what?"
+        ],
+        "bellows": [
+          "Then fields unsowed bear ripened fruit,",
+          "All ills grow better, and Baldr comes back;",
+          "Baldr and Hoth dwell in Hropt’s battle-hall,",
+          "And the mighty gods: would you know yet more?"
         ]
       },
       "label": "attested",

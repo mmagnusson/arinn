@@ -2,20 +2,21 @@ from gen import *
 import subprocess,shutil,unicodedata
 src=json.load; R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../content/')
 ST={}
-for f in('havamal','voluspa'):
-    for s in json.load(open(R+f'stanzas/{f}.json'))['stanzas']: ST[s['id']]=s
-D=json.load(open(R+'daily/first-thirty.json'))['days']
+for f in os.listdir(R+'stanzas'):
+    for s in json.load(open(R+'stanzas/'+f))['stanzas']: ST[s['id']]=s
+D=sorted((d for f in os.listdir(R+'daily') for d in json.load(open(R+'daily/'+f))['days']),key=lambda d:d['day'])
 def spell(t):
-    t=re.sub(r'(?<=\w)-(?=\w)','',t).replace('- ',' ').replace(' -','').replace(':',',').replace(';',',')
+    t=re.sub(r'[\[\]?!“”"]','',t); t=re.sub(r'(?<=\w)-(?=\w)','',t).replace('- ',' ').replace(' -','').replace(':',',').replace(';',',')
     return re.sub(r'(?<=[bdðfghklmnpstvxþj])r\b','ur',t).strip()
-OV=[('ˌaldərˈeɪːjɪ','ˈaldreɪːjɪ'),('ˌalˈaː','ˈaːla'),('ɡhnjˈɛː','knjˈɛː')]
+OV=[('ˌalˈɪn','ˈaːlɪn'),('ˌœlˈyːr','ˈœːlyr'),('ˌalfˈyːm','ˈalʋym'),('ˌaldərˈeɪːjɪ','ˈaldreɪːjɪ'),('ˌalˈaː','ˈaːla'),('ɡhnjˈɛː','knjˈɛː')]
 def phon(t):
     x=' '.join(''.join(q) for q in P.phonemize('is',spell(t))).replace('#','')
     for a,b in OV: x=x.replace(a,b)
     return unicodedata.normalize('NFC',re.sub('ər','r',x))
 if __name__=='__main__':
-    O=R+'audio/practice/verses/'; os.makedirs(O,exist_ok=True); cues={}; v=V('salka'); log=[]
-    for d in D:
+    O=R+'audio/practice/verses/'; os.makedirs(O,exist_ok=True); cf=R+'audio/verse-cues.json'; cues=json.load(open(cf)) if os.path.exists(cf) else {}; v=V('salka'); log=[]
+    for d in D:  # makes only what's missing: delete an MP3 to redo it
+        if all(f"day{d['day']:02d}-{t}" in cues and os.path.exists(O+f"day{d['day']:02d}-{t}.mp3") for t in 'ns'): continue
         s=ST[d['stanza']]; a,b=d['card_lines']
         for tag,ls,gap in(('n',1.15,.38),('s',1.7,.8)):
             pcs=[];t=0;c=[]
@@ -24,5 +25,5 @@ if __name__=='__main__':
                 if tag=='n': log.append((d['day'],l,p))
             sf.write('/tmp/t.wav',np.concatenate(pcs),22050); n=f"day{d['day']:02d}-{tag}"
             subprocess.run(['ffmpeg','-y','-loglevel','error','-i','/tmp/t.wav','-ac','1','-b:a','40k',O+n+'.mp3'],check=True); cues[n]=c
-    json.dump(cues,open(R+'audio/verse-cues.json','w'))
+    json.dump(cues,open(cf,'w'))
     for d,l,p in log: print(d,l,'|',p)

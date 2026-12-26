@@ -1,0 +1,396 @@
+{
+  "set": "Second thirty",
+  "note": "Mike approves each verse before it ships. The context lines and deeds are Arinn's own words, not from the sources.",
+  "days": [
+    {
+      "day": 31,
+      "stanza": "voluspa-19",
+      "theme": "The world",
+      "card_lines": [
+        1,
+        8
+      ],
+      "context": "Morning dew falls from the world tree. The seeress puts the sacred in your own back yard.",
+      "deed": "Step outside before you look at a screen.",
+      "approved": false,
+      "audio": "audio/practice/verses/day31-n.mp3"
+    },
+    {
+      "day": 32,
+      "stanza": "havamal-6",
+      "theme": "Wisdom",
+      "card_lines": [
+        1,
+        9
+      ],
+      "context": "Good sense is called a friend here, and the one friend who never leaves.",
+      "deed": "Know something today without saying so.",
+      "approved": false,
+      "audio": "audio/practice/verses/day32-n.mp3"
+    },
+    {
+      "day": 33,
+      "stanza": "havamal-128",
+      "theme": "Joy",
+      "card_lines": [
+        5,
+        7
+      ],
+      "context": "The shortest counsel in the poem. The hard half is the first one.",
+      "deed": "When a rival stumbles today, leave it alone.",
+      "approved": false,
+      "audio": "audio/practice/verses/day33-n.mp3"
+    },
+    {
+      "day": 34,
+      "stanza": "sigrdrifumal-22",
+      "theme": "Kin",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "A valkyrie's advice, from a world of blood feud. Her first rule is to go easy on family.",
+      "deed": "Let one old family grievance go unmentioned.",
+      "approved": false,
+      "audio": "audio/practice/verses/day34-n.mp3"
+    },
+    {
+      "day": 35,
+      "stanza": "havamal-141",
+      "theme": "Work and home",
+      "card_lines": [
+        1,
+        7
+      ],
+      "context": "Odin, after he won the runes. Momentum, in seven lines.",
+      "deed": "Start with the smallest part of the job.",
+      "approved": false,
+      "audio": "audio/practice/verses/day35-n.mp3"
+    },
+    {
+      "day": 36,
+      "stanza": "havamal-35",
+      "theme": "Hospitality",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "The guest's side of the bargain. Leaving well is a gift too.",
+      "deed": "End one visit, call or meeting a little early.",
+      "approved": false,
+      "audio": "audio/practice/verses/day36-n.mp3"
+    },
+    {
+      "day": 37,
+      "stanza": "havamal-124",
+      "theme": "Friendship",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Honesty is what turns a friend into kin.",
+      "deed": "Tell a friend one true thing, kindly.",
+      "approved": false,
+      "audio": "audio/practice/verses/day37-n.mp3"
+    },
+    {
+      "day": 38,
+      "stanza": "fafnismal-30",
+      "theme": "Courage",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Sigurd to Regin, who had been boasting about the sword he forged.",
+      "deed": "Use the tools you already have.",
+      "approved": false,
+      "audio": "audio/practice/verses/day38-n.mp3"
+    },
+    {
+      "day": 39,
+      "stanza": "havamal-103",
+      "theme": "Hospitality",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "A portrait of a good host: glad, sharp and full of stories.",
+      "deed": "Tell someone a good story about somebody else.",
+      "approved": false,
+      "audio": "audio/practice/verses/day39-n.mp3"
+    },
+    {
+      "day": 40,
+      "stanza": "havamal-25",
+      "theme": "Friendship",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "The Thing is the assembly, where you needed people to stand up for you.",
+      "deed": "Stand up for someone who isn't in the room.",
+      "approved": false,
+      "audio": "audio/practice/verses/day40-n.mp3"
+    },
+    {
+      "day": 41,
+      "stanza": "havamal-63",
+      "theme": "Wisdom",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Two rules in one stanza: be curious, and keep a secret.",
+      "deed": "Ask a question you'd normally pretend to know the answer to.",
+      "approved": false,
+      "audio": "audio/practice/verses/day41-n.mp3"
+    },
+    {
+      "day": 42,
+      "stanza": "sigrdrifumal-23",
+      "theme": "Honor",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "A “wolf of vows” is an oath-breaker, an outlaw to his own word.",
+      "deed": "Make one promise small enough to keep, and keep it.",
+      "approved": false,
+      "audio": "audio/practice/verses/day42-n.mp3"
+    },
+    {
+      "day": 43,
+      "stanza": "havamal-116",
+      "theme": "Work and home",
+      "card_lines": [
+        5,
+        7
+      ],
+      "context": "Even Odin tells you to pack a lunch.",
+      "deed": "Get tomorrow ready tonight.",
+      "approved": false,
+      "audio": "audio/practice/verses/day43-n.mp3"
+    },
+    {
+      "day": 44,
+      "stanza": "voluspa-18",
+      "theme": "The gods",
+      "card_lines": [
+        1,
+        8
+      ],
+      "context": "The first two people, Ask and Embla, were driftwood on a beach. Three gods gave them life. The exact sense of some of these gifts is uncertain.",
+      "deed": "Take three slow breaths, and mean them.",
+      "approved": false,
+      "audio": "audio/practice/verses/day44-n.mp3"
+    },
+    {
+      "day": 45,
+      "stanza": "havamal-56",
+      "theme": "Wisdom",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Odin knew his own fate, and he says it didn't make him happy.",
+      "deed": "Put off one worry until its proper day.",
+      "approved": false,
+      "audio": "audio/practice/verses/day45-n.mp3"
+    },
+    {
+      "day": 46,
+      "stanza": "havamal-126",
+      "theme": "Work and home",
+      "card_lines": [
+        5,
+        10
+      ],
+      "context": "A thousand years ago, someone was already tired of customer complaints.",
+      "deed": "Thank someone whose work you usually only notice when it goes wrong.",
+      "approved": false,
+      "audio": "audio/practice/verses/day46-n.mp3"
+    },
+    {
+      "day": 47,
+      "stanza": "havamal-29",
+      "theme": "Moderation",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "The verb is the one used for chanting. Loose talk works like a spell against yourself.",
+      "deed": "Wait one breath before you answer.",
+      "approved": false,
+      "audio": "audio/practice/verses/day47-n.mp3"
+    },
+    {
+      "day": 48,
+      "stanza": "havamal-72",
+      "theme": "Kin",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Runestones along the old roads say exactly this: so-and-so raised this stone after his father.",
+      "deed": "Say the name of someone you want remembered.",
+      "approved": false,
+      "audio": "audio/practice/verses/day48-n.mp3"
+    },
+    {
+      "day": 49,
+      "stanza": "vafthrudnismal-25",
+      "theme": "The world",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "The moon is a gift, and it's for telling time. This is the calendar's own verse.",
+      "deed": "Find the moon tonight, and say what it's doing.",
+      "approved": false,
+      "audio": "audio/practice/verses/day49-n.mp3"
+    },
+    {
+      "day": 50,
+      "stanza": "havamal-14",
+      "theme": "Moderation",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Odin, telling a story against himself.",
+      "deed": "Laugh at one of your own mistakes.",
+      "approved": false,
+      "audio": "audio/practice/verses/day50-n.mp3"
+    },
+    {
+      "day": 51,
+      "stanza": "havamal-122",
+      "theme": "Moderation",
+      "card_lines": [
+        5,
+        7
+      ],
+      "context": "Written long before comment sections.",
+      "deed": "Leave one argument unanswered.",
+      "approved": false,
+      "audio": "audio/practice/verses/day51-n.mp3"
+    },
+    {
+      "day": 52,
+      "stanza": "sigrdrifumal-33",
+      "theme": "Honor",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "No conditions. Whoever they were, you owe them that much.",
+      "deed": "Tend a grave, or a photograph, or a memory.",
+      "approved": false,
+      "audio": "audio/practice/verses/day52-n.mp3"
+    },
+    {
+      "day": 53,
+      "stanza": "hyndluljod-3",
+      "theme": "The gods",
+      "card_lines": [
+        1,
+        8
+      ],
+      "context": "Freyja, on Odin. Nobody gets every gift.",
+      "deed": "Name the gift you got, and use it.",
+      "approved": false,
+      "audio": "audio/practice/verses/day53-n.mp3"
+    },
+    {
+      "day": 54,
+      "stanza": "havamal-39",
+      "theme": "Giving",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Even the most generous person likes to be given something.",
+      "deed": "Give to someone who is always the one giving.",
+      "approved": false,
+      "audio": "audio/practice/verses/day54-n.mp3"
+    },
+    {
+      "day": 55,
+      "stanza": "grimnismal-4",
+      "theme": "The world",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "The poem means the land of the gods. Many heathens hear it about the ground they stand on.",
+      "deed": "Pick up some litter, and count it as an offering.",
+      "approved": false,
+      "audio": "audio/practice/verses/day55-n.mp3"
+    },
+    {
+      "day": 56,
+      "stanza": "havamal-69",
+      "theme": "Joy",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "The poem looks for what's still there.",
+      "deed": "Write down one thing you still have.",
+      "approved": false,
+      "audio": "audio/practice/verses/day56-n.mp3"
+    },
+    {
+      "day": 57,
+      "stanza": "havamal-53",
+      "theme": "Wisdom",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "One of the hardest stanzas to pin down. Most readers take it as: nobody has all the wisdom, so go easy.",
+      "deed": "Assume the person who's wrong is missing something, not hiding something.",
+      "approved": false,
+      "audio": "audio/practice/verses/day57-n.mp3"
+    },
+    {
+      "day": 58,
+      "stanza": "grimnismal-35",
+      "theme": "The world",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "The same tree the seeress calls always green. Both are true at once.",
+      "deed": "Check on someone who always seems fine.",
+      "approved": false,
+      "audio": "audio/practice/verses/day58-n.mp3"
+    },
+    {
+      "day": 59,
+      "stanza": "havamal-4",
+      "theme": "Hospitality",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "After the fire comes the washing, and then the listening.",
+      "deed": "Put your phone away for one whole meal.",
+      "approved": false,
+      "audio": "audio/practice/verses/day59-n.mp3"
+    },
+    {
+      "day": 60,
+      "stanza": "voluspa-62",
+      "theme": "Renewal",
+      "card_lines": [
+        1,
+        7
+      ],
+      "context": "Hod is the one who killed Baldr. In the new world the two of them share a house.",
+      "deed": "Take one step toward someone you've fallen out with.",
+      "approved": false,
+      "audio": "audio/practice/verses/day60-n.mp3"
+    }
+  ]
+}
