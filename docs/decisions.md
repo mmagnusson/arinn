@@ -9,6 +9,7 @@
 | 2026-12-26 | **Bilingual, Old Norse and English.** The end state is Old Norse as a sacred language, as Hebrew is for Jews and Latin for Catholics. See `docs/old-norse.md`. |
 | 2026-12-26 | **Pronunciation: modern Icelandic**, with Old Norse spelling. Confirmed by Mike after hearing the samples. |
 | 2026-12-26 | **Build the test app now,** beside Phase 0 instead of after it. Mike asked for as much as possible, so he can critique it. |
+| 2026-12-26 | **Reading voice: ask on first open.** A woman's or a man's, with neither picked for the user. |
 
 ## Open
 

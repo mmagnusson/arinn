@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react'
-import { hearth } from './content.ts'
+import { icons } from './art.tsx'
+import { play, stop } from './audio.ts'
+import { hearth, phrase } from './content.ts'
 import { addDays } from './feasts.ts'
 import { ReckPick } from './feasts-screen.tsx'
-import { backup, get, now, restore, set, storage, today, uid, useStore, wipe } from './store.ts'
+import { backup, get, now, restore, set, storage, today, uid, useStore, wipe, type Voice } from './store.ts'
 import { copy, go, LangSwitch, Screen, Seg, Sheet, SpeedSwitch, VoiceSwitch } from './ui.tsx'
 import { upcoming } from './feasts.ts'
 
@@ -44,11 +46,16 @@ export function Notes() {
 }
 
 export function Welcome() {
-  const [i, setI] = useState(0), end = (h: string) => { set({ seen: true }); go(h) }
+  const [i, setI] = useState(0), [picked, setPicked] = useState<Voice | null>(null), first = phrase('heill-dagr').verse
+  const hear = (v: Voice) => { stop(); set({ voice: v }); setPicked(v); play('wel-' + v, first.clip!) }
+  const end = (h: string) => { set({ seen: true }); go(h) }
   return <main className="wel" id="main">
     <svg className="wf" viewBox="0 0 120 150" aria-hidden="true"><path d="M60 10c10 30 40 46 40 80a40 40 0 0 1-80 0c0-20 12-29 19-46 8 10 11 18 12 26 9-16 13-36 9-60z" fill="#e8b23a" /><path d="M60 66c5 15 20 22 20 40a20 20 0 0 1-40 0c0-13 12-22 20-40z" fill="#fff3cc" /><path d="M22 132h76l-9 14H31z" fill="#fff" /></svg>
     {i === 0 && <><h1>Arinn</h1><p className="lead">A hearth to come home to. A short rite morning and evening, a verse, your dead, and the feasts of the year.</p><p>Read it in Old Norse, English or both.</p><LangSwitch /><button type="button" className="gold" onClick={() => setI(1)}>Next</button></>}
-    {i === 1 && <><h1>When is Yule?</h1><p className="lead">Heathens count the year in different ways. Pick yours. You can change it later.</p><ReckPick /><button type="button" className="gold" onClick={() => setI(2)}>Next</button></>}
-    {i === 2 && <><h1>Where are you starting?</h1><button type="button" className="gold" onClick={() => end('night-1')}>I’m new. Take me through nine nights</button><button type="button" className="ghost" onClick={() => end('today')}>I have a practice already</button><p>There are no accounts, no ads and no streaks to lose. What you write stays on this device.</p></>}
+    {i === 1 && <><h1>Who should read to you?</h1><p className="lead">Tap a voice to hear it say <span lang="non">{first.on[0]}</span></p>
+      <div className="vo" role="group" aria-label="Voice">{([['woman', 'A woman'], ['man', 'A man']] as const).map(([v, t]) => <button type="button" key={v} aria-pressed={picked === v} onClick={() => hear(v)}>{icons.play}<b>{t}</b></button>)}</div>
+      <p>Both are computer voices. You can switch any time.</p><button type="button" className="gold" disabled={!picked} onClick={() => { stop(); setI(2) }}>Next</button></>}
+    {i === 2 && <><h1>When is Yule?</h1><p className="lead">Heathens count the year in different ways. Pick yours. You can change it later.</p><ReckPick /><button type="button" className="gold" onClick={() => setI(3)}>Next</button></>}
+    {i === 3 && <><h1>Where are you starting?</h1><button type="button" className="gold" onClick={() => end('night-1')}>I’m new. Take me through nine nights</button><button type="button" className="ghost" onClick={() => end('today')}>I have a practice already</button><p>There are no accounts, no ads and no streaks to lose. What you write stays on this device.</p></>}
   </main>
 }
