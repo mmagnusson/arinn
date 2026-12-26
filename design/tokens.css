@@ -1,0 +1,11 @@
+/* Arinn color scheme. Chosen 2026-12-26. */
+:root {
+  --green: #1f4d2c;       /* headings, buttons, main cards */
+  --green-soft: #eef4ee;  /* quiet panels */
+  --gold: #b8860b;        /* current step, small ornaments; not for small text */
+  --gold-text: #8a6408;   /* gold dark enough to read on white */
+  --gold-soft: #fbf3da;   /* the day's deed */
+  --white: #ffffff;
+  --ink: #151a16;         /* body text */
+  --ink-quiet: #4d5850;   /* captions and sources */
+}

@@ -1,0 +1,52 @@
+# CLAUDE.md
+
+## What this repo is
+
+Arinn, a daily practice app for Norse heathens. Done means two tired people with
+no goði can open it, keep a good rite in a few minutes, and put the phone down.
+
+## How work is organized
+
+- `PLAN.md` — phases, each with a "done when". Don't start a phase before the
+  one before it is done, unless Mike says so.
+- `STATUS.md` — where things stand right now (read by Project Commander).
+- `docs/decisions.md` — settled and open decisions. Don't reopen settled ones.
+
+## Content rules
+
+- **Never write verse text from memory.** Copy it from the named public-domain
+  edition and set `checked: true` only after comparing it with the source.
+- Every stanza keeps its `id` forever. Edition numbers go in `numbering`,
+  because editions disagree (Bellows' Sigrdrífumál 2 is 3 in others).
+- Every claim gets one label: `attested`, `scholarship`, `modern-practice` or
+  `unknown`. "The sources don't say" is a good answer.
+- Modern translations (Larrington, Crawford, Orchard, Faulkes) are copyrighted.
+  Don't copy from them.
+- Mike signs off on every rite and answer before it ships.
+- Run `node scripts/check-content.mjs` before each commit.
+
+## App rules
+
+- Phase 1 sends nothing off the device: no account, analytics or ads.
+- Colors come from `design/tokens.css`.
+- The app never speaks as a god and never rules on what a household must do.
+
+## Status
+
+- At the start of a session, read `STATUS.md` to see where things stand and
+  what's next.
+- Before the last commit or push of a session, update the `STATUS.md` header:
+  `state`, `phase`, `progress`, `next`, `blocked_on`, `resume`, and `updated`
+  (today's date, YYYY-MM-DD).
+- Keep `next` to one concrete action and `resume` to one sentence a fresh
+  session can act on.
+- `STATUS.md` lives on the branch where the work is happening.
+
+## Never commit
+
+- Passwords, API keys, tokens or `.env` files. Commit a `.env.example` with
+  blank values instead.
+- An employer's or client's internal material.
+- Contact lists or other people's personal details, including testers' names
+  and anyone's real ancestor roll.
+- Anything a package manager can restore, such as `node_modules/`.

@@ -1,0 +1,28 @@
+{
+  "poem": "Sigrdrífumál",
+  "translation": {
+    "translator": "Henry Adams Bellows",
+    "title": "The Poetic Edda",
+    "year": 1923,
+    "rights": "Public domain in the USA",
+    "source": "https://sacred-texts.com/neu/poe/poe25.htm"
+  },
+  "stanzas": [
+    {
+      "id": "sigrdrifumal-hail-day",
+      "numbering": { "bellows": 2 },
+      "text": ["Hail, day! Hail, sons of day!", "And night and her daughter now!", "Look on us here with loving eyes,", "That waiting we victory win."],
+      "label": "attested",
+      "use": ["morning"],
+      "checked": true
+    },
+    {
+      "id": "sigrdrifumal-hail-gods",
+      "numbering": { "bellows": 3 },
+      "text": ["Hail to the gods! Ye goddesses, hail,", "And all the generous earth!", "Give to us wisdom and goodly speech,", "And healing hands, life-long."],
+      "label": "attested",
+      "use": ["morning", "feast"],
+      "checked": true
+    }
+  ]
+}
