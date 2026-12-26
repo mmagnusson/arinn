@@ -1,6 +1,7 @@
 import os,sys; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from verses_audio import *
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../content/')
+O=R+'audio/practice/names/'; os.makedirs(O,exist_ok=True)  # hearing.mp3 (Völuspá 1, lines 1-2) was made by hand with the same voice
 import re
 j=lambda f:json.load(open(R+'lore/'+f))
 W=[p['on'] for p in j('powers.json')['powers']]+[f['on'] for f in j('feasts.json')['feasts'].values()]+[r['name'] for r in j('runes.json')['runes']]+['sunnudagr','mánadagr','týsdagr','óðinsdagr','þórsdagr','frjádagr','laugardagr','blót','minni','arinn']
