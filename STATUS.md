@@ -6,9 +6,9 @@ state: active
 phase: "Phase 0: Prove the rite"
 progress: 0/6
 progress_unit: steps
-next: Review the 90 daily verses (keep, change or cut), and start the 30 days
+next: Try the test app and send back notes (pencil on each screen), then review the 90 verses
 blocked_on:
-resume: All 90 daily verses are drafted with audio; apply Mike's keep, change and cut answers, then replace whatever he cut.
+resume: A first test version of every screen is built (npm run dev); apply Mike's notes on the app and his keep, change and cut answers on the 90 verses.
 details: docs/decisions.md
 cadence: weekly
 url:
@@ -18,4 +18,5 @@ updated: 2026-12-26
 
 # Status notes
 
-The rite is a first draft, now in Old Norse and English. No app code yet, on purpose: see PLAN.md, Phase 0.
+The rite is a first draft, now in Old Norse and English. The app is a first test version, built early
+at Mike's request. All writing in it is a draft, and no fluent reader has checked the Old Norse or the voices.

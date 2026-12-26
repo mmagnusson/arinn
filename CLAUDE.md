@@ -35,6 +35,15 @@ no goði can open it, keep a good rite in a few minutes, and put the phone down.
 - Mike signs off on every rite and answer before it ships.
 - Run `node scripts/check-content.mjs` before each commit.
 
+## The app
+
+- `npm install`, then `npm run dev`. `npm run build` checks the content and types first.
+- `src/feasts.ts` and `src/astro.ts` work out every date on the device. Compare any change with an astronomy library.
+- `src/store.ts` holds everything the user saves, under one localStorage key. Keep old saves loading.
+- `content/rites/hearth.json` is what the app plays, and `hearth-rite.md` is the same rite for print. Change both.
+- `npm run build:pack` makes `dist-pack/`, the build behind Mike's private test link (audio in a few packs).
+- Settings has a test clock, and the pencil on each screen saves notes that Mike can paste into a chat.
+
 ## App rules
 
 - Phase 1 sends nothing off the device: no account, analytics or ads.

@@ -1,0 +1,82 @@
+{
+ "id": "hearth",
+ "title": "The hearth rite",
+ "label": "modern-practice",
+ "status": "draft",
+ "note": "The app plays this file. hearth-rite.md is the same rite for reading and printing. Change both together.",
+ "offering": [
+  "To the gods, to the wights of this place,",
+  "and to those who came before us."
+ ],
+ "morning": [
+  {
+   "do": "Light the flame.",
+   "then": "Stand quiet for one breath.",
+   "flame": "on"
+  },
+  {
+   "do": "Say it, together if you can.",
+   "stanza": "sigrdrifumal-hail-day"
+  },
+  {
+   "do": "And the second verse.",
+   "stanza": "sigrdrifumal-hail-gods"
+  },
+  {
+   "do": "Name one deed you'll do today.",
+   "then": "Say it out loud.",
+   "input": "deed"
+  },
+  {
+   "do": "Put out the flame.",
+   "flame": "off"
+  }
+ ],
+ "evening": [
+  {
+   "do": "Light the flame. Fill the cup.",
+   "then": "Water, milk, ale, whatever the house has.",
+   "flame": "on"
+  },
+  {
+   "do": "Pour a little into the bowl and say:",
+   "offering": true,
+   "phrase": "gjof-vid-gjof"
+  },
+  {
+   "do": "Name one of the dead, and one true thing about them.",
+   "input": "dead"
+  },
+  {
+   "do": "Then say:",
+   "stanza": "havamal-cattle-die"
+  },
+  {
+   "do": "How did the deed go?",
+   "input": "check"
+  },
+  {
+   "do": "Share what's left in the cup. Put out the flame.",
+   "then": "Pour the bowl outside, at the foot of a tree or on open ground.",
+   "flame": "off"
+  }
+ ],
+ "short": [
+  {
+   "do": "Light the flame.",
+   "flame": "on"
+  },
+  {
+   "do": "Say one line.",
+   "phrase": {
+    "morning": "heill-dagr",
+    "evening": "gjof-vid-gjof"
+   }
+  },
+  {
+   "do": "Put out the flame.",
+   "then": "That counts.",
+   "flame": "off"
+  }
+ ]
+}

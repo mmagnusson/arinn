@@ -1,0 +1,89 @@
+{
+ "id": "blot",
+ "title": "Blót",
+ "label": "modern-practice",
+ "status": "draft",
+ "source": "The cups follow the order Snorri gives at Hlaðir: gods first, then dead kin (Hákonar saga góða 14). Snorri was a Christian writing about 250 years later. Everything else here is modern.",
+ "occasions": [
+  {
+   "id": "any",
+   "name": "Any day",
+   "why": "We're here because it's good to be here, and because a gift asks for a gift.",
+   "powers": [
+    "odin",
+    "thor",
+    "frey"
+   ]
+  },
+  {
+   "id": "yule",
+   "name": "Yule",
+   "why": "It's the dark of the year. We light a fire in it, and we ask for a good year and peace.",
+   "powers": [
+    "odin",
+    "frey",
+    "njord"
+   ]
+  },
+  {
+   "id": "disir",
+   "name": "For the dísir",
+   "why": "We've come to honor the women who came before us, and who watch over this line.",
+   "powers": [
+    "disir",
+    "freyja",
+    "frigg"
+   ]
+  },
+  {
+   "id": "summer",
+   "name": "Summer Nights",
+   "why": "Summer is opening. We ask for victory in the work ahead.",
+   "powers": [
+    "odin",
+    "thor",
+    "frey"
+   ]
+  },
+  {
+   "id": "winter",
+   "name": "Winter Nights",
+   "why": "Summer is done. We give thanks for what came in, and we call our dead to the table.",
+   "powers": [
+    "frey",
+    "disir",
+    "alfar"
+   ]
+  },
+  {
+   "id": "thanks",
+   "name": "Giving thanks",
+   "why": "Something good came to us, and we haven't forgotten who helped.",
+   "powers": [
+    "thor",
+    "frey",
+    "landvaettir"
+   ]
+  },
+  {
+   "id": "memory",
+   "name": "Remembering someone",
+   "why": "We're here for someone who has died. We'll say their name tonight.",
+   "powers": [
+    "odin",
+    "freyja",
+    "disir"
+   ]
+  },
+  {
+   "id": "home",
+   "name": "A new home",
+   "why": "We're new on this ground. We've come to greet whoever was here first.",
+   "powers": [
+    "landvaettir",
+    "thor",
+    "frigg"
+   ]
+  }
+ ]
+}

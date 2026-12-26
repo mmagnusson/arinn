@@ -1,0 +1,278 @@
+{
+ "status": "draft",
+ "reckonings": [
+  {
+   "id": "nordberg",
+   "name": "Old moon count",
+   "by": "After Andreas Nordberg",
+   "short": "Yule is the full moon after the first new moon after the winter solstice. The other feasts are counted the same way.",
+   "label": "scholarship",
+   "note": "Nordberg argues for Yule and Disting this way. Using the same count for Winter Nights and Summer Nights is common among heathens who follow him."
+  },
+  {
+   "id": "troth",
+   "name": "The Troth's example",
+   "by": "From the Troth's holiday page",
+   "short": "Yule at the solstice, Midwinter a moon later, and full moons for most of the rest.",
+   "label": "modern-practice",
+   "note": "The Troth offers its table as one way to do it, not as a rule."
+  },
+  {
+   "id": "icelandic",
+   "name": "Icelandic calendar",
+   "by": "The week-based year still printed in Iceland",
+   "short": "Summer starts on a Thursday in April, winter on a Saturday in October. No moon needed.",
+   "label": "attested",
+   "note": "Written down after Iceland turned Christian, and moved when the modern calendar came in. It has no separate Yule night, so Midwinter Night stands in: Snorri says Yule used to be held then."
+  },
+  {
+   "id": "sun",
+   "name": "Sun and fixed dates",
+   "by": "The simple way",
+   "short": "Yule and Midsummer at the solstices. Winter on October 14 and summer on April 14, as on old calendar sticks.",
+   "label": "modern-practice",
+   "note": "Easy to plan around. The October and April dates come from Christian-era calendar sticks."
+  }
+ ],
+ "feasts": {
+  "winter-nights": {
+   "name": "Winter Nights",
+   "on": "Vetrnætr",
+   "line": "Summer is over. The household turns inward.",
+   "occasion": "winter",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Snorri has Odin command a sacrifice toward winter, for a good year.",
+     "source": "Ynglinga saga 8"
+    },
+    {
+     "label": "attested",
+     "text": "In one saga, a chieftain holds a feast at Winter Nights and sacrifices to Frey.",
+     "source": "Gísla saga"
+    },
+    {
+     "label": "attested",
+     "text": "Another saga puts a sacrifice to the dísir at Winter Nights.",
+     "source": "Víga-Glúms saga 6"
+    },
+    {
+     "label": "attested",
+     "text": "A Christian poet traveling in Sweden around 1020 is turned away from farm after farm, because the households are holding an álfablót.",
+     "source": "Sigvatr Þórðarson, Austrfararvísur"
+    },
+    {
+     "label": "unknown",
+     "text": "What was said at any of these. No one wrote it down."
+    }
+   ],
+   "keep": [
+    "Clean the house and the hearth before dark.",
+    "Set a place for the dead of your family.",
+    "Give the dísir and álfar the first of the meal."
+   ]
+  },
+  "yule": {
+   "name": "Yule",
+   "on": "Jól",
+   "line": "The longest dark, kept with fire, ale and company.",
+   "occasion": "yule",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Snorri says Yule used to begin on midwinter night and last three nights, until King Hákon moved it to match Christmas.",
+     "source": "Hákonar saga góða 13"
+    },
+    {
+     "label": "attested",
+     "text": "A poem from around 900 already speaks of drinking Yule.",
+     "source": "Haraldskvæði"
+    },
+    {
+     "label": "attested",
+     "text": "Men laid their hands on a boar on Yule Eve and swore oaths.",
+     "source": "Helgakviða Hjörvarðssonar, prose"
+    },
+    {
+     "label": "scholarship",
+     "text": "Andreas Nordberg places the old feast at the full moon after the first new moon after the solstice.",
+     "source": "Jul, disting och förkyrklig tideräkning, 2006"
+    },
+    {
+     "label": "modern-practice",
+     "text": "Many heathens keep twelve nights from the solstice."
+    }
+   ],
+   "keep": [
+    "Put out every light, then light one flame and pass it round.",
+    "Raise a cup til árs ok friðar, for a good year and peace.",
+    "Leave food and drink out overnight."
+   ]
+  },
+  "midwinter": {
+   "name": "Midwinter",
+   "on": "Miðvetr",
+   "line": "The cold middle of the year.",
+   "occasion": "any",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Snorri has Odin command a sacrifice at midwinter, for growth.",
+     "source": "Ynglinga saga 8"
+    },
+    {
+     "label": "modern-practice",
+     "text": "The Troth puts Midwinter at the full moon after the first new moon after the solstice. That is the night Nordberg calls Yule.",
+     "source": "thetroth.org"
+    }
+   ],
+   "keep": [
+    "Look over your stores, and share some.",
+    "Ask for a good growing year."
+   ]
+  },
+  "thorri": {
+   "name": "Midwinter Night",
+   "on": "Þorri",
+   "line": "The first day of Þorri, the hard month.",
+   "occasion": "yule",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Snorri says Yule used to begin on midwinter night.",
+     "source": "Hákonar saga góða 13"
+    },
+    {
+     "label": "attested",
+     "text": "A medieval story says King Þorri's people sacrificed to him at midwinter for snow and good skiing.",
+     "source": "Hversu Noregr byggðisk"
+    },
+    {
+     "label": "modern-practice",
+     "text": "The Þorrablót dinners held in Iceland today were started in the 1800s."
+    }
+   ],
+   "keep": [
+    "Eat the food your grandparents ate in winter.",
+    "Raise a cup to the old and stubborn."
+   ]
+  },
+  "disting": {
+   "name": "Disting",
+   "on": "Dísaþing",
+   "line": "The dísir, the market, and the first hint of spring.",
+   "occasion": "disir",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Snorri says the great sacrifice at Uppsala was in the month of Gói, for peace and for the king's victory, with an assembly and a market.",
+     "source": "Óláfs saga helga 77"
+    },
+    {
+     "label": "scholarship",
+     "text": "Nordberg puts it at the third full moon, counting Yule's as the first.",
+     "source": "2006"
+    },
+    {
+     "label": "unknown",
+     "text": "How ordinary households kept it, if they did."
+    }
+   ],
+   "keep": [
+    "Honor the mothers of your line by name.",
+    "Bless your tools before the year's work."
+   ]
+  },
+  "goi": {
+   "name": "First day of Gói",
+   "on": "Gói",
+   "line": "The women's month begins.",
+   "occasion": "disir",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Snorri puts the great sacrifice at Uppsala in Gói.",
+     "source": "Óláfs saga helga 77"
+    },
+    {
+     "label": "modern-practice",
+     "text": "In Iceland the day is now Women's Day."
+    }
+   ],
+   "keep": [
+    "Honor the mothers of your line by name."
+   ]
+  },
+  "summer-nights": {
+   "name": "Summer Nights",
+   "on": "Sigrblót",
+   "line": "Summer opens. Ask for victory in what you're about to do.",
+   "occasion": "summer",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Snorri calls the sacrifice at the start of summer sigrblót, the sacrifice for victory.",
+     "source": "Ynglinga saga 8"
+    },
+    {
+     "label": "attested",
+     "text": "Old Norse law and calendars split the year in two, summer and winter."
+    },
+    {
+     "label": "modern-practice",
+     "text": "Some heathens keep Ostara now. An English monk names a goddess Eostre, but no Norse source does."
+    }
+   ],
+   "keep": [
+    "Name the thing you mean to win this summer.",
+    "Eat outside, whatever the weather."
+   ]
+  },
+  "midsummer": {
+   "name": "Midsummer",
+   "on": "Miðsumar",
+   "line": "The long light.",
+   "occasion": "any",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Snorri mentions a midsummer sacrifice at Mære in Norway.",
+     "source": "Óláfs saga Tryggvasonar"
+    },
+    {
+     "label": "unknown",
+     "text": "What happened at it. The evidence is thin."
+    },
+    {
+     "label": "modern-practice",
+     "text": "Bonfires, flowers and staying up late are later folk custom, and good ones."
+    }
+   ],
+   "keep": [
+    "Build a fire and stay up with it.",
+    "Thank the wights of your land by walking it."
+   ]
+  },
+  "harvest": {
+   "name": "Harvest",
+   "on": "Haust",
+   "line": "The work comes in.",
+   "occasion": "any",
+   "claims": [
+    {
+     "label": "modern-practice",
+     "text": "A harvest feast is modern practice for heathens. The Troth puts it at the full moon nearest the autumn equinox.",
+     "source": "thetroth.org"
+    },
+    {
+     "label": "unknown",
+     "text": "Whether there was one old Norse harvest feast held everywhere."
+    }
+   ],
+   "keep": [
+    "Bring something you grew, made or finished.",
+    "Give the first share away."
+   ]
+  }
+ }
+}

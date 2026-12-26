@@ -43,6 +43,26 @@ for (const file of readdirSync(join(root, 'phrases')).filter(f => f.endsWith('.j
   }
 }
 
+const load = p => { try { return JSON.parse(readFileSync(join(root, p), 'utf8')); } catch (e) { fail(p, `not valid JSON (${e.message})`); return null; } };
+const claims = (file, id, list) => { for (const c of list ?? []) { if (!LABELS.includes(c.label)) fail(file, `${id} has an unknown label: ${c.label}`); if (!c.text) fail(file, `${id} has an empty claim`); } if (!list?.length) fail(file, `${id} makes no labeled claims`); };
+const poemIds = new Set(); let poemStanzas = 0;
+if (existsSync(join(root, 'poems'))) for (const f of readdirSync(join(root, 'poems'))) {
+  const p = load('poems/' + f); if (!p) continue; poemIds.add(p.id);
+  if (p.id + '.json' !== f) fail(f, 'id and file name differ');
+  for (const z of p.stanzas) { poemStanzas++; if (!z.on?.length) fail(f, `stanza ${z.n ?? z.b} has no Old Norse`); if (z.n == null && !z.b) fail(f, 'a stanza has no number'); }
+}
+if (existsSync(join(root, 'lore'))) {
+  const fe = load('lore/feasts.json'), po = load('lore/powers.json'), qu = load('lore/questions.json'), ni = load('lore/nights.json'), bl = load('rites/blot.json'), he = load('rites/hearth.json');
+  for (const [k, f] of Object.entries(fe?.feasts ?? {})) { claims('feasts.json', k, f.claims); if (!bl?.occasions.some(o => o.id === f.occasion)) fail('feasts.json', `${k} points to a missing occasion: ${f.occasion}`); }
+  const pw = new Set((po?.powers ?? []).map(p => p.id));
+  for (const p of po?.powers ?? []) { claims('powers.json', p.id, p.claims); for (const x of p.poems) if (!poemIds.has(x)) fail('powers.json', `${p.id} points to a missing poem: ${x}`); }
+  for (const q of qu?.questions ?? []) claims('questions.json', q.id, q.claims);
+  for (const n of ni?.nights ?? []) if (!phrases.has(n.phrase)) fail('nights.json', `night ${n.night} points to a missing phrase: ${n.phrase}`);
+  for (const o of bl?.occasions ?? []) for (const x of o.powers) if (!pw.has(x)) fail('blot.json', `${o.id} points to a missing power: ${x}`);
+  for (const x of [...(he?.morning ?? []), ...(he?.evening ?? []), ...(he?.short ?? [])]) { if (x.stanza && !stanzas.has(x.stanza)) fail('hearth.json', `points to a missing stanza: ${x.stanza}`); for (const p of typeof x.phrase === 'object' ? Object.values(x.phrase) : x.phrase ? [x.phrase] : []) if (!phrases.has(p)) fail('hearth.json', `points to a missing phrase: ${p}`); }
+  for (const f of Object.values(load('audio/names.json') ?? {})) if (!existsSync(join(root, 'audio/practice', f + '.mp3'))) fail('names.json', `missing audio: ${f}`);
+}
+
 for (const file of readdirSync(join(root, 'rites')).filter(f => f.endsWith('.md'))) {
   rites++;
   const md = readFileSync(join(root, 'rites', file), 'utf8');

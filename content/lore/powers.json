@@ -1,0 +1,432 @@
+{
+ "status": "draft",
+ "powers": [
+  {
+   "id": "odin",
+   "on": "Óðinn",
+   "name": "Odin",
+   "line": "Wisdom, poetry, war and the dead",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "He gives an eye to drink from Mímir's well.",
+     "source": "Völuspá 28"
+    },
+    {
+     "label": "attested",
+     "text": "He hangs nine nights on the tree, wounded with a spear, and takes up the runes.",
+     "source": "Hávamál 138–139"
+    },
+    {
+     "label": "attested",
+     "text": "At the blót in Hlaðir, the first cup is Odin's, for the king's victory and power.",
+     "source": "Hákonar saga góða 14"
+    }
+   ],
+   "hail": "Hail to Odin, who paid for what he knows.",
+   "poems": [
+    "havamal",
+    "grimnismal",
+    "vafthrudnismal"
+   ]
+  },
+  {
+   "id": "thor",
+   "on": "Þórr",
+   "name": "Thor",
+   "line": "Strength, weather, and everyday protection",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "He wades rivers every day to sit in judgment at the ash Yggdrasil.",
+     "source": "Grímnismál 29"
+    },
+    {
+     "label": "attested",
+     "text": "Hammer pendants have been found by the hundreds. One from Denmark says in runes, “this is a hammer.”",
+     "source": "Købelev, 900s"
+    },
+    {
+     "label": "attested",
+     "text": "Runestones ask him to hallow the runes.",
+     "source": "Glavendrup and others"
+    }
+   ],
+   "hail": "Hail to Thor, friend of those who work.",
+   "poems": [
+    "thrymskvida",
+    "hymiskvida",
+    "harbardsljod"
+   ]
+  },
+  {
+   "id": "frey",
+   "on": "Freyr",
+   "name": "Frey",
+   "line": "Good harvests, peace and pleasure",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Tyr says he makes no girl weep, and frees everyone from bonds.",
+     "source": "Lokasenna 37"
+    },
+    {
+     "label": "attested",
+     "text": "He rules rain and sunshine, and people call on him for a good year and peace.",
+     "source": "Gylfaginning 24"
+    },
+    {
+     "label": "attested",
+     "text": "He gives up his sword for love, and will lack it at the end.",
+     "source": "Skírnismál; Gylfaginning 37"
+    }
+   ],
+   "hail": "Hail to Frey. For a good year and peace.",
+   "poems": [
+    "skirnismal",
+    "lokasenna"
+   ]
+  },
+  {
+   "id": "freyja",
+   "on": "Freyja",
+   "name": "Freyja",
+   "line": "Love, magic, and half of the slain",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "She takes half of the slain each day. Odin has the other half.",
+     "source": "Grímnismál 14"
+    },
+    {
+     "label": "attested",
+     "text": "She taught seiðr to the Æsir.",
+     "source": "Ynglinga saga 4"
+    },
+    {
+     "label": "attested",
+     "text": "She weeps red gold for her husband Óðr when he is away.",
+     "source": "Gylfaginning 35"
+    }
+   ],
+   "hail": "Hail to Freyja, who chooses.",
+   "poems": [
+    "hyndluljod",
+    "thrymskvida",
+    "grimnismal"
+   ]
+  },
+  {
+   "id": "frigg",
+   "on": "Frigg",
+   "name": "Frigg",
+   "line": "The household, and what she knows and doesn't say",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Freyja says Frigg knows all fates, though she doesn't speak them.",
+     "source": "Lokasenna 29"
+    },
+    {
+     "label": "attested",
+     "text": "She blesses Odin at the door before he goes to face the giant.",
+     "source": "Vafþrúðnismál 4"
+    },
+    {
+     "label": "attested",
+     "text": "She asks everything in the world to swear not to harm Baldr.",
+     "source": "Gylfaginning 49"
+    }
+   ],
+   "hail": "Hail to Frigg, who keeps the keys.",
+   "poems": [
+    "vafthrudnismal",
+    "lokasenna"
+   ]
+  },
+  {
+   "id": "njord",
+   "on": "Njörðr",
+   "name": "Njord",
+   "line": "The sea, wealth and fair weather",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "He lives at Nóatún, in a high-timbered hall.",
+     "source": "Grímnismál 16"
+    },
+    {
+     "label": "attested",
+     "text": "He controls the wind and quiets sea and fire. People call on him for sailing and fishing.",
+     "source": "Gylfaginning 23"
+    },
+    {
+     "label": "attested",
+     "text": "His cup is drunk with Frey's, for a good year and peace.",
+     "source": "Hákonar saga góða 14"
+    }
+   ],
+   "hail": "Hail to Njord, who calms the water.",
+   "poems": [
+    "grimnismal",
+    "lokasenna"
+   ]
+  },
+  {
+   "id": "tyr",
+   "on": "Týr",
+   "name": "Tyr",
+   "line": "Courage, and keeping your word at a cost",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "He puts his hand in the wolf's mouth so the others can bind it, and loses the hand.",
+     "source": "Gylfaginning 25 and 34"
+    },
+    {
+     "label": "attested",
+     "text": "His name is carved for victory.",
+     "source": "Sigrdrífumál 6"
+    },
+    {
+     "label": "scholarship",
+     "text": "His name comes from an old word for “god,” so he may once have mattered more than our sources show."
+    }
+   ],
+   "hail": "Hail to Tyr, who paid what was owed.",
+   "poems": [
+    "lokasenna",
+    "hymiskvida"
+   ]
+  },
+  {
+   "id": "baldr",
+   "on": "Baldr",
+   "name": "Baldr",
+   "line": "Light, and what we lose",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "His hall is Breiðablik, where the fewest evils are.",
+     "source": "Grímnismál 12"
+    },
+    {
+     "label": "attested",
+     "text": "He is killed by mistletoe, thrown by his blind brother Hod.",
+     "source": "Völuspá 31–32; Gylfaginning 49"
+    },
+    {
+     "label": "attested",
+     "text": "After the world is remade, he and Hod come home.",
+     "source": "Völuspá 62"
+    }
+   ],
+   "hail": "Hail to Baldr, who will come home.",
+   "poems": [
+    "baldrs-draumar",
+    "voluspa"
+   ]
+  },
+  {
+   "id": "heimdall",
+   "on": "Heimdallr",
+   "name": "Heimdall",
+   "line": "Watchfulness, and the bridge of the gods",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "He needs less sleep than a bird and can hear grass grow.",
+     "source": "Gylfaginning 27"
+    },
+    {
+     "label": "attested",
+     "text": "The seeress calls people his children, high and low.",
+     "source": "Völuspá 1"
+    },
+    {
+     "label": "attested",
+     "text": "He blows his horn when the end begins.",
+     "source": "Völuspá 46"
+    }
+   ],
+   "hail": "Hail to Heimdall, awake while we sleep.",
+   "poems": [
+    "rigsthula",
+    "voluspa"
+   ]
+  },
+  {
+   "id": "idun",
+   "on": "Iðunn",
+   "name": "Idun",
+   "line": "The apples that keep the gods young",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "She keeps the apples the gods eat when they grow old.",
+     "source": "Gylfaginning 26"
+    },
+    {
+     "label": "attested",
+     "text": "A giant carries her off, and the gods turn gray until she is back.",
+     "source": "Haustlöng; Skáldskaparmál"
+    },
+    {
+     "label": "unknown",
+     "text": "Whether anyone made offerings to her. No source says."
+    }
+   ],
+   "hail": "Hail to Idun, who keeps us from growing old too soon.",
+   "poems": [
+    "lokasenna"
+   ]
+  },
+  {
+   "id": "skadi",
+   "on": "Skaði",
+   "name": "Skadi",
+   "line": "Winter, mountains, skis and the bow",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "She lives at Þrymheimr, her father's old home.",
+     "source": "Grímnismál 11"
+    },
+    {
+     "label": "attested",
+     "text": "She goes on skis and hunts with a bow.",
+     "source": "Gylfaginning 23"
+    },
+    {
+     "label": "attested",
+     "text": "In Lokasenna she says cold counsel will come to Loki from her shrines and fields, which suggests people honored her.",
+     "source": "Lokasenna 51"
+    }
+   ],
+   "hail": "Hail to Skadi, at home in the cold.",
+   "poems": [
+    "grimnismal",
+    "lokasenna"
+   ]
+  },
+  {
+   "id": "forseti",
+   "on": "Forseti",
+   "name": "Forseti",
+   "line": "Settling quarrels",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "His hall is Glitnir. He puts every quarrel to sleep.",
+     "source": "Grímnismál 15"
+    },
+    {
+     "label": "unknown",
+     "text": "Almost everything else."
+    }
+   ],
+   "hail": "Hail to Forseti, who lets us stop fighting.",
+   "poems": [
+    "grimnismal"
+   ]
+  },
+  {
+   "id": "ullr",
+   "on": "Ullr",
+   "name": "Ull",
+   "line": "Skis, the bow, and single combat",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "He lives at Ýdalir, the yew dales.",
+     "source": "Grímnismál 5"
+    },
+    {
+     "label": "attested",
+     "text": "Men call on him in single combat.",
+     "source": "Gylfaginning 31"
+    },
+    {
+     "label": "scholarship",
+     "text": "Many place names in Sweden and Norway carry his name, so he was probably honored more than the stories suggest."
+    }
+   ],
+   "hail": "Hail to Ull, steady of hand.",
+   "poems": [
+    "grimnismal"
+   ]
+  },
+  {
+   "id": "disir",
+   "on": "Dísir",
+   "name": "The dísir",
+   "line": "The women who watch over a family line",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Sagas describe sacrifices to them, at Winter Nights and at Uppsala.",
+     "source": "Víga-Glúms saga 6; Ynglinga saga 29"
+    },
+    {
+     "label": "scholarship",
+     "text": "Whether they are dead kinswomen, goddesses or both is argued."
+    }
+   ],
+   "hail": "Hail to the dísir, the mothers of this line.",
+   "poems": [
+    "sigrdrifumal"
+   ]
+  },
+  {
+   "id": "alfar",
+   "on": "Álfar",
+   "name": "The elves",
+   "line": "Household and mound, close to the dead",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Households in Sweden held a private sacrifice to them around 1020.",
+     "source": "Sigvatr Þórðarson, Austrfararvísur"
+    },
+    {
+     "label": "attested",
+     "text": "A witch in a saga tells a man to redden an elf mound with bull's blood and give the elves a feast, to be healed.",
+     "source": "Kormáks saga 22"
+    },
+    {
+     "label": "unknown",
+     "text": "Exactly what they are."
+    }
+   ],
+   "hail": "Hail to the álfar, near neighbors.",
+   "poems": [
+    "alvissmal",
+    "lokasenna"
+   ]
+  },
+  {
+   "id": "landvaettir",
+   "on": "Landvættir",
+   "name": "The land-wights",
+   "line": "The spirits of the ground you live on",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Old Icelandic law told sailors to take down dragon heads before sighting land, so as not to scare the wights.",
+     "source": "Landnámabók"
+    },
+    {
+     "label": "attested",
+     "text": "A man's goats multiply after he makes a pact with a rock-dweller.",
+     "source": "Landnámabók"
+    },
+    {
+     "label": "modern-practice",
+     "text": "American heathens hail the wights of where they are, not of Iceland."
+    }
+   ],
+   "hail": "Hail to the wights of this land. We mean you no harm.",
+   "poems": []
+  }
+ ]
+}

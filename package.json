@@ -1,0 +1,28 @@
+{
+  "name": "arinn",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "node scripts/check-content.mjs && tsc --noEmit",
+    "build": "npm run check && vite build",
+    "build:pack": "npm run check && vite build --mode pack --outDir dist-pack && node scripts/pack-audio.mjs dist-pack",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/archivo": "^6.0.0",
+    "@fontsource/eb-garamond": "^6.0.0",
+    "@fontsource/noto-sans-runic": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

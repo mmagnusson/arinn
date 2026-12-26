@@ -25,17 +25,20 @@ Content work can run alongside: enter the verses and check them.
 
 React, Vite and TypeScript, installable, fully offline, no account.
 
-- [ ] Every text in Old Norse and English, with a switch: Old Norse, both, English
+A first test version of every screen was built on 2026-12-26, early and on Mike's say-so, so he could
+critique it while Phase 0 runs. Ticked means built, not approved: all the writing is still a draft.
+
+- [x] Every text in Old Norse and English, with a switch: Old Norse, both, English
 - [x] Practice audio for the nine phrases, the prayer and Hávamál 76
-- [ ] Tap any line or word to hear it, at normal or slow speed
+- [ ] Tap any line or word to hear it, at normal or slow speed (done for the rites, the nine phrases and the daily verses; most full-poem stanzas have no recording)
 - [ ] Human recordings of the rite and the nine hearth phrases
-- [ ] Daily rite, morning and evening
+- [x] Daily rite, morning and evening
 - [ ] Verse of the day with context (90 to start; 90 drafted, waiting for Mike's review)
-- [ ] Feast calendar with a choice of reckoning
-- [ ] Lore reader and search
-- [ ] Blót builder
-- [ ] Ancestor roll, stored on the device only
-- [ ] Nine nights at the hearth, for newcomers: one act and one phrase a night
+- [x] Feast calendar with a choice of reckoning
+- [x] Lore reader and search
+- [x] Blót builder
+- [x] Ancestor roll, stored on the device only
+- [x] Nine nights at the hearth, for newcomers: one act and one phrase a night
 
 **Done when:** 25 people have been invited, 10 still use it in week four, and 50
 random citations have been checked with no errors.

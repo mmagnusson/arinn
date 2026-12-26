@@ -1,0 +1,329 @@
+{
+ "status": "draft",
+ "questions": [
+  {
+   "id": "yule-date",
+   "q": "When is the real Yule?",
+   "short": "There isn't one agreed date.",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Snorri says it began on midwinter night and lasted three nights.",
+     "source": "Hákonar saga góða 13"
+    },
+    {
+     "label": "scholarship",
+     "text": "Nordberg argues for the full moon after the first new moon after the solstice, which falls in January or early February.",
+     "source": "2006"
+    },
+    {
+     "label": "modern-practice",
+     "text": "Many heathens keep the solstice, or twelve nights from it."
+    }
+   ]
+  },
+  {
+   "id": "blot-words",
+   "q": "What did they say at a blót?",
+   "short": "We don't know.",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "We know there were toasts: to Odin, then to Njord and Frey, then to dead kin.",
+     "source": "Hákonar saga góða 14"
+    },
+    {
+     "label": "unknown",
+     "text": "The words, apart from a few like til árs ok friðar. Anyone who hands you a complete Viking Age rite is guessing."
+    },
+    {
+     "label": "modern-practice",
+     "text": "The rites in this app are new, built around lines that are old."
+    }
+   ]
+  },
+  {
+   "id": "alcohol",
+   "q": "Do I have to drink alcohol?",
+   "short": "No.",
+   "claims": [
+    {
+     "label": "modern-practice",
+     "text": "Water, milk, juice and coffee all work. Sober halls exist, and nobody has to explain why."
+    },
+    {
+     "label": "attested",
+     "text": "Hávamál warns about ale more than once.",
+     "source": "Hávamál 11–14, 19"
+    }
+   ]
+  },
+  {
+   "id": "alone",
+   "q": "Can I hold a blót alone?",
+   "short": "Yes.",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "The álfablót in Sigvatr's poem happened farm by farm, not at a great temple.",
+     "source": "Austrfararvísur"
+    },
+    {
+     "label": "modern-practice",
+     "text": "Many heathens today practice alone or as one household."
+    }
+   ]
+  },
+  {
+   "id": "animal",
+   "q": "Do I have to sacrifice an animal?",
+   "short": "No.",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "The old great blóts killed animals, and the meat fed everyone there.",
+     "source": "Hákonar saga góða 14"
+    },
+    {
+     "label": "modern-practice",
+     "text": "Most heathens today give drink, bread or something they made. The blót builder here has no animal sacrifice in it."
+    }
+   ]
+  },
+  {
+   "id": "hel",
+   "q": "Is Hel a place of punishment?",
+   "short": "Not in general.",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Baldr goes to Hel, and gets a seat of honor there.",
+     "source": "Gylfaginning 49; Baldrs draumar 6–7"
+    },
+    {
+     "label": "attested",
+     "text": "One poem does show a hall of venom for oath-breakers and murderers, at Náströnd.",
+     "source": "Völuspá 38–39"
+    },
+    {
+     "label": "scholarship",
+     "text": "Many scholars think Christian ideas shaped how our writers described the afterlife."
+    }
+   ]
+  },
+  {
+   "id": "afterlife",
+   "q": "Where do we go when we die?",
+   "short": "The sources give several answers.",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Some of the slain go to Odin, and half to Freyja.",
+     "source": "Grímnismál 8 and 14"
+    },
+    {
+     "label": "attested",
+     "text": "Others go to Hel. The drowned go to Rán. Some families die into a nearby hill.",
+     "source": "Gylfaginning; Eyrbyggja saga 11"
+    },
+    {
+     "label": "unknown",
+     "text": "Which one is right, or how they fit together."
+    }
+   ]
+  },
+  {
+   "id": "virtues",
+   "q": "Are the Nine Noble Virtues old?",
+   "short": "No, they're from the 1970s.",
+   "claims": [
+    {
+     "label": "modern-practice",
+     "text": "Odinist groups drew up the list in England in the 1970s."
+    },
+    {
+     "label": "attested",
+     "text": "Hávamál praises some of the same things, like hospitality and courage, but never as a list of nine."
+    }
+   ]
+  },
+  {
+   "id": "vegvisir",
+   "q": "Did Vikings use the Vegvísir compass?",
+   "short": "There's no evidence they did.",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "It appears in the Huld manuscript, an Icelandic book of magic from 1860."
+    },
+    {
+     "label": "modern-practice",
+     "text": "Many heathens wear it now as a sign of finding the way."
+    },
+    {
+     "label": "unknown",
+     "text": "Whether its maker copied something older."
+    }
+   ]
+  },
+  {
+   "id": "valknut",
+   "q": "What does the valknut mean?",
+   "short": "Nobody knows for certain.",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Three linked triangles appear on picture stones from Gotland, near scenes of battle and death."
+    },
+    {
+     "label": "scholarship",
+     "text": "Many connect it to Odin and the slain."
+    },
+    {
+     "label": "unknown",
+     "text": "What people then called it. The name valknut is modern."
+    }
+   ]
+  },
+  {
+   "id": "runes",
+   "q": "Do runes have magic meanings?",
+   "short": "They're letters first.",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Most inscriptions say ordinary things: who made it, who it remembers."
+    },
+    {
+     "label": "attested",
+     "text": "Poems also speak of runes used for healing, victory and protection.",
+     "source": "Sigrdrífumál 5–19; Hávamál 144–145"
+    },
+    {
+     "label": "modern-practice",
+     "text": "Drawing single runes to read your future is mostly a twentieth-century practice."
+    }
+   ]
+  },
+  {
+   "id": "ostara",
+   "q": "Was Ostara a Norse goddess?",
+   "short": "No Norse source names her.",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "An English monk, Bede, says a month was named for a goddess Eostre.",
+     "source": "De temporum ratione 15, year 725"
+    },
+    {
+     "label": "scholarship",
+     "text": "Jacob Grimm proposed a German Ostara in 1835, working back from the month name."
+    },
+    {
+     "label": "modern-practice",
+     "text": "Some heathens honor her today."
+    }
+   ]
+  },
+  {
+   "id": "loki",
+   "q": "Should Loki be hailed?",
+   "short": "Heathens disagree.",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "He helps the gods and harms them, and breaks loose against them at the end.",
+     "source": "Þrymskviða; Lokasenna; Völuspá"
+    },
+    {
+     "label": "unknown",
+     "text": "Whether anyone made offerings to him. We have no clear evidence."
+    },
+    {
+     "label": "modern-practice",
+     "text": "Some households hail him and some won't have him named. In someone else's hall, follow the host."
+    }
+   ]
+  },
+  {
+   "id": "fate",
+   "q": "What is ørlög?",
+   "short": "What has been laid down.",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "The Norns lay down laws, choose lives and speak the fates of men.",
+     "source": "Völuspá 20"
+    },
+    {
+     "label": "attested",
+     "text": "No one outlives the evening the Norns decree.",
+     "source": "Hamðismál 30"
+    },
+    {
+     "label": "modern-practice",
+     "text": "Many heathens also use the English word wyrd for how past deeds shape what comes next."
+    }
+   ]
+  },
+  {
+   "id": "godi",
+   "q": "What is a goði or gyðja?",
+   "short": "A chieftain or priest, and a priestess.",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "In Iceland a goði led his district. The title goes back to a word for “god.”"
+    },
+    {
+     "label": "attested",
+     "text": "Women are called gyðja in several sources.",
+     "source": "Landnámabók"
+    },
+    {
+     "label": "modern-practice",
+     "text": "Today the words mean someone who leads rites. You don't need one to keep your own hearth."
+    }
+   ]
+  },
+  {
+   "id": "sumbel",
+   "q": "Is the three-round sumbel old?",
+   "short": "The toasts are old. The three rounds are modern.",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "Snorri describes toasts to gods and to dead kin at a blót.",
+     "source": "Hákonar saga góða 14"
+    },
+    {
+     "label": "attested",
+     "text": "Beowulf shows boasts and vows made over drink."
+    },
+    {
+     "label": "modern-practice",
+     "text": "The fixed order of gods, ancestors, then boasts comes from modern heathenry."
+    }
+   ]
+  },
+  {
+   "id": "sources",
+   "q": "Can we trust the Eddas?",
+   "short": "They're the best we have, and they're late.",
+   "claims": [
+    {
+     "label": "attested",
+     "text": "The main book of Eddic poems was copied in Iceland around 1270. Snorri wrote around 1220."
+    },
+    {
+     "label": "scholarship",
+     "text": "Both were written by Christians, more than 200 years after Iceland converted. Some of the poems are probably much older than the book."
+    },
+    {
+     "label": "modern-practice",
+     "text": "That's why this app labels what it says."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "status": "draft",
+ "about": "The sixteen runes of the Viking Age, called the younger futhark. These are the long-branch shapes, common in Denmark. The names come from medieval rune poems.",
+ "runes": [
+  {
+   "rune": "ᚠ",
+   "name": "fé",
+   "sound": "f, v",
+   "meaning": "cattle, wealth"
+  },
+  {
+   "rune": "ᚢ",
+   "name": "úr",
+   "sound": "u, o, y, v",
+   "meaning": "drizzle (Iceland), slag (Norway)"
+  },
+  {
+   "rune": "ᚦ",
+   "name": "þurs",
+   "sound": "th",
+   "meaning": "giant"
+  },
+  {
+   "rune": "ᚬ",
+   "name": "óss",
+   "sound": "a (nasal), later o",
+   "meaning": "a god (Iceland), river mouth (Norway)"
+  },
+  {
+   "rune": "ᚱ",
+   "name": "reið",
+   "sound": "r",
+   "meaning": "riding"
+  },
+  {
+   "rune": "ᚴ",
+   "name": "kaun",
+   "sound": "k, g",
+   "meaning": "a sore"
+  },
+  {
+   "rune": "ᚼ",
+   "name": "hagall",
+   "sound": "h",
+   "meaning": "hail"
+  },
+  {
+   "rune": "ᚾ",
+   "name": "nauð",
+   "sound": "n",
+   "meaning": "need"
+  },
+  {
+   "rune": "ᛁ",
+   "name": "íss",
+   "sound": "i, e",
+   "meaning": "ice"
+  },
+  {
+   "rune": "ᛅ",
+   "name": "ár",
+   "sound": "a",
+   "meaning": "a good year"
+  },
+  {
+   "rune": "ᛋ",
+   "name": "sól",
+   "sound": "s",
+   "meaning": "sun"
+  },
+  {
+   "rune": "ᛏ",
+   "name": "Týr",
+   "sound": "t, d",
+   "meaning": "the god Tyr"
+  },
+  {
+   "rune": "ᛒ",
+   "name": "bjarkan",
+   "sound": "b, p",
+   "meaning": "birch"
+  },
+  {
+   "rune": "ᛘ",
+   "name": "maðr",
+   "sound": "m",
+   "meaning": "a person"
+  },
+  {
+   "rune": "ᛚ",
+   "name": "lögr",
+   "sound": "l",
+   "meaning": "water"
+  },
+  {
+   "rune": "ᛦ",
+   "name": "ýr",
+   "sound": "r at the end of words",
+   "meaning": "yew"
+  }
+ ]
+}

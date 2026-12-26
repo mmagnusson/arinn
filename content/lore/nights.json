@@ -1,0 +1,77 @@
+{
+ "status": "draft",
+ "nights": [
+  {
+   "night": 1,
+   "phrase": "heill-dagr",
+   "title": "Greet the day",
+   "act": "Tomorrow when you wake, say it out loud before you touch your phone. If you have a candle, light it.",
+   "read": "A valkyrie wakes from a long sleep, and the first thing she does is greet the day. That's where this line comes from. You don't have to feel anything in particular. You're saying hello to something that was here before you.",
+   "label": "modern-practice"
+  },
+  {
+   "night": 2,
+   "phrase": "heilir-aesir",
+   "title": "Greet the gods",
+   "act": "Light a flame, stand up straight, and say it. Then stay for one breath.",
+   "read": "This is the second verse of her prayer. She hails them all, gods and goddesses together, without picking. You can do the same. You don't need to know every name to be polite when you walk into a hall.",
+   "label": "modern-practice"
+  },
+  {
+   "night": 3,
+   "phrase": "gefendr-heilir",
+   "title": "Thank whoever feeds you",
+   "act": "Say it at a meal, to whoever cooked. If you cooked, say it to the farmer.",
+   "read": "Hávamál opens at a door. A guest comes in cold, and the poem hails the people who take him in. Hospitality comes before nearly everything else in it. Tonight somebody gave, so say so.",
+   "label": "modern-practice"
+  },
+  {
+   "night": 4,
+   "phrase": "gjof-vid-gjof",
+   "title": "Give the first of it",
+   "act": "Fill a cup. Pour a little into a bowl before you drink, and say it. Pour the bowl outside after.",
+   "read": "A gift looks for a return. That's how friendship works in Hávamál, and it's how offerings work too. You aren't buying anything. You're keeping a friendship going, with something small and regular.",
+   "label": "modern-practice"
+  },
+  {
+   "night": 5,
+   "phrase": "mal-ok-mannvit",
+   "title": "Ask for good words",
+   "act": "Say it before a hard conversation, or before you read something difficult.",
+   "read": "In the prayer, the gifts asked for are speech, good sense and healing hands. She doesn't ask for victory over anyone here. Try asking for what you'd actually use tomorrow.",
+   "label": "modern-practice"
+  },
+  {
+   "night": 6,
+   "phrase": "til-ars-ok-fridar",
+   "title": "Raise a cup",
+   "act": "Lift whatever you're drinking, say it, and drink. If someone's with you, let them say it back.",
+   "read": "This is an old toast, for a good year and peace. It asks for full barns and no fighting, for everyone and not just for you.",
+   "label": "modern-practice"
+  },
+  {
+   "night": 7,
+   "phrase": "madr-er-manns-gaman",
+   "title": "Don't do it alone",
+   "act": "Call someone, or knock on a door. Stay longer than you need to.",
+   "read": "The speaker in Hávamál remembers being young, alone and lost on the road. He thought himself rich when he met another person. Most of heathenry happens between people. This night is for them.",
+   "label": "modern-practice"
+  },
+  {
+   "night": 8,
+   "phrase": "deyr-fe",
+   "title": "Name your dead",
+   "act": "Light the flame. Say the name of one person who has died, and one true thing about them. Then say the line.",
+   "read": "Cattle die, kinsmen die, and so will you. The poem says it flatly and then turns: a good name doesn't die, for the one who earns it. Saying their name is how that comes true. If tonight is too raw, light the flame and leave it there.",
+   "label": "modern-practice"
+  },
+  {
+   "night": 9,
+   "phrase": "heill-thu-farir",
+   "title": "Keep a small blót",
+   "act": "Open the blót builder, choose “Any day” and “Just me,” and lead it. At the end, say this at your own door.",
+   "read": "Frigg says this to Odin as he leaves for somewhere dangerous. You've now got nine lines, all of them old, and enough to keep a hearth. Nothing more is owed. Come back tomorrow, or when you can.",
+   "label": "modern-practice"
+  }
+ ]
+}
