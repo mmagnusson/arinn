@@ -1,7 +1,8 @@
 # Plan
 
 Done means: two tired people with no goði can open this, keep a good rite in a
-few minutes, and put the phone down.
+few minutes, and put the phone down. Over the years, they do more and more of it
+in Old Norse and understand what they're saying (see `docs/old-norse.md`).
 
 Phases move on gates, not dates. Stopping after any phase still leaves
 something useful.
@@ -10,6 +11,8 @@ something useful.
 
 - [ ] Read `content/rites/hearth-rite.md` aloud and edit it
 - [ ] Print it on one card and keep it at home for 30 days
+- [ ] Settle the pronunciation, then learn *Heill dagr* and *Gjöf við gjöf*
+- [ ] Find an Old Norse or Icelandic reader to check and record the nine phrases
 - [ ] Hand it to three other households
 - [ ] Write down what people skipped, changed or stumbled over
 
@@ -22,13 +25,15 @@ Content work can run alongside: enter the verses and check them.
 
 React, Vite and TypeScript, installable, fully offline, no account.
 
+- [ ] Every text in Old Norse and English, with a switch: Old Norse, both, English
+- [ ] Human recordings of the rite and the nine hearth phrases
 - [ ] Daily rite, morning and evening
 - [ ] Verse of the day with context (90 to start)
 - [ ] Feast calendar with a choice of reckoning
 - [ ] Lore reader and search
 - [ ] Blót builder
 - [ ] Ancestor roll, stored on the device only
-- [ ] Nine nights at the hearth, for newcomers
+- [ ] Nine nights at the hearth, for newcomers: one act and one phrase a night
 
 **Done when:** 25 people have been invited, 10 still use it in week four, and 50
 random citations have been checked with no errors.
@@ -37,13 +42,16 @@ random citations have been checked with no errors.
 
 - [ ] Wrap with Capacitor; add the lock screen widget and reminders
 - [ ] 365 verses, 100 written answers, twelve gods and powers
+- [ ] Word-by-word reader: tap a word for its meaning and form
+- [ ] Fading English: hide the translation of lines you know
 
 **Done when:** it's in both stores and 100 people use it weekly.
 
 ## Phase 3: Ask the lore, and audio
 
 - [ ] AI answers that cite verse IDs and never write the verse text themselves
-- [ ] Spoken Hávamál, in English and then Old Norse
+- [ ] Spoken Hávamál, in Old Norse and English
+- [ ] Recitation path for children, led by a parent
 
 **Don't release until:** 100 test questions give zero made-up citations and at
 least 95 correct labels.
@@ -55,6 +63,9 @@ source reported.
 
 Private spaces for a kindred. Starts only when two real halls exist and someone
 besides Mike will moderate.
+
+**Done when:** one hall has kept a blót with every shared response in Old Norse,
+from memory.
 
 ## Not building
 

@@ -1,0 +1,47 @@
+{
+  "poem": "Hávamál",
+  "translation": {
+    "translator": "Arinn draft",
+    "title": "Plain English working translation",
+    "year": 2026,
+    "rights": "Folkshaven's own, not yet reviewed",
+    "source": "this repo"
+  },
+  "old_norse_edition": {
+    "editor": "Guðni Jónsson",
+    "source": "https://heimskringla.no",
+    "credit": "Heimskringla.no",
+    "rights": "Medieval text. Editor's rights in this edition not cleared: clear it or switch to an older edition before release"
+  },
+  "stanzas": [
+    {
+      "id": "havamal-cattle-die",
+      "numbering": {
+        "bellows": 77,
+        "jonsson": 76
+      },
+      "old_norse": [
+        "Deyr fé,",
+        "deyja frændr,",
+        "deyr sjalfr it sama,",
+        "en orðstírr",
+        "deyr aldregi,",
+        "hveim er sér góðan getr."
+      ],
+      "text": [
+        "Cattle die,",
+        "kinsmen die,",
+        "you will die the same.",
+        "But a good name",
+        "never dies",
+        "for the one who has earned it."
+      ],
+      "label": "attested",
+      "use": [
+        "evening",
+        "memorial"
+      ],
+      "checked": false
+    }
+  ]
+}

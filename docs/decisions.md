@@ -6,11 +6,14 @@
 |---|---|
 | 2026-12-26 | **Audience: Norse heathens.** Written by and for heathens, in a heathen voice. Anyone can download it, and the app doesn't screen or question users. |
 | 2026-12-26 | **Colors: forest green, gold and white.** See `design/tokens.css`. |
+| 2026-12-26 | **Bilingual, Old Norse and English.** The end state is Old Norse as a sacred language, as Hebrew is for Jews and Latin for Catholics. See `docs/old-norse.md`. |
 
 ## Open
 
 | Decision | Leaning | Needed by |
 |---|---|---|
+| Pronunciation | Modern Icelandic sound with Old Norse spelling | Before any recording |
+| Old Norse edition | Now Guðni Jónsson's, from Heimskringla.no. Clear it, or move to an older edition | Phase 1 invitations |
 | Name | Arinn for now; needs a trademark and store search | Phase 1 invitations |
 | Feast reckoning | Ask each user, with no silent default | Phase 1 |
 | Which powers are included | All that are attested; each household chooses whom it hails | Phase 1 |

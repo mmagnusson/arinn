@@ -1,0 +1,136 @@
+{
+  "note": "The nine hearth phrases. Every one is quoted from a medieval source. English is a working translation.",
+  "old_norse_edition": {
+    "editor": "Guðni Jónsson",
+    "source": "https://heimskringla.no",
+    "credit": "Heimskringla.no",
+    "rights": "Medieval text. Editor's rights in this edition not cleared: clear it or switch to an older edition before release"
+  },
+  "phrases": [
+    {
+      "id": "heill-dagr",
+      "night": 1,
+      "old_norse": "Heill dagr!",
+      "english": "Hail, day!",
+      "use": "On waking",
+      "source": {
+        "text": "Sigrdrífumál",
+        "jonsson": 3
+      },
+      "label": "attested",
+      "reviewed": false,
+      "audio": null
+    },
+    {
+      "id": "heilir-aesir",
+      "night": 2,
+      "old_norse": "Heilir æsir! Heilar ásynjur!",
+      "english": "Hail, gods! Hail, goddesses!",
+      "use": "Opening a rite",
+      "source": {
+        "text": "Sigrdrífumál",
+        "jonsson": 4
+      },
+      "label": "attested",
+      "reviewed": false,
+      "audio": null
+    },
+    {
+      "id": "gefendr-heilir",
+      "night": 3,
+      "old_norse": "Gefendr heilir!",
+      "english": "Hail to the givers!",
+      "use": "Thanking a host or a cook",
+      "source": {
+        "text": "Hávamál",
+        "jonsson": 2
+      },
+      "label": "attested",
+      "reviewed": false,
+      "audio": null
+    },
+    {
+      "id": "gjof-vid-gjof",
+      "night": 4,
+      "old_norse": "Gjöf við gjöf.",
+      "english": "A gift for a gift.",
+      "use": "Giving an offering",
+      "source": {
+        "text": "Hávamál",
+        "jonsson": 42
+      },
+      "label": "attested",
+      "reviewed": false,
+      "audio": null
+    },
+    {
+      "id": "mal-ok-mannvit",
+      "night": 5,
+      "old_norse": "Mál ok mannvit.",
+      "english": "Speech and good sense.",
+      "use": "Before hard talk, or study",
+      "source": {
+        "text": "Sigrdrífumál",
+        "jonsson": 4
+      },
+      "label": "attested",
+      "reviewed": false,
+      "audio": null
+    },
+    {
+      "id": "til-ars-ok-fridar",
+      "night": 6,
+      "old_norse": "Til árs ok friðar.",
+      "english": "For a good year and peace.",
+      "use": "A toast, above all to Freyr",
+      "source": {
+        "text": "Gylfaginning"
+      },
+      "label": "attested",
+      "reviewed": false,
+      "audio": null
+    },
+    {
+      "id": "madr-er-manns-gaman",
+      "night": 7,
+      "old_norse": "Maðr er manns gaman.",
+      "english": "People are people's joy.",
+      "use": "Welcoming company",
+      "source": {
+        "text": "Hávamál",
+        "jonsson": 47
+      },
+      "label": "attested",
+      "reviewed": false,
+      "audio": null
+    },
+    {
+      "id": "deyr-fe",
+      "night": 8,
+      "old_norse": "Deyr fé, deyja frændr.",
+      "english": "Cattle die, kinsmen die.",
+      "use": "Remembering the dead",
+      "source": {
+        "text": "Hávamál",
+        "jonsson": 76
+      },
+      "label": "attested",
+      "reviewed": false,
+      "audio": null
+    },
+    {
+      "id": "heill-thu-farir",
+      "night": 9,
+      "old_norse": "Heill þú farir! Heill þú aftr komir!",
+      "english": "Go safe! Come back safe!",
+      "use": "Parting",
+      "source": {
+        "text": "Vafþrúðnismál",
+        "jonsson": 4
+      },
+      "label": "attested",
+      "reviewed": false,
+      "audio": null
+    }
+  ]
+}

@@ -1,7 +1,8 @@
 # Arinn
 
 A daily practice app for Norse heathens: a short rite morning and evening, the
-feast calendar, the lore with its sources, and a place to remember the dead.
+feast calendar, the lore with its sources, and a place to remember the dead. It
+works in two languages, and its long aim is Old Norse as a living sacred language.
 "Arinn" (Old Norse: hearth) is a working name.
 
 Status: see [STATUS.md](STATUS.md). Plan: see [PLAN.md](PLAN.md).
@@ -9,8 +10,10 @@ Status: see [STATUS.md](STATUS.md). Plan: see [PLAN.md](PLAN.md).
 ## What's here
 
 - `content/rites/` — rites, as text people can read aloud
+- `content/phrases/` — the nine hearth phrases, all from medieval texts
 - `content/stanzas/` — verses, one file per poem, each with a permanent ID
 - `design/tokens.css` — the forest green, gold and white color scheme
+- `docs/old-norse.md` — how the language side works, and why
 - `docs/decisions.md` — what's settled and what's still open
 - `scripts/check-content.mjs` — checks the content before every commit
 

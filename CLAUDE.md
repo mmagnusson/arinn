@@ -16,6 +16,9 @@ no goði can open it, keep a good rite in a few minutes, and put the phone down.
 
 - **Never write verse text from memory.** Copy it from the named public-domain
   edition and set `checked: true` only after comparing it with the source.
+- **Never compose Old Norse.** Quote attested lines only. New wording needs a
+  named human expert's sign-off. See `docs/old-norse.md`.
+- Every verse and phrase has both languages. Old Norse comes first.
 - Every stanza keeps its `id` forever. Edition numbers go in `numbering`,
   because editions disagree (Bellows' Sigrdrífumál 2 is 3 in others).
 - Every claim gets one label: `attested`, `scholarship`, `modern-practice` or

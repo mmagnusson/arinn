@@ -10,19 +10,63 @@
   "stanzas": [
     {
       "id": "sigrdrifumal-hail-day",
-      "numbering": { "bellows": 2 },
-      "text": ["Hail, day! Hail, sons of day!", "And night and her daughter now!", "Look on us here with loving eyes,", "That waiting we victory win."],
+      "numbering": {
+        "bellows": 2,
+        "jonsson": 3
+      },
+      "text": [
+        "Hail, day! Hail, sons of day!",
+        "And night and her daughter now!",
+        "Look on us here with loving eyes,",
+        "That waiting we victory win."
+      ],
       "label": "attested",
-      "use": ["morning"],
-      "checked": true
+      "use": [
+        "morning"
+      ],
+      "checked": true,
+      "old_norse": [
+        "Heill dagr!",
+        "Heilir dags synir!",
+        "Heil nótt ok nift!",
+        "Óreiðum augum",
+        "lítið okkr þinig",
+        "ok gefið sitjöndum sigr!"
+      ]
     },
     {
       "id": "sigrdrifumal-hail-gods",
-      "numbering": { "bellows": 3 },
-      "text": ["Hail to the gods! Ye goddesses, hail,", "And all the generous earth!", "Give to us wisdom and goodly speech,", "And healing hands, life-long."],
+      "numbering": {
+        "bellows": 3,
+        "jonsson": 4
+      },
+      "text": [
+        "Hail to the gods! Ye goddesses, hail,",
+        "And all the generous earth!",
+        "Give to us wisdom and goodly speech,",
+        "And healing hands, life-long."
+      ],
       "label": "attested",
-      "use": ["morning", "feast"],
-      "checked": true
+      "use": [
+        "morning",
+        "feast"
+      ],
+      "checked": true,
+      "old_norse": [
+        "Heilir æsir!",
+        "Heilar ásynjur!",
+        "Heil sjá in fjölnýta fold!",
+        "Mál ok mannvit",
+        "gefið okkr mærum tveim",
+        "ok læknishendr, meðan lifum."
+      ],
+      "notes": "'okkr mærum tveim' is dual: 'to us two, renowned'. The prayer was spoken for two people. Bellows leaves this out."
     }
-  ]
+  ],
+  "old_norse_edition": {
+    "editor": "Guðni Jónsson",
+    "source": "https://heimskringla.no",
+    "credit": "Heimskringla.no",
+    "rights": "Medieval text. Editor's rights in this edition not cleared: clear it or switch to an older edition before release"
+  }
 }
