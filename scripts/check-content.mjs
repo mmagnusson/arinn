@@ -1,5 +1,5 @@
 // Checks the content files. Usage: node scripts/check-content.mjs
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 
@@ -37,6 +37,7 @@ for (const file of readdirSync(join(root, 'phrases')).filter(f => f.endsWith('.j
     if (!p.old_norse || !p.english) fail(file, `${p.id} needs both languages`);
     if (p.label !== 'attested') fail(file, `${p.id} must be attested, not composed`);
     if (!p.source?.text) fail(file, `${p.id} has no source`);
+    for (const f of Object.values(p.audio ?? {})) if (f && !existsSync(join(root, f))) fail(file, `${p.id} points to missing audio: ${f}`);
     if (p.reviewed !== true) unreviewed++;
   }
 }

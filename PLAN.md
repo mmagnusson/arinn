@@ -11,7 +11,7 @@ something useful.
 
 - [ ] Read `content/rites/hearth-rite.md` aloud and edit it
 - [ ] Print it on one card and keep it at home for 30 days
-- [ ] Settle the pronunciation, then learn *Heill dagr* and *Gjöf við gjöf*
+- [ ] Listen to the practice audio, confirm the pronunciation, then learn *Heill dagr* and *Gjöf við gjöf*
 - [ ] Find an Old Norse or Icelandic reader to check and record the nine phrases
 - [ ] Hand it to three other households
 - [ ] Write down what people skipped, changed or stumbled over
@@ -26,6 +26,8 @@ Content work can run alongside: enter the verses and check them.
 React, Vite and TypeScript, installable, fully offline, no account.
 
 - [ ] Every text in Old Norse and English, with a switch: Old Norse, both, English
+- [x] Practice audio for the nine phrases, the prayer and Hávamál 76
+- [ ] Tap any line or word to hear it, at normal or slow speed
 - [ ] Human recordings of the rite and the nine hearth phrases
 - [ ] Daily rite, morning and evening
 - [ ] Verse of the day with context (90 to start)

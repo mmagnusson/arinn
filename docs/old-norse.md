@@ -57,23 +57,31 @@ effort: some of the meaning is only there in the original.
    only when someone who really knows the language signs off on it. An AI draft
    is never enough, because it will sound right and be wrong.
 2. **Always both languages.** No Old Norse without a translation beside it.
-3. **Sound comes first.** Every phrase gets a human recording. No synthetic
-   voice for prayers.
+3. **Sound comes first.** Every line and word can be played. Computer voices are
+   for practice and are labeled. The rites get human recordings.
 4. **One pronunciation for the shared rite,** chosen once. Halls and households
    may use another.
 5. **Nothing in the app is locked behind language progress.**
 
-## Open: which pronunciation
+## Pronunciation: modern Icelandic
 
-| | Modern Icelandic | Reconstructed (around 1200) |
+Chosen 2026-12-26: Old Norse spelling, read with modern Icelandic sounds. Living
+speakers can teach it, record it and correct us, and free Icelandic voices can
+make practice audio today.
+
+The other choice was a reconstruction from around 1200. It's closer to how the
+poems were heard, but it's approximate, scholars' versions differ, and no ready
+voice speaks it. Doing it well would take a scholar's recordings.
+
+## Audio
+
+| Kind | Made by | Used for |
 |---|---|---|
-| For | Living speakers can teach and record it, and correct us. Many courses teach it with Old Norse spelling | Closer to how the poems were heard |
-| Against | Some sounds shifted after the Middle Ages | Approximate, and scholars' versions differ. Few people can teach it |
+| Practice | Computer voices trained on Icelandic speakers (`tools/voice`) | Tap a line or a word to learn it. Always labeled as a computer voice |
+| Human | A fluent reader, one session | The rites themselves, and the final word on how anything sounds |
 
-Leaning: modern Icelandic sound with Old Norse spelling. A language needs
-people who can say "no, like this."
-
-Don't add "say it like" spellings until this is settled.
+Practice audio isn't checked by a fluent reader yet. Until it is, treat it as
+close, not correct.
 
 ## Free places to learn
 

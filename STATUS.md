@@ -6,9 +6,9 @@ state: active
 phase: "Phase 0: Prove the rite"
 progress: 0/6
 progress_unit: steps
-next: Choose the pronunciation (docs/old-norse.md), then read the hearth rite aloud
+next: Listen to the practice audio, then read the hearth rite aloud
 blocked_on:
-resume: Bilingual rite and nine phrases are drafted; settle pronunciation with Mike, then start the 30 days.
+resume: Icelandic pronunciation chosen and practice audio made; get Mike's ear on it, then start the 30 days.
 details: docs/decisions.md
 cadence: weekly
 url:

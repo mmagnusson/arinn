@@ -11,6 +11,7 @@ Status: see [STATUS.md](STATUS.md). Plan: see [PLAN.md](PLAN.md).
 
 - `content/rites/` — rites, as text people can read aloud
 - `content/phrases/` — the nine hearth phrases, all from medieval texts
+- `content/audio/practice/` — computer-voice practice audio, by line and by word
 - `content/stanzas/` — verses, one file per poem, each with a permanent ID
 - `design/tokens.css` — the forest green, gold and white color scheme
 - `docs/old-norse.md` — how the language side works, and why

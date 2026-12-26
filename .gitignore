@@ -24,3 +24,7 @@ Thumbs.db
 
 # Office lock files
 ~$*
+
+# Downloaded voice models
+tools/voice/vits-piper-*/
+*.onnx
