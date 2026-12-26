@@ -6,9 +6,9 @@ state: active
 phase: "Phase 0: Prove the rite"
 progress: 0/6
 progress_unit: steps
-next: Listen to the practice audio, then read the hearth rite aloud
+next: Read the hearth rite aloud, change what does not sound right, then start the 30 days
 blocked_on:
-resume: Icelandic pronunciation chosen and practice audio made; get Mike's ear on it, then start the 30 days.
+resume: Pronunciation confirmed and practice audio liked; next content job is the first 30 daily verses in both languages.
 details: docs/decisions.md
 cadence: weekly
 url:

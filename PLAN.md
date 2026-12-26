@@ -11,7 +11,7 @@ something useful.
 
 - [ ] Read `content/rites/hearth-rite.md` aloud and edit it
 - [ ] Print it on one card and keep it at home for 30 days
-- [ ] Listen to the practice audio, confirm the pronunciation, then learn *Heill dagr* and *Gjöf við gjöf*
+- [ ] Learn *Heill dagr* and *Gjöf við gjöf*
 - [ ] Find an Old Norse or Icelandic reader to check and record the nine phrases
 - [ ] Hand it to three other households
 - [ ] Write down what people skipped, changed or stumbled over

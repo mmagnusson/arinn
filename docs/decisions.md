@@ -7,7 +7,7 @@
 | 2026-12-26 | **Audience: Norse heathens.** Written by and for heathens, in a heathen voice. Anyone can download it, and the app doesn't screen or question users. |
 | 2026-12-26 | **Colors: forest green, gold and white.** See `design/tokens.css`. |
 | 2026-12-26 | **Bilingual, Old Norse and English.** The end state is Old Norse as a sacred language, as Hebrew is for Jews and Latin for Catholics. See `docs/old-norse.md`. |
-| 2026-12-26 | **Pronunciation: modern Icelandic**, with Old Norse spelling. Mike to confirm after hearing the samples. |
+| 2026-12-26 | **Pronunciation: modern Icelandic**, with Old Norse spelling. Confirmed by Mike after hearing the samples. |
 
 ## Open
 
