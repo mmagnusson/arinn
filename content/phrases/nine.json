@@ -99,7 +99,8 @@
       "english": "For a good year and peace.",
       "use": "A toast, above all to Freyr",
       "source": {
-        "text": "Gylfaginning"
+        "text": "Gylfaginning",
+        "chapter": 24
       },
       "label": "attested",
       "reviewed": false,

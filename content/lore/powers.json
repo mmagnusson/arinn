@@ -10,17 +10,20 @@
     {
      "label": "attested",
      "text": "He gives an eye to drink from Mímir's well.",
-     "source": "Völuspá 28"
+     "source": "Völuspá 28; Gylfaginning 15",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "He hangs nine nights on the tree, wounded with a spear, and takes up the runes.",
-     "source": "Hávamál 138–139"
+     "source": "Hávamál 138–139",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "At the blót in Hlaðir, the first cup is Odin's, for the king's victory and power.",
-     "source": "Hákonar saga góða 14"
+     "source": "Hákonar saga góða 14 (16 in Laing's English)",
+     "checked": "2026-12-26"
     }
    ],
    "hail": "Hail to Odin, who paid for what he knows.",
@@ -39,17 +42,20 @@
     {
      "label": "attested",
      "text": "He wades rivers every day to sit in judgment at the ash Yggdrasil.",
-     "source": "Grímnismál 29"
+     "source": "Grímnismál 29",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
-     "text": "Hammer pendants have been found by the hundreds. One from Denmark says in runes, “this is a hammer.”",
-     "source": "Købelev, 900s"
+     "text": "More than a thousand hammer pendants have been found. One from Denmark says in runes that it is a hammer.",
+     "source": "Købelev, 900s",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "Runestones ask him to hallow the runes.",
-     "source": "Glavendrup and others"
+     "source": "Sønder Kirkeby, Denmark",
+     "checked": "2026-12-26"
     }
    ],
    "hail": "Hail to Thor, friend of those who work.",
@@ -68,17 +74,20 @@
     {
      "label": "attested",
      "text": "Tyr says he makes no girl weep, and frees everyone from bonds.",
-     "source": "Lokasenna 37"
+     "source": "Lokasenna 37",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "He rules rain and sunshine, and people call on him for a good year and peace.",
-     "source": "Gylfaginning 24"
+     "source": "Gylfaginning 24",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "He gives up his sword for love, and will lack it at the end.",
-     "source": "Skírnismál; Gylfaginning 37"
+     "source": "Skírnismál; Gylfaginning 37",
+     "checked": "2026-12-26"
     }
    ],
    "hail": "Hail to Frey. For a good year and peace.",
@@ -96,17 +105,20 @@
     {
      "label": "attested",
      "text": "She takes half of the slain each day. Odin has the other half.",
-     "source": "Grímnismál 14"
+     "source": "Grímnismál 14",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "She taught seiðr to the Æsir.",
-     "source": "Ynglinga saga 4"
+     "source": "Ynglinga saga",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "She weeps red gold for her husband Óðr when he is away.",
-     "source": "Gylfaginning 35"
+     "source": "Gylfaginning 35",
+     "checked": "2026-12-26"
     }
    ],
    "hail": "Hail to Freyja, who chooses.",
@@ -125,17 +137,20 @@
     {
      "label": "attested",
      "text": "Freyja says Frigg knows all fates, though she doesn't speak them.",
-     "source": "Lokasenna 29"
+     "source": "Lokasenna 29",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
-     "text": "She blesses Odin at the door before he goes to face the giant.",
-     "source": "Vafþrúðnismál 4"
+     "text": "She blesses Odin before he sets out to face the giant.",
+     "source": "Vafþrúðnismál 4",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "She asks everything in the world to swear not to harm Baldr.",
-     "source": "Gylfaginning 49"
+     "source": "Gylfaginning 49",
+     "checked": "2026-12-26"
     }
    ],
    "hail": "Hail to Frigg, who keeps the keys.",
@@ -153,17 +168,20 @@
     {
      "label": "attested",
      "text": "He lives at Nóatún, in a high-timbered hall.",
-     "source": "Grímnismál 16"
+     "source": "Grímnismál 16",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "He controls the wind and quiets sea and fire. People call on him for sailing and fishing.",
-     "source": "Gylfaginning 23"
+     "source": "Gylfaginning 23",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "His cup is drunk with Frey's, for a good year and peace.",
-     "source": "Hákonar saga góða 14"
+     "source": "Hákonar saga góða 14 (16 in Laing's English)",
+     "checked": "2026-12-26"
     }
    ],
    "hail": "Hail to Njord, who calms the water.",
@@ -181,16 +199,19 @@
     {
      "label": "attested",
      "text": "He puts his hand in the wolf's mouth so the others can bind it, and loses the hand.",
-     "source": "Gylfaginning 25 and 34"
+     "source": "Gylfaginning 25 and 34",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
-     "text": "His name is carved for victory.",
-     "source": "Sigrdrífumál 6"
+     "text": "A valkyrie says to carve victory runes on your sword, and to name Tyr twice.",
+     "source": "Sigrdrífumál 6",
+     "checked": "2026-12-26"
     },
     {
      "label": "scholarship",
-     "text": "His name comes from an old word for “god,” so he may once have mattered more than our sources show."
+     "text": "His name comes from an old word for “god,” so he may once have mattered more than our sources show.",
+     "checked": false
     }
    ],
    "hail": "Hail to Tyr, who paid what was owed.",
@@ -208,17 +229,20 @@
     {
      "label": "attested",
      "text": "His hall is Breiðablik, where the fewest evils are.",
-     "source": "Grímnismál 12"
+     "source": "Grímnismál 12",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "He is killed by mistletoe, thrown by his blind brother Hod.",
-     "source": "Völuspá 31–32; Gylfaginning 49"
+     "source": "Völuspá 31–32; Gylfaginning 49",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "After the world is remade, he and Hod come home.",
-     "source": "Völuspá 62"
+     "source": "Völuspá 62",
+     "checked": "2026-12-26"
     }
    ],
    "hail": "Hail to Baldr, who will come home.",
@@ -236,17 +260,20 @@
     {
      "label": "attested",
      "text": "He needs less sleep than a bird and can hear grass grow.",
-     "source": "Gylfaginning 27"
+     "source": "Gylfaginning 27",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "The seeress calls people his children, high and low.",
-     "source": "Völuspá 1"
+     "source": "Völuspá 1",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "He blows his horn when the end begins.",
-     "source": "Völuspá 46"
+     "source": "Völuspá 46",
+     "checked": "2026-12-26"
     }
    ],
    "hail": "Hail to Heimdall, awake while we sleep.",
@@ -264,12 +291,14 @@
     {
      "label": "attested",
      "text": "She keeps the apples the gods eat when they grow old.",
-     "source": "Gylfaginning 26"
+     "source": "Gylfaginning 26",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "A giant carries her off, and the gods turn gray until she is back.",
-     "source": "Haustlöng; Skáldskaparmál"
+     "source": "Haustlöng; Skáldskaparmál",
+     "checked": "2026-12-26"
     },
     {
      "label": "unknown",
@@ -290,17 +319,20 @@
     {
      "label": "attested",
      "text": "She lives at Þrymheimr, her father's old home.",
-     "source": "Grímnismál 11"
+     "source": "Grímnismál 11",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "She goes on skis and hunts with a bow.",
-     "source": "Gylfaginning 23"
+     "source": "Gylfaginning 23",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "In Lokasenna she says cold counsel will come to Loki from her shrines and fields, which suggests people honored her.",
-     "source": "Lokasenna 51"
+     "source": "Lokasenna 51",
+     "checked": "2026-12-26"
     }
    ],
    "hail": "Hail to Skadi, at home in the cold.",
@@ -318,7 +350,8 @@
     {
      "label": "attested",
      "text": "His hall is Glitnir. He puts every quarrel to sleep.",
-     "source": "Grímnismál 15"
+     "source": "Grímnismál 15",
+     "checked": "2026-12-26"
     },
     {
      "label": "unknown",
@@ -339,16 +372,19 @@
     {
      "label": "attested",
      "text": "He lives at Ýdalir, the yew dales.",
-     "source": "Grímnismál 5"
+     "source": "Grímnismál 5",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "Men call on him in single combat.",
-     "source": "Gylfaginning 31"
+     "source": "Gylfaginning 31",
+     "checked": "2026-12-26"
     },
     {
      "label": "scholarship",
-     "text": "Many place names in Sweden and Norway carry his name, so he was probably honored more than the stories suggest."
+     "text": "Many place names in Sweden and Norway carry his name, so he was probably honored more than the stories suggest.",
+     "checked": false
     }
    ],
    "hail": "Hail to Ull, steady of hand.",
@@ -365,11 +401,13 @@
     {
      "label": "attested",
      "text": "Sagas describe sacrifices to them, at Winter Nights and at Uppsala.",
-     "source": "Víga-Glúms saga 6; Ynglinga saga 29"
+     "source": "Víga-Glúms saga 6; Ynglinga saga, the death of King Aðils",
+     "checked": "2026-12-26"
     },
     {
      "label": "scholarship",
-     "text": "Whether they are dead kinswomen, goddesses or both is argued."
+     "text": "Whether they are dead kinswomen, goddesses or both is argued.",
+     "checked": false
     }
    ],
    "hail": "Hail to the dísir, the mothers of this line.",
@@ -385,13 +423,15 @@
    "claims": [
     {
      "label": "attested",
-     "text": "Households in Sweden held a private sacrifice to them around 1020.",
-     "source": "Sigvatr Þórðarson, Austrfararvísur"
+     "text": "A household in Sweden kept a private sacrifice to them around 1019, and turned strangers away.",
+     "source": "Sigvatr Þórðarson, Austrfararvísur",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
-     "text": "A witch in a saga tells a man to redden an elf mound with bull's blood and give the elves a feast, to be healed.",
-     "source": "Kormáks saga 22"
+     "text": "A wise woman in a saga tells a wounded man to redden an elf mound with bull's blood and give the elves a feast of the meat, to be healed.",
+     "source": "Kormáks saga 22",
+     "checked": "2026-12-26"
     },
     {
      "label": "unknown",
@@ -412,13 +452,15 @@
    "claims": [
     {
      "label": "attested",
-     "text": "Old Icelandic law told sailors to take down dragon heads before sighting land, so as not to scare the wights.",
-     "source": "Landnámabók"
+     "text": "An old law, as Icelanders later told it, said to take down a ship's dragon heads before sighting land, so as not to scare the wights.",
+     "source": "Landnámabók, Hauksbók version 268",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "A man's goats multiply after he makes a pact with a rock-dweller.",
-     "source": "Landnámabók"
+     "source": "Landnámabók (Sturlubók 329, Hauksbók 284)",
+     "checked": "2026-12-26"
     },
     {
      "label": "modern-practice",

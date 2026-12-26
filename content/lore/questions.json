@@ -9,12 +9,14 @@
     {
      "label": "attested",
      "text": "Snorri says it began on midwinter night and lasted three nights.",
-     "source": "Hákonar saga góða 13"
+     "source": "Hákonar saga góða",
+     "checked": "2026-12-26"
     },
     {
      "label": "scholarship",
      "text": "Nordberg argues for the full moon after the first new moon after the solstice, which falls in January or early February.",
-     "source": "2006"
+     "source": "Jul, disting och förkyrklig tideräkning, 2006",
+     "checked": "2026-12-26"
     },
     {
      "label": "modern-practice",
@@ -29,8 +31,14 @@
    "claims": [
     {
      "label": "attested",
-     "text": "We know there were toasts: to Odin, then to Njord and Frey, then to dead kin.",
-     "source": "Hákonar saga góða 14"
+     "text": "Snorri lists the toasts: Odin, then Njord and Frey, then the bragafull, then dead kin.",
+     "source": "Hákonar saga góða 14 (16 in Laing's English)",
+     "checked": "2026-12-26"
+    },
+    {
+     "label": "scholarship",
+     "text": "Some scholars argue that even til árs ok friðar began as a Christian phrase. Our sources use it for both.",
+     "checked": "2026-12-26"
     },
     {
      "label": "unknown",
@@ -54,7 +62,8 @@
     {
      "label": "attested",
      "text": "Hávamál warns about ale more than once.",
-     "source": "Hávamál 11–14, 19"
+     "source": "Hávamál 11–14, 19",
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -65,8 +74,9 @@
    "claims": [
     {
      "label": "attested",
-     "text": "The álfablót in Sigvatr's poem happened farm by farm, not at a great temple.",
-     "source": "Austrfararvísur"
+     "text": "The álfablót in Sigvatr's poem was held by a household at its own farm, not at a great temple.",
+     "source": "Austrfararvísur",
+     "checked": "2026-12-26"
     },
     {
      "label": "modern-practice",
@@ -81,8 +91,9 @@
    "claims": [
     {
      "label": "attested",
-     "text": "The old great blóts killed animals, and the meat fed everyone there.",
-     "source": "Hákonar saga góða 14"
+     "text": "At the old great blóts, cattle and horses were killed, and the meat was boiled for everyone there.",
+     "source": "Hákonar saga góða 14 (16 in Laing's English)",
+     "checked": "2026-12-26"
     },
     {
      "label": "modern-practice",
@@ -98,16 +109,19 @@
     {
      "label": "attested",
      "text": "Baldr goes to Hel, and gets a seat of honor there.",
-     "source": "Gylfaginning 49; Baldrs draumar 6–7"
+     "source": "Gylfaginning 49; Baldrs draumar 6–7",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "One poem does show a hall of venom for oath-breakers and murderers, at Náströnd.",
-     "source": "Völuspá 38–39"
+     "source": "Völuspá 38–39; Gylfaginning 52",
+     "checked": "2026-12-26"
     },
     {
      "label": "scholarship",
-     "text": "Many scholars think Christian ideas shaped how our writers described the afterlife."
+     "text": "Many scholars think Christian ideas shaped how our writers described the afterlife.",
+     "checked": false
     }
    ]
   },
@@ -119,12 +133,14 @@
     {
      "label": "attested",
      "text": "Some of the slain go to Odin, and half to Freyja.",
-     "source": "Grímnismál 8 and 14"
+     "source": "Grímnismál 8 and 14",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
-     "text": "Others go to Hel. The drowned go to Rán. Some families die into a nearby hill.",
-     "source": "Gylfaginning; Eyrbyggja saga 11"
+     "text": "Those who die of sickness or old age go to Hel. The drowned go to Rán. One family dies into a nearby hill.",
+     "source": "Gylfaginning 34; Friðþjófs saga; Eyrbyggja saga",
+     "checked": "2026-12-26"
     },
     {
      "label": "unknown",
@@ -143,7 +159,9 @@
     },
     {
      "label": "attested",
-     "text": "Hávamál praises some of the same things, like hospitality and courage, but never as a list of nine."
+     "text": "Hávamál praises some of the same things, like hospitality and courage, but never as a list of nine.",
+     "source": "Hávamál 2–4, 16, 48",
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -154,7 +172,9 @@
    "claims": [
     {
      "label": "attested",
-     "text": "It appears in the Huld manuscript, an Icelandic book of magic from 1860."
+     "text": "The oldest copy we know is in the Huld manuscript, an Icelandic book of magic from 1860. Two others come from the same part of Iceland in the same century.",
+     "source": "ÍB 383 4to; Lbs 2917 a 4to; Lbs 4627 8vo",
+     "checked": "2026-12-26"
     },
     {
      "label": "modern-practice",
@@ -173,11 +193,14 @@
    "claims": [
     {
      "label": "attested",
-     "text": "Three linked triangles appear on picture stones from Gotland, near scenes of battle and death."
+     "text": "Three linked triangles appear on picture stones from Gotland, near scenes of battle and death.",
+     "source": "Stora Hammars I and Tängelgårda",
+     "checked": "2026-12-26"
     },
     {
      "label": "scholarship",
-     "text": "Many connect it to Odin and the slain."
+     "text": "Many connect it to Odin and the slain.",
+     "checked": "2026-12-26"
     },
     {
      "label": "unknown",
@@ -192,16 +215,19 @@
    "claims": [
     {
      "label": "attested",
-     "text": "Most inscriptions say ordinary things: who made it, who it remembers."
+     "text": "Most inscriptions say ordinary things: who made it, who it remembers.",
+     "checked": false
     },
     {
      "label": "attested",
      "text": "Poems also speak of runes used for healing, victory and protection.",
-     "source": "Sigrdrífumál 5–19; Hávamál 144–145"
+     "source": "Sigrdrífumál 5–19; Hávamál 144–145",
+     "checked": "2026-12-26"
     },
     {
      "label": "modern-practice",
-     "text": "Drawing single runes to read your future is mostly a twentieth-century practice."
+     "text": "Drawing single runes to read your future is mostly a twentieth-century practice.",
+     "checked": false
     }
    ]
   },
@@ -213,11 +239,13 @@
     {
      "label": "attested",
      "text": "An English monk, Bede, says a month was named for a goddess Eostre.",
-     "source": "De temporum ratione 15, year 725"
+     "source": "De temporum ratione 15, year 725",
+     "checked": "2026-12-26"
     },
     {
      "label": "scholarship",
-     "text": "Jacob Grimm proposed a German Ostara in 1835, working back from the month name."
+     "text": "Jacob Grimm proposed a German Ostara in 1835, working back from the month name.",
+     "checked": "2026-12-26"
     },
     {
      "label": "modern-practice",
@@ -233,7 +261,8 @@
     {
      "label": "attested",
      "text": "He helps the gods and harms them, and breaks loose against them at the end.",
-     "source": "Þrymskviða; Lokasenna; Völuspá"
+     "source": "Þrymskviða; Lokasenna; Völuspá",
+     "checked": "2026-12-26"
     },
     {
      "label": "unknown",
@@ -253,12 +282,14 @@
     {
      "label": "attested",
      "text": "The Norns lay down laws, choose lives and speak the fates of men.",
-     "source": "Völuspá 20"
+     "source": "Völuspá 20",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "No one outlives the evening the Norns decree.",
-     "source": "Hamðismál 30"
+     "source": "Hamðismál 30",
+     "checked": "2026-12-26"
     },
     {
      "label": "modern-practice",
@@ -273,12 +304,14 @@
    "claims": [
     {
      "label": "attested",
-     "text": "In Iceland a goði led his district. The title goes back to a word for “god.”"
+     "text": "In Iceland a goði was a chieftain with followers. The word comes from goð, “god.”",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "Women are called gyðja in several sources.",
-     "source": "Landnámabók"
+     "source": "Landnámabók, Hauksbók version 276, and others",
+     "checked": "2026-12-26"
     },
     {
      "label": "modern-practice",
@@ -294,15 +327,18 @@
     {
      "label": "attested",
      "text": "Snorri describes toasts to gods and to dead kin at a blót.",
-     "source": "Hákonar saga góða 14"
+     "source": "Hákonar saga góða 14 (16 in Laing's English)",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
-     "text": "Beowulf shows boasts and vows made over drink."
+     "text": "Beowulf shows boasts and vows made over drink.",
+     "checked": false
     },
     {
      "label": "modern-practice",
-     "text": "The fixed order of gods, ancestors, then boasts comes from modern heathenry."
+     "text": "The fixed order of gods, ancestors, then boasts comes from modern heathenry.",
+     "checked": false
     }
    ]
   },
@@ -313,11 +349,13 @@
    "claims": [
     {
      "label": "attested",
-     "text": "The main book of Eddic poems was copied in Iceland around 1270. Snorri wrote around 1220."
+     "text": "The main book of Eddic poems was copied in Iceland around 1270. Snorri wrote around 1220.",
+     "checked": false
     },
     {
      "label": "scholarship",
-     "text": "Both were written by Christians, more than 200 years after Iceland converted. Some of the poems are probably much older than the book."
+     "text": "Both were written by Christians, more than 200 years after Iceland converted. Some of the poems are probably much older than the book.",
+     "checked": false
     },
     {
      "label": "modern-practice",

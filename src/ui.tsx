@@ -14,7 +14,7 @@ export const LABELS: Record<Label, [string, string]> = {
   'modern-practice': ['Modern', 'Heathens do it now.'], unknown: ['Unknown', 'The sources are silent.'],
 }
 export const Tag = ({ l }: { l: Label }) => <span className={'tag t-' + l}>{LABELS[l][0]}</span>
-export const Claims = ({ list }: { list: Claim[] }) => <ul className="claims">{list.map((c, i) => <li key={i}><Tag l={c.label} /><p>{c.text}{c.source && <cite>{c.source}</cite>}</p></li>)}</ul>
+export const Claims = ({ list }: { list: Claim[] }) => <ul className="claims">{list.map((c, i) => <li key={i}><Tag l={c.label} /><p>{c.text}{c.source && <cite>{c.source}</cite>}{c.checked === false && <cite>Not checked against a source yet</cite>}</p></li>)}</ul>
 
 export function Play({ id, clip, label, small }: { id: string; clip: Clip; label: string; small?: boolean }) {
   const p = usePlaying(), on = p?.id === id

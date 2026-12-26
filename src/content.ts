@@ -17,7 +17,7 @@ import hearthJ from '../content/rites/hearth.json'
 import blotJ from '../content/rites/blot.json'
 
 export type Label = 'attested' | 'scholarship' | 'modern-practice' | 'unknown'
-export type Claim = { label: Label; text: string; source?: string }
+export type Claim = { label: Label; text: string; source?: string; checked?: string | false }
 export type Stanza = { id: string; numbering: { jonsson: number; bellows: number }; old_norse: string[]; english: { plain: string[]; bellows: string[] } }
 export type Verse = { key: string; title: string; poem?: string; n?: number; on: string[]; en: string[]; clip?: Clip; more?: Stanza }
 export type FeastInfo = { name: string; on: string; line: string; occasion: string; claims: Claim[]; keep: string[] }

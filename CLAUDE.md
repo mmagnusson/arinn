@@ -23,6 +23,9 @@ no goði can open it, keep a good rite in a few minutes, and put the phone down.
   because editions disagree (Bellows' Sigrdrífumál 2 is 3 in others).
 - Every claim gets one label: `attested`, `scholarship`, `modern-practice` or
   `unknown`. "The sources don't say" is a good answer.
+- Every attested or scholarship claim carries `checked`: the date someone read it
+  against its source, or `false`. Never set a date from memory. What was checked,
+  and how, is in `docs/source-check.md`.
 - Modern translations (Larrington, Crawford, Orchard, Faulkes) are copyrighted.
   Don't copy from them.
 - Daily verses reach people at their lowest. Leave out any stanza that could

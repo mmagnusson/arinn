@@ -44,22 +44,32 @@
     {
      "label": "attested",
      "text": "Snorri has Odin command a sacrifice toward winter, for a good year.",
-     "source": "Ynglinga saga 8"
+     "source": "Ynglinga saga 8",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "In one saga, a chieftain holds a feast at Winter Nights and sacrifices to Frey.",
-     "source": "Gísla saga"
+     "source": "Gísla saga 15",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "Another saga puts a sacrifice to the dísir at Winter Nights.",
-     "source": "Víga-Glúms saga 6"
+     "source": "Víga-Glúms saga 6",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
-     "text": "A Christian poet traveling in Sweden around 1020 is turned away from farm after farm, because the households are holding an álfablót.",
-     "source": "Sigvatr Þórðarson, Austrfararvísur"
+     "text": "A Christian poet traveling in Sweden around 1019 is turned away from several farms. At one, the woman says she fears Odin's anger, and that the household is holding an álfablót.",
+     "source": "Sigvatr Þórðarson, Austrfararvísur, in Óláfs saga helga 91",
+     "checked": "2026-12-26"
+    },
+    {
+     "label": "attested",
+     "text": "Farmers in Trøndelag are reported to the king for drinking to the Æsir at a Winter Nights feast.",
+     "source": "Óláfs saga helga (113 in Laing's English)",
+     "checked": "2026-12-26"
     },
     {
      "label": "unknown",
@@ -81,22 +91,26 @@
     {
      "label": "attested",
      "text": "Snorri says Yule used to begin on midwinter night and last three nights, until King Hákon moved it to match Christmas.",
-     "source": "Hákonar saga góða 13"
+     "source": "Hákonar saga góða",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
      "text": "A poem from around 900 already speaks of drinking Yule.",
-     "source": "Haraldskvæði"
+     "source": "Haraldskvæði 6",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
-     "text": "Men laid their hands on a boar on Yule Eve and swore oaths.",
-     "source": "Helgakviða Hjörvarðssonar, prose"
+     "text": "On Yule Eve a boar is led in, and men lay their hands on it and swear oaths.",
+     "source": "Helgakviða Hjörvarðssonar, prose",
+     "checked": "2026-12-26"
     },
     {
      "label": "scholarship",
      "text": "Andreas Nordberg places the old feast at the full moon after the first new moon after the solstice.",
-     "source": "Jul, disting och förkyrklig tideräkning, 2006"
+     "source": "Jul, disting och förkyrklig tideräkning, 2006",
+     "checked": "2026-12-26"
     },
     {
      "label": "modern-practice",
@@ -118,7 +132,8 @@
     {
      "label": "attested",
      "text": "Snorri has Odin command a sacrifice at midwinter, for growth.",
-     "source": "Ynglinga saga 8"
+     "source": "Ynglinga saga 8",
+     "checked": "2026-12-26"
     },
     {
      "label": "modern-practice",
@@ -140,16 +155,18 @@
     {
      "label": "attested",
      "text": "Snorri says Yule used to begin on midwinter night.",
-     "source": "Hákonar saga góða 13"
+     "source": "Hákonar saga góða",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
-     "text": "A medieval story says King Þorri's people sacrificed to him at midwinter for snow and good skiing.",
-     "source": "Hversu Noregr byggðisk"
+     "text": "One medieval story says the Kvens, a northern people, sacrificed to King Þorri at midwinter for snow and good skiing. Another says Þorri held the sacrifice himself.",
+     "source": "Hversu Noregr byggðisk; the opening of Orkneyinga saga",
+     "checked": "2026-12-26"
     },
     {
      "label": "modern-practice",
-     "text": "The Þorrablót dinners held in Iceland today were started in the 1800s."
+     "text": "Today's Þorrablót dinners go back to the 1800s. The first one we know of was held by Icelandic students in Copenhagen in 1873."
     }
    ],
    "keep": [
@@ -166,12 +183,14 @@
     {
      "label": "attested",
      "text": "Snorri says the great sacrifice at Uppsala was in the month of Gói, for peace and for the king's victory, with an assembly and a market.",
-     "source": "Óláfs saga helga 77"
+     "source": "Óláfs saga helga 77",
+     "checked": "2026-12-26"
     },
     {
      "label": "scholarship",
      "text": "Nordberg puts it at the third full moon, counting Yule's as the first.",
-     "source": "2006"
+     "source": "Jul, disting och förkyrklig tideräkning, 2006",
+     "checked": "2026-12-26"
     },
     {
      "label": "unknown",
@@ -192,7 +211,8 @@
     {
      "label": "attested",
      "text": "Snorri puts the great sacrifice at Uppsala in Gói.",
-     "source": "Óláfs saga helga 77"
+     "source": "Óláfs saga helga 77",
+     "checked": "2026-12-26"
     },
     {
      "label": "modern-practice",
@@ -212,11 +232,13 @@
     {
      "label": "attested",
      "text": "Snorri calls the sacrifice at the start of summer sigrblót, the sacrifice for victory.",
-     "source": "Ynglinga saga 8"
+     "source": "Ynglinga saga 8",
+     "checked": "2026-12-26"
     },
     {
      "label": "attested",
-     "text": "Old Norse law and calendars split the year in two, summer and winter."
+     "text": "The old Icelandic calendar split the year in two, summer and winter.",
+     "checked": "2026-12-26"
     },
     {
      "label": "modern-practice",
@@ -236,8 +258,9 @@
    "claims": [
     {
      "label": "attested",
-     "text": "Snorri mentions a midsummer sacrifice at Mære in Norway.",
-     "source": "Óláfs saga Tryggvasonar"
+     "text": "Snorri has the farmers of Trøndelag plan a midsummer sacrifice at Mære, and expect the king to come.",
+     "source": "Óláfs saga Tryggvasonar (72 in Laing's English)",
+     "checked": "2026-12-26"
     },
     {
      "label": "unknown",
@@ -245,7 +268,8 @@
     },
     {
      "label": "modern-practice",
-     "text": "Bonfires, flowers and staying up late are later folk custom, and good ones."
+     "text": "Bonfires, flowers and staying up late are later folk custom, and good ones.",
+     "checked": false
     }
    ],
    "keep": [

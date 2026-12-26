@@ -6,7 +6,7 @@ import { join } from 'node:path';
 const root = process.argv[2] ?? fileURLToPath(new URL('../content', import.meta.url));
 const LABELS = ['attested', 'scholarship', 'modern-practice', 'unknown'];
 const errors = [], stanzas = new Map(), phrases = new Map();
-let unchecked = 0, unreviewed = 0, rites = 0;
+let sourced = 0, unsourced = 0, unchecked = 0, unreviewed = 0, rites = 0;
 const fail = (file, msg) => errors.push(`${file}: ${msg}`);
 
 for (const file of readdirSync(join(root, 'stanzas')).filter(f => f.endsWith('.json'))) {
@@ -44,7 +44,7 @@ for (const file of readdirSync(join(root, 'phrases')).filter(f => f.endsWith('.j
 }
 
 const load = p => { try { return JSON.parse(readFileSync(join(root, p), 'utf8')); } catch (e) { fail(p, `not valid JSON (${e.message})`); return null; } };
-const claims = (file, id, list) => { for (const c of list ?? []) { if (!LABELS.includes(c.label)) fail(file, `${id} has an unknown label: ${c.label}`); if (!c.text) fail(file, `${id} has an empty claim`); } if (!list?.length) fail(file, `${id} makes no labeled claims`); };
+const claims = (file, id, list) => { for (const c of list ?? []) { if (!LABELS.includes(c.label)) fail(file, `${id} has an unknown label: ${c.label}`); if (!c.text) fail(file, `${id} has an empty claim`); if (['attested', 'scholarship'].includes(c.label)) { if (c.checked === undefined) fail(file, `${id}: say when this was checked, or "checked": false: ${c.text}`); if (c.checked) sourced++; else unsourced++; } } if (!list?.length) fail(file, `${id} makes no labeled claims`); };
 const poemIds = new Set(); let poemStanzas = 0;
 if (existsSync(join(root, 'poems'))) for (const f of readdirSync(join(root, 'poems'))) {
   const p = load('poems/' + f); if (!p) continue; poemIds.add(p.id);
@@ -103,4 +103,4 @@ for (const file of readdirSync(join(root, 'daily')).filter(f => f.endsWith('.jso
 }
 
 if (errors.length) { console.error(errors.join('\n')); console.error(`\n${errors.length} problem(s)`); process.exit(1); }
-console.log(`OK: ${stanzas.size} stanzas (${unchecked} to check), ${phrases.size} phrases (${unreviewed} awaiting an Old Norse reader), ${rites} rite(s), ${days} daily verses (${approved} approved)`);
+console.log(`OK: ${stanzas.size} stanzas (${unchecked} to check), ${phrases.size} phrases (${unreviewed} awaiting an Old Norse reader), ${rites} rite(s), ${days} daily verses (${approved} approved), ${sourced} claims checked against a source (${unsourced} not yet)`);
