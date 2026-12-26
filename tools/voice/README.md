@@ -14,7 +14,9 @@ connection and no per-use fee.
 2. Download and unpack `vits-piper-is_IS-salka-medium` and
    `vits-piper-is_IS-steinn-medium` from the `tts-models` release of
    k2-fsa/sherpa-onnx on GitHub, into this folder. Don't commit them.
-3. `python build.py`
+3. `python build.py` for the phrases, prayer and words
+4. `python verses_audio.py` for the daily verses. It also writes
+   `content/audio/verse-cues.json`, the start and end of each line in seconds
 
 ## How the text is prepared
 

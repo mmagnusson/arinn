@@ -6,9 +6,9 @@ state: active
 phase: "Phase 0: Prove the rite"
 progress: 0/6
 progress_unit: steps
-next: Read the hearth rite aloud, change what does not sound right, then start the 30 days
+next: Review the first 30 daily verses (keep, change or cut), and start the 30 days
 blocked_on:
-resume: Pronunciation confirmed and practice audio liked; next content job is the first 30 daily verses in both languages.
+resume: First 30 daily verses are drafted with audio; apply Mike's keep, change and cut answers, then draft the next 30.
 details: docs/decisions.md
 cadence: weekly
 url:

@@ -10,6 +10,7 @@ Status: see [STATUS.md](STATUS.md). Plan: see [PLAN.md](PLAN.md).
 ## What's here
 
 - `content/rites/` — rites, as text people can read aloud
+- `content/daily/` — the daily verse sets, with context and a deed for each day
 - `content/phrases/` — the nine hearth phrases, all from medieval texts
 - `content/audio/practice/` — computer-voice practice audio, by line and by word
 - `content/stanzas/` — verses, one file per poem, each with a permanent ID

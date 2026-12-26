@@ -25,6 +25,12 @@ no goði can open it, keep a good rite in a few minutes, and put the phone down.
   `unknown`. "The sources don't say" is a good answer.
 - Modern translations (Larrington, Crawford, Orchard, Faulkes) are copyrighted.
   Don't copy from them.
+- Daily verses reach people at their lowest. Leave out any stanza that could
+  tell a lonely or despairing reader that their life isn't worth much. Hávamál
+  50 is excluded for this reason.
+- Each stanza carries two English versions (`plain`, line for line, and
+  `bellows`) and two Old Norse editions. `old_norse_gering` is the one that's
+  clearly free to publish.
 - Mike signs off on every rite and answer before it ships.
 - Run `node scripts/check-content.mjs` before each commit.
 

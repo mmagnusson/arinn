@@ -1,24 +1,896 @@
 {
   "poem": "Hávamál",
-  "translation": {
-    "translator": "Arinn draft",
-    "title": "Plain English working translation",
-    "year": 2026,
-    "rights": "Folkshaven's own, not yet reviewed",
-    "source": "this repo"
-  },
-  "old_norse_edition": {
-    "editor": "Guðni Jónsson",
-    "source": "https://heimskringla.no",
-    "credit": "Heimskringla.no",
-    "rights": "Medieval text. Editor's rights in this edition not cleared: clear it or switch to an older edition before release"
+  "editions": {
+    "old_norse": {
+      "editor": "Guðni Jónsson",
+      "source": "https://heimskringla.no",
+      "rights": "Medieval text. Editor's rights in this edition not cleared: clear it before release, or use old_norse_gering"
+    },
+    "old_norse_gering": {
+      "editor": "Karl Hildebrand and Hugo Gering",
+      "title": "Die Lieder der älteren Edda",
+      "source": "https://github.com/fjarri/poetic_edda",
+      "rights": "Editors died in 1875 and 1925: public domain by age. Long vowels changed from macrons to accents"
+    },
+    "bellows": {
+      "translator": "Henry Adams Bellows",
+      "title": "The Poetic Edda",
+      "year": 1923,
+      "source": "https://www.gutenberg.org/ebooks/73533",
+      "rights": "Public domain in the USA"
+    },
+    "plain": {
+      "translator": "Arinn draft",
+      "rights": "Folkshaven's own",
+      "reviewed": false
+    }
   },
   "stanzas": [
     {
+      "id": "havamal-3",
+      "numbering": {
+        "jonsson": 3,
+        "bellows": 3
+      },
+      "old_norse": [
+        "Elds er þörf,",
+        "þeims inn er kominn",
+        "ok á kné kalinn;",
+        "matar ok váða",
+        "er manni þörf,",
+        "þeim er hefr um fjall farit."
+      ],
+      "old_norse_gering": [
+        "Elds es þǫrf þeims inn es kominn",
+        "auk á kné kalinn;",
+        "matar ok váþa es manni þǫrf",
+        "þeims hefr of fjall farit."
+      ],
+      "english": {
+        "plain": [
+          "Fire is what he needs",
+          "who has come inside",
+          "with cold in his knees;",
+          "food and clothing",
+          "are what a man needs",
+          "who has crossed the mountains."
+        ],
+        "bellows": [
+          "Fire he needs who with frozen knees",
+          "Has come from the cold without;",
+          "Food and clothes must the farer have,",
+          "The man from the mountains come."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "hospitality",
+      "checked": true
+    },
+    {
+      "id": "havamal-7",
+      "numbering": {
+        "jonsson": 7,
+        "bellows": 7
+      },
+      "old_norse": [
+        "Inn vari gestr,",
+        "er til verðar kemr,",
+        "þunnu hljóði þegir,",
+        "eyrum hlýðir,",
+        "en augum skoðar;",
+        "svá nýsisk fróðra hverr fyrir."
+      ],
+      "old_norse_gering": [
+        "Enn vari gestr, es til verþar kømr,",
+        "þunnu hljóþi þegir,",
+        "eyrum hlýþir, en augum skoþar:",
+        "svá nýsisk fróþra hverr fyrir."
+      ],
+      "english": {
+        "plain": [
+          "The careful guest",
+          "who comes to a meal",
+          "keeps silent and listens hard;",
+          "he hears with his ears",
+          "and looks with his eyes.",
+          "So the wise find out what lies ahead."
+        ],
+        "bellows": [
+          "The knowing guest who goes to the feast,",
+          "In silent attention sits;",
+          "With his ears he hears, with his eyes he watches,",
+          "Thus wary are wise men all."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "hospitality",
+      "checked": true
+    },
+    {
+      "id": "havamal-10",
+      "numbering": {
+        "jonsson": 10,
+        "bellows": 10
+      },
+      "old_norse": [
+        "Byrði betri",
+        "berr-at maðr brautu at",
+        "en sé mannvit mikit;",
+        "auði betra",
+        "þykkir þat í ókunnum stað;",
+        "slíkt er válaðs vera."
+      ],
+      "old_norse_gering": [
+        "Byrþi betri berra maþr brautu at,",
+        "an sé mannvit mikit;",
+        "auþi betra þykkir þat i ókunnum staþ,",
+        "slíkt es válaþs vera."
+      ],
+      "english": {
+        "plain": [
+          "No better burden",
+          "can anyone carry on the road",
+          "than plenty of good sense.",
+          "Better than riches",
+          "it proves in a strange place;",
+          "it is the poor man's shelter."
+        ],
+        "bellows": [
+          "A better burden may no man bear",
+          "For wanderings wide than wisdom;",
+          "It is better than wealth on unknown ways,",
+          "And in grief a refuge it gives."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "wisdom",
+      "checked": true
+    },
+    {
+      "id": "havamal-15",
+      "numbering": {
+        "jonsson": 15,
+        "bellows": 15
+      },
+      "old_norse": [
+        "Þagalt ok hugalt",
+        "skyli þjóðans barn",
+        "ok vígdjarft vera;",
+        "glaðr ok reifr",
+        "skyli gumna hverr,",
+        "unz sinn bíðr bana."
+      ],
+      "old_norse_gering": [
+        "Þagalt ok hugalt skyli þjóþans barn",
+        "ok vígdjarft vesa;",
+        "glaþr ok reifr skyli gumna hverr,",
+        "unz sinn bíþr bana."
+      ],
+      "english": {
+        "plain": [
+          "Quiet and thoughtful",
+          "a ruler's child should be,",
+          "and bold in battle;",
+          "glad and cheerful",
+          "everyone should be",
+          "until they meet their death."
+        ],
+        "bellows": [
+          "The son of a king shall be silent and wise,",
+          "And bold in battle as well;",
+          "Bravely and gladly a man shall go,",
+          "Till the day of his death is come."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "courage",
+      "checked": true
+    },
+    {
+      "id": "havamal-16",
+      "numbering": {
+        "jonsson": 16,
+        "bellows": 16
+      },
+      "old_norse": [
+        "Ósnjallr maðr",
+        "hyggsk munu ey lifa,",
+        "ef hann við víg varask;",
+        "en elli gefr",
+        "hánum engi frið,",
+        "þótt hánum geirar gefi."
+      ],
+      "old_norse_gering": [
+        "Ósnjallr maþr hyggsk munu ey lifa,",
+        "ef viþ víg varask,",
+        "en elli gefr hǫnum engi friþ,",
+        "þót hǫnum geirar gefi."
+      ],
+      "english": {
+        "plain": [
+          "The coward",
+          "thinks he will live forever",
+          "if he keeps clear of a fight;",
+          "but old age",
+          "gives him no peace,",
+          "even if the spears do."
+        ],
+        "bellows": [
+          "The sluggard believes he shall live forever,",
+          "If the fight he faces not;",
+          "But age shall not grant him the gift of peace,",
+          "Though spears may spare his life."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "courage",
+      "checked": true
+    },
+    {
+      "id": "havamal-19",
+      "numbering": {
+        "jonsson": 19,
+        "bellows": 19
+      },
+      "old_norse": [
+        "Haldi-t maðr á keri,",
+        "drekki þó at hófi mjöð,",
+        "mæli þarft eða þegi,",
+        "ókynnis þess",
+        "vár þik engi maðr,",
+        "at þú gangir snemma at sofa."
+      ],
+      "old_norse_gering": [
+        "Haldit maþr á keri, drekki þó at hófi mjǫþ,",
+        "mæli þarft eþa þegi;",
+        "ókynnis þess vár þik engi maþr,",
+        "at þú gangir snimma at sofa."
+      ],
+      "english": {
+        "plain": [
+          "Don't hang on to the cup,",
+          "but drink your mead in measure;",
+          "say something useful or say nothing.",
+          "For bad manners",
+          "no one will blame you",
+          "if you go early to bed."
+        ],
+        "bellows": [
+          "Shun not the mead, but drink in measure;",
+          "Speak to the point or be still;",
+          "For rudeness none shall rightly blame thee",
+          "If soon thy bed thou seekest."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "moderation",
+      "checked": true
+    },
+    {
+      "id": "havamal-23",
+      "numbering": {
+        "jonsson": 23,
+        "bellows": 23
+      },
+      "old_norse": [
+        "Ósviðr maðr",
+        "vakir um allar nætr",
+        "ok hyggr at hvívetna;",
+        "þá er móðr,",
+        "er at morgni kemr,",
+        "allt er víl sem var."
+      ],
+      "old_norse_gering": [
+        "Ósviþr maþr vakir of allar nætr",
+        "ok hyggr at hvívetna;",
+        "þá es móþr es at morni kømr,",
+        "allt es víl sem vas."
+      ],
+      "english": {
+        "plain": [
+          "The unwise man",
+          "lies awake all night",
+          "and thinks about everything;",
+          "he is worn out",
+          "when morning comes,",
+          "and the trouble is just as it was."
+        ],
+        "bellows": [
+          "The witless man is awake all night,",
+          "Thinking of many things;",
+          "Care-worn he is when the morning comes,",
+          "And his woe is just as it was."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "wisdom",
+      "checked": true
+    },
+    {
+      "id": "havamal-34",
+      "numbering": {
+        "jonsson": 34,
+        "bellows": 34
+      },
+      "old_norse": [
+        "Afhvarf mikit",
+        "er til ills vinar,",
+        "þótt á brautu búi,",
+        "en til góðs vinar",
+        "liggja gagnvegir,",
+        "þótt hann sé firr farinn."
+      ],
+      "old_norse_gering": [
+        "Afhvarf mikit es til ills vinar",
+        "þót á brautu bui,",
+        "en til góþs vinar liggja gagnvegir,",
+        "þót sé firr farinn."
+      ],
+      "english": {
+        "plain": [
+          "It is a long way round",
+          "to a bad friend,",
+          "though he lives beside your road;",
+          "but to a good friend",
+          "the paths run straight,",
+          "though he has moved far off."
+        ],
+        "bellows": [
+          "Crooked and far is the road to a foe,",
+          "Though his house on the highway be;",
+          "But wide and straight is the way to a friend,",
+          "Though far away he fare."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "friendship",
+      "checked": true
+    },
+    {
+      "id": "havamal-36",
+      "numbering": {
+        "jonsson": 36,
+        "bellows": 36
+      },
+      "old_norse": [
+        "Bú er betra,",
+        "þótt lítit sé,",
+        "halr er heima hverr;",
+        "þótt tvær geitr eigi",
+        "ok taugreftan sal,",
+        "þat er þó betra en bæn."
+      ],
+      "old_norse_gering": [
+        "Bú es betra, þót búkot sé,",
+        "halr es heima hverr;",
+        "þót tvær geitr eigi ok taugreptan sal,",
+        "þat's þó betra an bœn."
+      ],
+      "english": {
+        "plain": [
+          "A home of your own is better,",
+          "though it is small;",
+          "everyone is somebody at home.",
+          "Though you have two goats",
+          "and a roof tied with withies,",
+          "it is still better than begging."
+        ],
+        "bellows": [
+          "Better a house, though a hut it be,",
+          "A man is master at home;",
+          "A pair of goats and a patched-up roof",
+          "Are better far than begging."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "work and home",
+      "checked": true
+    },
+    {
+      "id": "havamal-41",
+      "numbering": {
+        "jonsson": 41,
+        "bellows": 41
+      },
+      "old_norse": [
+        "Vápnum ok váðum",
+        "skulu vinir gleðjask;",
+        "þat er á sjalfum sýnst;",
+        "viðrgefendr ok endrgefendr",
+        "erusk lengst vinir,",
+        "ef þat bíðr at verða vel."
+      ],
+      "old_norse_gering": [
+        "Vǫ́pnum ok vǫ́þum skulu vinir gleþjask,",
+        "þat's á sjǫlfum sýnst;",
+        "viþrgefendr erusk vinir lengst,",
+        "ef þat bíþr at verþa vel."
+      ],
+      "english": {
+        "plain": [
+          "With weapons and clothing",
+          "friends should gladden each other;",
+          "you can see that on your own back.",
+          "Those who give and give again",
+          "stay friends the longest,",
+          "if things are to turn out well."
+        ],
+        "bellows": [
+          "Friends shall gladden each other with arms and garments,",
+          "As each for himself can see;",
+          "Gift-givers’ friendships are longest found,",
+          "If fair their fates may be."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "friendship",
+      "checked": true
+    },
+    {
+      "id": "havamal-42",
+      "numbering": {
+        "jonsson": 42,
+        "bellows": 42
+      },
+      "old_norse": [
+        "Vin sínum",
+        "skal maðr vinr vera",
+        "ok gjalda gjöf við gjöf;",
+        "hlátr við hlátri",
+        "skyli hölðar taka",
+        "en lausung við lygi."
+      ],
+      "old_norse_gering": [
+        "Vin sínum skal maþr vinr vesa",
+        "ok gjalda gjǫf viþ gjǫf,",
+        "hlátr viþ hlátri skyli hǫlþar taka,",
+        "en lausung viþ lygi."
+      ],
+      "english": {
+        "plain": [
+          "To his friend",
+          "a man should be a friend",
+          "and repay gift with gift;",
+          "laughter for laughter",
+          "people should give back,",
+          "and deceit for a lie."
+        ],
+        "bellows": [
+          "To his friend a man a friend shall prove,",
+          "And gifts with gifts requite;",
+          "But men shall mocking with mockery answer,",
+          "And fraud with falsehood meet."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "friendship",
+      "checked": true
+    },
+    {
+      "id": "havamal-44",
+      "numbering": {
+        "jonsson": 44,
+        "bellows": 44
+      },
+      "old_norse": [
+        "Veiztu, ef þú vin átt,",
+        "þann er þú vel trúir,",
+        "ok vill þú af hánum gótt geta,",
+        "geði skaltu við þann blanda",
+        "ok gjöfum skipta,",
+        "fara at finna oft."
+      ],
+      "old_norse_gering": [
+        "Veiztu, ef vin átt þanns þú vel truir,",
+        "ok vill af hǫ́num gott geta,",
+        "geþi skalt viþ þann blanda ok gjǫfum skipta,",
+        "fara at finna opt."
+      ],
+      "english": {
+        "plain": [
+          "You know, if you have a friend",
+          "whom you trust well",
+          "and you want good from him,",
+          "share your mind with him,",
+          "trade gifts with him,",
+          "and go to see him often."
+        ],
+        "bellows": [
+          "If a friend thou hast whom thou fully wilt trust,",
+          "And good from him wouldst get,",
+          "Thy thoughts with his mingle, and gifts shalt thou make,",
+          "And fare to find him oft."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "friendship",
+      "checked": true
+    },
+    {
+      "id": "havamal-47",
+      "numbering": {
+        "jonsson": 47,
+        "bellows": 47
+      },
+      "old_norse": [
+        "Ungr var ek forðum,",
+        "fór ek einn saman,",
+        "þá varð ek villr vega;",
+        "auðigr þóttumk,",
+        "er ek annan fann,",
+        "maðr er manns gaman."
+      ],
+      "old_norse_gering": [
+        "Ungr vask forþum, fór ek einn saman,",
+        "þá varþk villr vega;",
+        "auþugr þóttumk es ek annan fann:",
+        "maþr es manns gaman."
+      ],
+      "english": {
+        "plain": [
+          "I was young once,",
+          "I traveled alone,",
+          "and then I lost my way.",
+          "I thought myself rich",
+          "when I met another:",
+          "people are people's joy."
+        ],
+        "bellows": [
+          "Young was I once, and wandered alone,",
+          "And nought of the road I knew;",
+          "Rich did I feel when a comrade I found,",
+          "For man is man’s delight."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "friendship",
+      "checked": true
+    },
+    {
+      "id": "havamal-48",
+      "numbering": {
+        "jonsson": 48,
+        "bellows": 48
+      },
+      "old_norse": [
+        "Mildir, fræknir",
+        "menn bazt lifa,",
+        "sjaldan sút ala;",
+        "en ósnjallr maðr",
+        "uggir hotvetna,",
+        "sýtir æ glöggr við gjöfum."
+      ],
+      "old_norse_gering": [
+        "Mildir, frœknir menn bazt lifa,",
+        "sjaldan sút ala,",
+        "en ósnjallr maþr uggir hotvetna,",
+        "sýtir æ gløggr viþ gjǫfum."
+      ],
+      "english": {
+        "plain": [
+          "Generous, brave",
+          "people live best",
+          "and seldom nurse a sorrow;",
+          "but the coward",
+          "is afraid of everything,",
+          "and the miser frets over every gift."
+        ],
+        "bellows": [
+          "The lives of the brave and noble are best,",
+          "Sorrows they seldom feed;",
+          "But the coward fear of all things feels,",
+          "And not gladly the niggard gives."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "courage",
+      "checked": true
+    },
+    {
+      "id": "havamal-52",
+      "numbering": {
+        "jonsson": 52,
+        "bellows": 52
+      },
+      "old_norse": [
+        "Mikit eitt",
+        "skal-a manni gefa;",
+        "oft kaupir sér í litlu lof,",
+        "með halfum hleif",
+        "ok með höllu keri",
+        "fekk ek mér félaga."
+      ],
+      "old_norse_gering": [
+        "Mikit eitt skala manni gefa,",
+        "opt kaupir í litlu lof;",
+        "meþ hǫlfum hleifi ok meþ hǫllu keri",
+        "fengumk félaga."
+      ],
+      "english": {
+        "plain": [
+          "It needn't be something grand",
+          "that you give a person;",
+          "praise is often bought with little.",
+          "With half a loaf",
+          "and a tilted cup",
+          "I got myself a friend."
+        ],
+        "bellows": [
+          "No great thing needs a man to give,",
+          "Oft little will purchase praise;",
+          "With half a loaf and a half-filled cup",
+          "A friend full fast I made."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "giving",
+      "checked": true
+    },
+    {
+      "id": "havamal-57",
+      "numbering": {
+        "jonsson": 57,
+        "bellows": 57
+      },
+      "old_norse": [
+        "Brandr af brandi",
+        "brenn, unz brunninn er,",
+        "funi kveikisk af funa;",
+        "maðr af manni",
+        "verðr at máli kuðr,",
+        "en til dælskr af dul."
+      ],
+      "old_norse_gering": [
+        "Brandr af brandi brinnr unz brunninn es,",
+        "funi kveykisk af funa;",
+        "maþr manni verþr af máli kuþr,",
+        "en til dœlskr af dul."
+      ],
+      "english": {
+        "plain": [
+          "Brand takes fire from brand",
+          "until it is burned out,",
+          "flame is kindled from flame;",
+          "one person by another",
+          "comes to be known through talk,",
+          "but grows foolish by keeping apart."
+        ],
+        "bellows": [
+          "A brand from a brand is kindled and burned,",
+          "And fire from fire begotten;",
+          "And man by his speech is known to men,",
+          "And the stupid by their stillness."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "wisdom",
+      "checked": true
+    },
+    {
+      "id": "havamal-58",
+      "numbering": {
+        "jonsson": 58,
+        "bellows": 58
+      },
+      "old_norse": [
+        "Ár skal rísa,",
+        "sá er annars vill",
+        "fé eða fjör hafa;",
+        "sjaldan liggjandi ulfr",
+        "lær of getr",
+        "né sofandi maðr sigr."
+      ],
+      "old_norse_gering": [
+        "Ár skal rísa sás annars vill",
+        "fé eþa fjǫr hafa;",
+        "liggjandi ulfr sjaldan lær of getr",
+        "né sofandi maþr sigr."
+      ],
+      "english": {
+        "plain": [
+          "He should rise early",
+          "who wants another man's",
+          "wealth or life;",
+          "a wolf lying down",
+          "seldom gets the ham,",
+          "nor a sleeping man victory."
+        ],
+        "bellows": [
+          "He must early go forth who fain the blood",
+          "Or the goods of another would get;",
+          "The wolf that lies idle shall win little meat,",
+          "Or the sleeping man success."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "work and home",
+      "checked": true
+    },
+    {
+      "id": "havamal-64",
+      "numbering": {
+        "jonsson": 64,
+        "bellows": 64
+      },
+      "old_norse": [
+        "Ríki sitt",
+        "skyli ráðsnotra",
+        "hverr í hófi hafa;",
+        "þá hann þat finnr,",
+        "er með fræknum kemr",
+        "at engi er einna hvatastr."
+      ],
+      "old_norse_gering": [
+        "Ríki sitt skyli ráþsnotra hverr",
+        "hafa hófi í;",
+        "þá þat fiþr es meþ frœknum kømr,",
+        "at engi's einna hvatastr."
+      ],
+      "english": {
+        "plain": [
+          "His power",
+          "every sensible person",
+          "should use with restraint;",
+          "he will find,",
+          "when he comes among the brave,",
+          "that no one is boldest of all."
+        ],
+        "bellows": [
+          "The man who is prudent a measured use",
+          "Of the might he has will make;",
+          "He finds when among the brave he fares",
+          "That the boldest he may not be."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "moderation",
+      "checked": true
+    },
+    {
+      "id": "havamal-68",
+      "numbering": {
+        "jonsson": 68,
+        "bellows": 68
+      },
+      "old_norse": [
+        "Eldr er beztr",
+        "með ýta sonum",
+        "ok sólar sýn,",
+        "heilyndi sitt,",
+        "ef maðr hafa náir,",
+        "án við löst at lifa."
+      ],
+      "old_norse_gering": [
+        "Eldr es baztr meþ ýta sunum",
+        "auk sólar sýn,",
+        "heilyndi sitt ef maþr hafa naïr,",
+        "ǫ́n viþ lǫst at lifa."
+      ],
+      "english": {
+        "plain": [
+          "Fire is best",
+          "among the sons of men,",
+          "and the sight of the sun,",
+          "good health,",
+          "if a person can keep it,",
+          "and a life without shame."
+        ],
+        "bellows": [
+          "Fire for men is the fairest gift,",
+          "And power to see the sun;",
+          "Health as well, if a man may have it,",
+          "And a life not stained with sin."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "joy",
+      "checked": true
+    },
+    {
+      "id": "havamal-71",
+      "numbering": {
+        "jonsson": 71,
+        "bellows": 71
+      },
+      "old_norse": [
+        "Haltr ríðr hrossi,",
+        "hjörð rekr handar vanr,",
+        "daufr vegr ok dugir,",
+        "blindr er betri",
+        "en brenndr séi,",
+        "nýtr manngi nás."
+      ],
+      "old_norse_gering": [
+        "Haltr ríþr hrossi, hjǫrþ rekr handarvanr,",
+        "daufr vegr ok dugir;",
+        "blindr es betri an brendr seï,",
+        "nýtr mangi nás."
+      ],
+      "english": {
+        "plain": [
+          "A lame man rides a horse,",
+          "a man without a hand drives the herd,",
+          "a deaf man fights and does well;",
+          "better to be blind",
+          "than burned on the pyre:",
+          "a dead man is no use to anyone."
+        ],
+        "bellows": [
+          "The lame rides a horse, the handless is herdsman,",
+          "The deaf in battle is bold;",
+          "The blind man is better than one that is burned,",
+          "No good can come of a corpse."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "work and home",
+      "checked": true
+    },
+    {
       "id": "havamal-cattle-die",
       "numbering": {
-        "bellows": 77,
-        "jonsson": 76
+        "jonsson": 76,
+        "bellows": 77
       },
       "old_norse": [
         "Deyr fé,",
@@ -28,20 +900,491 @@
         "deyr aldregi,",
         "hveim er sér góðan getr."
       ],
-      "text": [
-        "Cattle die,",
-        "kinsmen die,",
-        "you will die the same.",
-        "But a good name",
-        "never dies",
-        "for the one who has earned it."
+      "old_norse_gering": [
+        "Deyr fé, deyja frændr,",
+        "deyr sjalfr et sama,",
+        "en orþstírr deyr aldrigi",
+        "hveims sér góþan getr."
       ],
+      "english": {
+        "plain": [
+          "Cattle die,",
+          "kinsmen die,",
+          "you will die the same.",
+          "But a good name",
+          "never dies",
+          "for the one who has earned it."
+        ],
+        "bellows": [
+          "Cattle die, and kinsmen die,",
+          "And so one dies one’s self;",
+          "But a noble name will never die,",
+          "If good renown one gets."
+        ]
+      },
       "label": "attested",
       "use": [
         "evening",
         "memorial"
       ],
-      "checked": false
+      "checked": true
+    },
+    {
+      "id": "havamal-78",
+      "numbering": {
+        "jonsson": 78,
+        "bellows": 76
+      },
+      "old_norse": [
+        "Fullar grindr",
+        "sá ek fyr Fitjungs sonum,",
+        "nú bera þeir vánar völ;",
+        "svá er auðr",
+        "sem augabragð,",
+        "hann er valtastr vina."
+      ],
+      "old_norse_gering": [
+        "Fullar grindr sák fyr Fitjungs sunum,",
+        "nú bera vánarvǫl;",
+        "svá es auþr sem augabragþ,",
+        "hann es valtastr vina."
+      ],
+      "english": {
+        "plain": [
+          "Full sheepfolds",
+          "I saw at the sons of Fitjung's;",
+          "now they carry the beggar's staff.",
+          "So it is with wealth:",
+          "like the blink of an eye,",
+          "it is the least steady of friends."
+        ],
+        "bellows": [
+          "Among Fitjung’s sons saw I well-stocked folds—",
+          "Now bear they the beggar’s staff;",
+          "Wealth is as swift as a winking eye,",
+          "Of friends the falsest it is."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "moderation",
+      "checked": true
+    },
+    {
+      "id": "havamal-119",
+      "numbering": {
+        "jonsson": 119,
+        "bellows": 119
+      },
+      "old_norse": [
+        "Ráðumk þér, Loddfáfnir,",
+        "en þú ráð nemir, -",
+        "njóta mundu, ef þú nemr,",
+        "þér munu góð, ef þú getr -:",
+        "veistu, ef þú vin átt,",
+        "þann er þú vel trúir,",
+        "far þú at finna oft,",
+        "því at hrísi vex",
+        "ok hávu grasi",
+        "vegr, er vættki treðr."
+      ],
+      "old_norse_gering": [
+        "Rǫ́þumk þér, Loddfáfnir! en þú rǫ́þ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "veiztu ef vin átt þanns þú vel truir,",
+        "farþu at finna opt,",
+        "þvít hrísi vex ok hǫ́vu grasi",
+        "vegr es vætki trøþr."
+      ],
+      "english": {
+        "plain": [
+          "I counsel you, Loddfáfnir,",
+          "and you should take the counsel;",
+          "you'll profit if you learn it,",
+          "it will do you good if you keep it:",
+          "you know, if you have a friend",
+          "whom you trust well,",
+          "go to see him often,",
+          "for brushwood grows",
+          "and tall grass",
+          "on the path that no one walks."
+        ],
+        "bellows": [
+          "I rede thee, Loddfafnir! and hear thou my rede—",
+          "Profit thou hast if thou hearest,",
+          "Great thy gain if thou learnest:",
+          "If a friend thou hast whom thou fully wilt trust,",
+          "Then fare to find him oft;",
+          "For brambles grow and waving grass",
+          "On the rarely trodden road."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "friendship",
+      "checked": true
+    },
+    {
+      "id": "havamal-121",
+      "numbering": {
+        "jonsson": 121,
+        "bellows": 121
+      },
+      "old_norse": [
+        "Ráðumk þér, Loddfáfnir,",
+        "en þú ráð nemir, -",
+        "njóta mundu, ef þú nemr,",
+        "þér munu góð, ef þú getr -:",
+        "vin þínum",
+        "ver þú aldregi",
+        "fyrri at flaumslitum;",
+        "sorg etr hjarta,",
+        "ef þú segja né náir",
+        "einhverjum allan hug."
+      ],
+      "old_norse_gering": [
+        "Rǫ́þumk þér, Loddfáfnir! en þú rǫ́þ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "vin þínum ves þú aldrigi",
+        "fyrri at flaumslitum;",
+        "sorg etr hjarta, ef þú segja né naïr",
+        "einhverjum allan hug."
+      ],
+      "english": {
+        "plain": [
+          "I counsel you, Loddfáfnir,",
+          "and you should take the counsel;",
+          "you'll profit if you learn it,",
+          "it will do you good if you keep it:",
+          "with your friend",
+          "never be",
+          "the first to break things off;",
+          "sorrow eats the heart",
+          "if you have no one to tell",
+          "your whole mind."
+        ],
+        "bellows": [
+          "I rede thee, Loddfafnir! and hear thou my rede—",
+          "Profit thou hast if thou hearest,",
+          "Great thy gain if thou learnest:",
+          "Be never the first to break with thy friend",
+          "The bond that holds you both;",
+          "Care eats the heart if thou canst not speak",
+          "To another all thy thought."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "friendship",
+      "checked": true
+    },
+    {
+      "id": "havamal-127",
+      "numbering": {
+        "jonsson": 127,
+        "bellows": 127
+      },
+      "old_norse": [
+        "Ráðumk þér, Loddfáfnir,",
+        "en þú ráð nemir, -",
+        "njóta mundu, ef þú nemr,",
+        "þér munu góð, ef þú getr -:",
+        "hvars þú böl kannt,",
+        "kveð þú þér bölvi at",
+        "ok gef-at þínum fjándum frið."
+      ],
+      "old_norse_gering": [
+        "Rǫ́þumk þér, Loddfáfnir! en þú rǫ́þ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "hvars bǫl kannt, kveþu þat bǫlvi at",
+        "ok gefat fiǫndum friþ."
+      ],
+      "english": {
+        "plain": [
+          "I counsel you, Loddfáfnir,",
+          "and you should take the counsel;",
+          "you'll profit if you learn it,",
+          "it will do you good if you keep it:",
+          "wherever you know of evil,",
+          "call it evil,",
+          "and give your enemies no peace."
+        ],
+        "bellows": [
+          "I rede thee, Loddfafnir! and hear thou my rede—",
+          "Profit thou hast if thou hearest,",
+          "Great thy gain if thou learnest:",
+          "If evil thou knowest, as evil proclaim it,",
+          "And make no friendship with foes."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "courage",
+      "checked": true
+    },
+    {
+      "id": "havamal-132",
+      "numbering": {
+        "jonsson": 132,
+        "bellows": 132
+      },
+      "old_norse": [
+        "Ráðumk þér, Loddfáfnir,",
+        "en þú ráð nemir, -",
+        "njóta mundu, ef þú nemr,",
+        "þér munu góð, ef þú getr -:",
+        "at háði né hlátri",
+        "hafðu aldregi",
+        "gest né ganganda."
+      ],
+      "old_norse_gering": [
+        "Rǫ́þumk þér, Loddfáfnir! en þú rǫ́þ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "at háþi né hlátri hafþu aldrigi",
+        "gest né ganganda;"
+      ],
+      "english": {
+        "plain": [
+          "I counsel you, Loddfáfnir,",
+          "and you should take the counsel;",
+          "you'll profit if you learn it,",
+          "it will do you good if you keep it:",
+          "with scorn or laughter",
+          "never treat",
+          "a guest or a traveler."
+        ],
+        "bellows": [
+          "I rede thee, Loddfafnir! and hear thou my rede—",
+          "Profit thou hast if thou hearest,",
+          "Great thy gain if thou learnest:",
+          "Scorn or mocking ne’er shalt thou make",
+          "Of a guest or a journey-goer."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "hospitality",
+      "checked": true
+    },
+    {
+      "id": "havamal-133",
+      "numbering": {
+        "jonsson": 133,
+        "bellows": 133
+      },
+      "old_norse": [
+        "Oft vitu ógörla,",
+        "þeir er sitja inni fyrir,",
+        "hvers þeir ro kyns, er koma;",
+        "er-at maðr svá góðr",
+        "at galli né fylgi,",
+        "né svá illr, at einugi dugi."
+      ],
+      "old_norse_gering": [
+        "opt vitu ógǫrla þeirs sitja inni fyrir,",
+        "hvers þeir'u kyns es koma.",
+        "[Esat maþr svá góþr, at galli né fylgi,",
+        "né svá illr, at einugi dugi.]"
+      ],
+      "english": {
+        "plain": [
+          "Often they don't rightly know,",
+          "those who sit inside,",
+          "what sort of people have come in.",
+          "No one is so good",
+          "that he has no fault,",
+          "or so bad that he is good for nothing."
+        ],
+        "bellows": [
+          "Oft scarcely he knows who sits in the house",
+          "What kind is the man who comes;",
+          "None so good is found that faults he has not,",
+          "Nor so wicked that nought he is worth."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "wisdom",
+      "checked": true
+    },
+    {
+      "id": "havamal-134",
+      "numbering": {
+        "jonsson": 134,
+        "bellows": 134
+      },
+      "old_norse": [
+        "Ráðumk þér, Loddfáfnir,",
+        "en þú ráð nemir, -",
+        "njóta mundu, ef þú nemr,",
+        "þér munu góð, ef þú getr -:",
+        "at hárum þul",
+        "hlæ þú aldregi,",
+        "oft er gótt, þat er gamlir kveða;",
+        "oft ór skörpum belg",
+        "skilin orð koma",
+        "þeim er hangir með hám",
+        "ok skollir með skrám",
+        "ok váfir með vílmögum."
+      ],
+      "old_norse_gering": [
+        "Rǫ́þumk þér, Loddfáfnir! en þú rǫ́þ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "at hǫ́rum þul hlæþu aldrigi,",
+        "opt's gott þats gamlir kveþa;",
+        "opt ór skǫrpum belg skilin orþ koma",
+        "þeims hangir meþ hǫ́m",
+        "ok skollir meþ skrǫ́m",
+        "ok váfir meþ vilmǫgum."
+      ],
+      "english": {
+        "plain": [
+          "I counsel you, Loddfáfnir,",
+          "and you should take the counsel;",
+          "you'll profit if you learn it,",
+          "it will do you good if you keep it:",
+          "at a gray-haired speaker",
+          "never laugh;",
+          "what the old say is often good;",
+          "often from a wrinkled skin",
+          "come words of good judgment,",
+          "from one who hangs among the hides",
+          "and dangles with the skins",
+          "and sways among the wretched."
+        ],
+        "bellows": [
+          "I rede thee, Loddfafnir! and hear thou my rede—",
+          "Profit thou hast if thou hearest,",
+          "Great thy gain if thou learnest:",
+          "Scorn not ever the gray-haired singer,",
+          "Oft do the old speak good;",
+          "(Oft from shrivelled skin come skillful counsels,",
+          "Though it hang with the hides,",
+          "And flap with the pelts,",
+          "And is blown with the bellies.)"
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "wisdom",
+      "checked": true
+    },
+    {
+      "id": "havamal-135",
+      "numbering": {
+        "jonsson": 135,
+        "bellows": 135
+      },
+      "old_norse": [
+        "Ráðumk þér, Loddfáfnir,",
+        "en þú ráð nemir, -",
+        "njóta mundu, ef þú nemr,",
+        "þér munu góð, ef þú getr -:",
+        "gest þú né geyja",
+        "né á grind hrekir;",
+        "get þú váluðum vel."
+      ],
+      "old_norse_gering": [
+        "Rǫ́þumk þér, Loddfáfnir! en þú rǫ́þ nemir,",
+        "njóta mundu, ef nemr,",
+        "þér munu góþ, ef getr:",
+        "gest né geyja ne á grind hrøkkvir,",
+        "get þú vǫ́luþum vel."
+      ],
+      "english": {
+        "plain": [
+          "I counsel you, Loddfáfnir,",
+          "and you should take the counsel;",
+          "you'll profit if you learn it,",
+          "it will do you good if you keep it:",
+          "don't bark at a guest",
+          "or drive him from the gate;",
+          "treat the poor well."
+        ],
+        "bellows": [
+          "I rede thee, Loddfafnir! and hear thou my rede—",
+          "Profit thou hast if thou hearest,",
+          "Great thy gain if thou learnest:",
+          "Curse not thy guest, nor show him thy gate,",
+          "Deal well with a man in want."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "hospitality",
+      "checked": true
+    },
+    {
+      "id": "havamal-145",
+      "numbering": {
+        "jonsson": 145,
+        "bellows": 146
+      },
+      "old_norse": [
+        "Betra er óbeðit",
+        "en sé ofblótit,",
+        "ey sér til gildis gjöf;",
+        "betra er ósent",
+        "en sé ofsóit.",
+        "Svá Þundr of reist",
+        "fyr þjóða rök,",
+        "þar hann upp of reis,",
+        "er hann aftr of kom."
+      ],
+      "old_norse_gering": [
+        "Betra's óbeþit an sé ofblótit,",
+        "ey sér til gildis gjǫf;",
+        "betra's ósent an sé ofsoït",
+        "Svá Þundr of reist fyr þjóþa røk,",
+        "þar hann upp of reis, es hann aptr of kvam."
+      ],
+      "english": {
+        "plain": [
+          "Better not asked",
+          "than offered too much;",
+          "a gift always looks for a return.",
+          "Better not sent",
+          "than too much destroyed.",
+          "So Thund carved it",
+          "before the story of nations,",
+          "where he rose up,",
+          "when he came back."
+        ],
+        "bellows": [
+          "Better no prayer than too big an offering,",
+          "By thy getting measure thy gift;",
+          "Better is none than too big a sacrifice,",
+          "So Thund of old wrote ere man’s race began,",
+          "Where he rose on high when home he came."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "giving",
+      "checked": true
     }
   ]
 }

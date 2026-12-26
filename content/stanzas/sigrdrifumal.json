@@ -1,11 +1,29 @@
 {
   "poem": "Sigrdrífumál",
-  "translation": {
-    "translator": "Henry Adams Bellows",
-    "title": "The Poetic Edda",
-    "year": 1923,
-    "rights": "Public domain in the USA",
-    "source": "https://sacred-texts.com/neu/poe/poe25.htm"
+  "editions": {
+    "old_norse": {
+      "editor": "Guðni Jónsson",
+      "source": "https://heimskringla.no",
+      "rights": "Medieval text. Editor's rights in this edition not cleared: clear it before release, or use old_norse_gering"
+    },
+    "old_norse_gering": {
+      "editor": "Karl Hildebrand and Hugo Gering",
+      "title": "Die Lieder der älteren Edda",
+      "source": "https://github.com/fjarri/poetic_edda",
+      "rights": "Editors died in 1875 and 1925: public domain by age. Long vowels changed from macrons to accents"
+    },
+    "bellows": {
+      "translator": "Henry Adams Bellows",
+      "title": "The Poetic Edda",
+      "year": 1923,
+      "source": "https://www.gutenberg.org/ebooks/73533",
+      "rights": "Public domain in the USA"
+    },
+    "plain": {
+      "translator": "Arinn draft",
+      "rights": "Folkshaven's own",
+      "reviewed": false
+    }
   },
   "stanzas": [
     {
@@ -14,17 +32,6 @@
         "bellows": 2,
         "jonsson": 3
       },
-      "text": [
-        "Hail, day! Hail, sons of day!",
-        "And night and her daughter now!",
-        "Look on us here with loving eyes,",
-        "That waiting we victory win."
-      ],
-      "label": "attested",
-      "use": [
-        "morning"
-      ],
-      "checked": true,
       "old_norse": [
         "Heill dagr!",
         "Heilir dags synir!",
@@ -32,7 +39,34 @@
         "Óreiðum augum",
         "lítið okkr þinig",
         "ok gefið sitjöndum sigr!"
-      ]
+      ],
+      "old_norse_gering": [
+        "Heill dagr! heilir dags synir!",
+        "heil nǫ́tt ok nipt!",
+        "óreiþum augum lítiþ okkr þinig",
+        "ok gefiþ sitjǫndum sigr!"
+      ],
+      "english": {
+        "plain": [
+          "Hail, day!",
+          "Hail, sons of day!",
+          "Hail, night and her kinswoman!",
+          "With kindly eyes",
+          "look here on us two",
+          "and give victory to us who sit here!"
+        ],
+        "bellows": [
+          "Hail, day! Hail, sons of day!",
+          "And night and her daughter now!",
+          "Look on us here with loving eyes,",
+          "That waiting we victory win."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "morning"
+      ],
+      "checked": true
     },
     {
       "id": "sigrdrifumal-hail-gods",
@@ -40,18 +74,6 @@
         "bellows": 3,
         "jonsson": 4
       },
-      "text": [
-        "Hail to the gods! Ye goddesses, hail,",
-        "And all the generous earth!",
-        "Give to us wisdom and goodly speech,",
-        "And healing hands, life-long."
-      ],
-      "label": "attested",
-      "use": [
-        "morning",
-        "feast"
-      ],
-      "checked": true,
       "old_norse": [
         "Heilir æsir!",
         "Heilar ásynjur!",
@@ -60,13 +82,35 @@
         "gefið okkr mærum tveim",
         "ok læknishendr, meðan lifum."
       ],
-      "notes": "'okkr mærum tveim' is dual: 'to us two, renowned'. The prayer was spoken for two people. Bellows leaves this out."
+      "old_norse_gering": [
+        "Heilir æsir! heilar ásynjur!",
+        "heil sja en fjǫlnýta fold!",
+        "mál ok mannvit gefiþ okkr mærum tveim",
+        "ok læknishendr, meþan lifum!"
+      ],
+      "english": {
+        "plain": [
+          "Hail, gods!",
+          "Hail, goddesses!",
+          "Hail to this bountiful earth!",
+          "Speech and good sense",
+          "give to us two, renowned,",
+          "and healing hands, while we live."
+        ],
+        "bellows": [
+          "Hail to the gods! Ye goddesses, hail,",
+          "And all the generous earth!",
+          "Give to us wisdom and goodly speech,",
+          "And healing hands, life-long."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "morning",
+        "feast"
+      ],
+      "notes": "'okkr mærum tveim' is dual: 'to us two, renowned'. The prayer was spoken for two people. Bellows leaves this out.",
+      "checked": true
     }
-  ],
-  "old_norse_edition": {
-    "editor": "Guðni Jónsson",
-    "source": "https://heimskringla.no",
-    "credit": "Heimskringla.no",
-    "rights": "Medieval text. Editor's rights in this edition not cleared: clear it or switch to an older edition before release"
-  }
+  ]
 }

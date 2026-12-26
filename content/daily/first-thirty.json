@@ -1,0 +1,396 @@
+{
+  "set": "First thirty",
+  "note": "Mike approves each verse before it ships. The context lines and deeds are Arinn's own words, not from the sources.",
+  "days": [
+    {
+      "day": 1,
+      "stanza": "havamal-10",
+      "theme": "Wisdom",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "The poem's travelers carry everything they own. Good sense is the one thing that weighs nothing and can't be stolen.",
+      "deed": "Before you spend money on a problem today, spend five minutes thinking about it.",
+      "approved": false,
+      "audio": "audio/practice/verses/day01-n.mp3"
+    },
+    {
+      "day": 2,
+      "stanza": "havamal-3",
+      "theme": "Hospitality",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "The first duty of a host is to see what the guest needs, before asking who he is.",
+      "deed": "Notice what someone needs today before they ask.",
+      "approved": false,
+      "audio": "audio/practice/verses/day02-n.mp3"
+    },
+    {
+      "day": 3,
+      "stanza": "havamal-44",
+      "theme": "Friendship",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Friendship here is something you do: talk, give, visit.",
+      "deed": "Call or visit one friend, for no reason at all.",
+      "approved": false,
+      "audio": "audio/practice/verses/day03-n.mp3"
+    },
+    {
+      "day": 4,
+      "stanza": "havamal-58",
+      "theme": "Work and home",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "This is a raider's proverb, and it doesn't hide it. We keep it for the wolf.",
+      "deed": "Do the hardest thing first.",
+      "approved": false,
+      "audio": "audio/practice/verses/day04-n.mp3"
+    },
+    {
+      "day": 5,
+      "stanza": "havamal-23",
+      "theme": "Wisdom",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "A thousand-year-old description of worry at 3 a.m.",
+      "deed": "Write down what's on your mind tonight, then leave it on the table.",
+      "approved": false,
+      "audio": "audio/practice/verses/day05-n.mp3"
+    },
+    {
+      "day": 6,
+      "stanza": "havamal-52",
+      "theme": "Giving",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "The cup is tilted because it's nearly empty. He shared the last of it.",
+      "deed": "Share something small, today, while you have it.",
+      "approved": false,
+      "audio": "audio/practice/verses/day06-n.mp3"
+    },
+    {
+      "day": 7,
+      "stanza": "havamal-36",
+      "theme": "Work and home",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Independence matters here, and size doesn't.",
+      "deed": "Mend or clean one thing in your home.",
+      "approved": false,
+      "audio": "audio/practice/verses/day07-n.mp3"
+    },
+    {
+      "day": 8,
+      "stanza": "havamal-48",
+      "theme": "Courage",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Generosity and courage come as a pair. So do fear and stinginess.",
+      "deed": "Give something away before you can talk yourself out of it.",
+      "approved": false,
+      "audio": "audio/practice/verses/day08-n.mp3"
+    },
+    {
+      "day": 9,
+      "stanza": "havamal-7",
+      "theme": "Hospitality",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "A guest has duties too. The first one is to pay attention.",
+      "deed": "In one conversation today, listen all the way to the end.",
+      "approved": false,
+      "audio": "audio/practice/verses/day09-n.mp3"
+    },
+    {
+      "day": 10,
+      "stanza": "havamal-41",
+      "theme": "Friendship",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "A gift you wear reminds you of the giver every day.",
+      "deed": "Use something a friend gave you, and tell them so.",
+      "approved": false,
+      "audio": "audio/practice/verses/day10-n.mp3"
+    },
+    {
+      "day": 11,
+      "stanza": "havamal-133",
+      "theme": "Wisdom",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Said at the door, about strangers.",
+      "deed": "Find one good thing in someone who annoys you.",
+      "approved": false,
+      "audio": "audio/practice/verses/day11-n.mp3"
+    },
+    {
+      "day": 12,
+      "stanza": "havamal-15",
+      "theme": "Courage",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "The last three lines are about as close as the poem comes to a rule of life.",
+      "deed": "Be cheerful on purpose for one hour.",
+      "approved": false,
+      "audio": "audio/practice/verses/day12-n.mp3"
+    },
+    {
+      "day": 13,
+      "stanza": "havamal-119",
+      "theme": "Friendship",
+      "card_lines": [
+        5,
+        10
+      ],
+      "context": "Friendships don't usually end. They grow over.",
+      "deed": "Write to someone you haven't spoken to in a year.",
+      "approved": false,
+      "audio": "audio/practice/verses/day13-n.mp3"
+    },
+    {
+      "day": 14,
+      "stanza": "havamal-19",
+      "theme": "Moderation",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Neither refusing the horn nor hoarding it. And nobody minds if you leave early.",
+      "deed": "Say half as much as you want to in one meeting or argument.",
+      "approved": false,
+      "audio": "audio/practice/verses/day14-n.mp3"
+    },
+    {
+      "day": 15,
+      "stanza": "havamal-71",
+      "theme": "Work and home",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Everyone alive has something to do. The burning is a funeral pyre.",
+      "deed": "Do one thing you've been telling yourself you can't.",
+      "approved": false,
+      "audio": "audio/practice/verses/day15-n.mp3"
+    },
+    {
+      "day": 16,
+      "stanza": "havamal-132",
+      "theme": "Hospitality",
+      "card_lines": [
+        5,
+        7
+      ],
+      "context": "The road was dangerous. A traveler was at the mercy of the house.",
+      "deed": "Be patient with a stranger who is lost, slow or new.",
+      "approved": false,
+      "audio": "audio/practice/verses/day16-n.mp3"
+    },
+    {
+      "day": 17,
+      "stanza": "havamal-42",
+      "theme": "Friendship",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "The source of our evening words, gjöf við gjöf. The last line is a warning: this rule runs both ways.",
+      "deed": "Return a kindness you've been meaning to return.",
+      "approved": false,
+      "audio": "audio/practice/verses/day17-n.mp3"
+    },
+    {
+      "day": 18,
+      "stanza": "havamal-64",
+      "theme": "Moderation",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "There is always somebody tougher in the next hall.",
+      "deed": "Where you hold the upper hand today, go easy.",
+      "approved": false,
+      "audio": "audio/practice/verses/day18-n.mp3"
+    },
+    {
+      "day": 19,
+      "stanza": "havamal-134",
+      "theme": "Wisdom",
+      "card_lines": [
+        5,
+        9
+      ],
+      "context": "The full stanza ends with an odd picture of hides hanging up to dry. Scholars still argue over it.",
+      "deed": "Ask someone older than you a real question.",
+      "approved": false,
+      "audio": "audio/practice/verses/day19-n.mp3"
+    },
+    {
+      "day": 20,
+      "stanza": "havamal-16",
+      "theme": "Courage",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Avoiding every risk doesn't get you out of dying.",
+      "deed": "Have the conversation you've been avoiding.",
+      "approved": false,
+      "audio": "audio/practice/verses/day20-n.mp3"
+    },
+    {
+      "day": 21,
+      "stanza": "havamal-47",
+      "theme": "Friendship",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "The last line is one of the nine hearth phrases: maðr er manns gaman.",
+      "deed": "Eat one meal today with somebody.",
+      "approved": false,
+      "audio": "audio/practice/verses/day21-n.mp3"
+    },
+    {
+      "day": 22,
+      "stanza": "havamal-127",
+      "theme": "Courage",
+      "card_lines": [
+        5,
+        7
+      ],
+      "context": "Naming a wrong comes first. The poem is also blunt about enemies, as its world was.",
+      "deed": "Say plainly, and calmly, that something is wrong.",
+      "approved": false,
+      "audio": "audio/practice/verses/day22-n.mp3"
+    },
+    {
+      "day": 23,
+      "stanza": "havamal-135",
+      "theme": "Hospitality",
+      "card_lines": [
+        5,
+        7
+      ],
+      "context": "“Bark” is literal: the verb is the one used for dogs.",
+      "deed": "Give something to someone who has less, without making them ask.",
+      "approved": false,
+      "audio": "audio/practice/verses/day23-n.mp3"
+    },
+    {
+      "day": 24,
+      "stanza": "havamal-34",
+      "theme": "Friendship",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Distance is mostly a matter of how much you want to go.",
+      "deed": "Plan a visit to someone who lives far away.",
+      "approved": false,
+      "audio": "audio/practice/verses/day24-n.mp3"
+    },
+    {
+      "day": 25,
+      "stanza": "havamal-68",
+      "theme": "Joy",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "A short list of what matters: warmth, light, health, honor. No gold on it.",
+      "deed": "Stand in the sun for a minute, even in winter.",
+      "approved": false,
+      "audio": "audio/practice/verses/day25-n.mp3"
+    },
+    {
+      "day": 26,
+      "stanza": "havamal-57",
+      "theme": "Wisdom",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Wisdom spreads the way fire does, by contact.",
+      "deed": "Teach somebody one thing you know.",
+      "approved": false,
+      "audio": "audio/practice/verses/day26-n.mp3"
+    },
+    {
+      "day": 27,
+      "stanza": "havamal-78",
+      "theme": "Moderation",
+      "card_lines": [
+        1,
+        6
+      ],
+      "context": "Nothing else is known of Fitjung's sons, which rather proves the point.",
+      "deed": "Give thanks for one thing money didn't buy.",
+      "approved": false,
+      "audio": "audio/practice/verses/day27-n.mp3"
+    },
+    {
+      "day": 28,
+      "stanza": "havamal-121",
+      "theme": "Friendship",
+      "card_lines": [
+        5,
+        10
+      ],
+      "context": "The poem treats loneliness as a danger, as real as hunger.",
+      "deed": "Tell someone you trust how you actually are.",
+      "approved": false,
+      "audio": "audio/practice/verses/day28-n.mp3"
+    },
+    {
+      "day": 29,
+      "stanza": "havamal-145",
+      "theme": "Giving",
+      "card_lines": [
+        1,
+        5
+      ],
+      "context": "About sacrifice: the gods aren't bought with excess. Thund is a name of Odin.",
+      "deed": "Give the size of gift you can give again tomorrow.",
+      "approved": false,
+      "audio": "audio/practice/verses/day29-n.mp3"
+    },
+    {
+      "day": 30,
+      "stanza": "voluspa-59",
+      "theme": "Renewal",
+      "card_lines": [
+        1,
+        8
+      ],
+      "context": "The seeress, after Ragnarök. The gods knew they would lose, and still the world comes back green.",
+      "deed": "Start again on something you gave up.",
+      "approved": false,
+      "audio": "audio/practice/verses/day30-n.mp3"
+    }
+  ]
+}

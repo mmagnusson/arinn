@@ -13,7 +13,7 @@
 
 | Decision | Leaning | Needed by |
 |---|---|---|
-| Old Norse edition | Now Guðni Jónsson's, from Heimskringla.no. Clear it, or move to an older edition | Phase 1 invitations |
+| Old Norse edition | Guðni Jónsson's for reading and audio. Hildebrand and Gering's, public domain by age, is stored beside it as the fallback. Clear the first or publish the second | Phase 1 invitations |
 | Name | Arinn for now; needs a trademark and store search | Phase 1 invitations |
 | Feast reckoning | Ask each user, with no silent default | Phase 1 |
 | Which powers are included | All that are attested; each household chooses whom it hails | Phase 1 |

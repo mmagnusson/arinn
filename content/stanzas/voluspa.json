@@ -1,0 +1,77 @@
+{
+  "poem": "Völuspá",
+  "editions": {
+    "old_norse": {
+      "editor": "Guðni Jónsson",
+      "source": "https://heimskringla.no",
+      "rights": "Medieval text. Editor's rights in this edition not cleared: clear it before release, or use old_norse_gering"
+    },
+    "old_norse_gering": {
+      "editor": "Karl Hildebrand and Hugo Gering",
+      "title": "Die Lieder der älteren Edda",
+      "source": "https://github.com/fjarri/poetic_edda",
+      "rights": "Editors died in 1875 and 1925: public domain by age. Long vowels changed from macrons to accents"
+    },
+    "bellows": {
+      "translator": "Henry Adams Bellows",
+      "title": "The Poetic Edda",
+      "year": 1923,
+      "source": "https://www.gutenberg.org/ebooks/73533",
+      "rights": "Public domain in the USA"
+    },
+    "plain": {
+      "translator": "Arinn draft",
+      "rights": "Folkshaven's own",
+      "reviewed": false
+    }
+  },
+  "stanzas": [
+    {
+      "id": "voluspa-59",
+      "numbering": {
+        "jonsson": 59,
+        "bellows": 59
+      },
+      "old_norse": [
+        "Sér hon upp koma",
+        "öðru sinni",
+        "jörð ór ægi",
+        "iðjagræna;",
+        "falla forsar,",
+        "flýgr örn yfir,",
+        "sá er á fjalli",
+        "fiska veiðir."
+      ],
+      "old_norse_gering": [
+        "Sék upp koma ǫþru sinni",
+        "jǫrþ ór ægi iþjagrœna;",
+        "falla forsar, flýgr ǫrn yfir,",
+        "sás á fjalli fiska veiþir."
+      ],
+      "english": {
+        "plain": [
+          "She sees rising",
+          "a second time",
+          "the earth out of the sea,",
+          "green once more;",
+          "waterfalls tumble,",
+          "an eagle flies over,",
+          "the one that on the mountain",
+          "hunts for fish."
+        ],
+        "bellows": [
+          "Now do I see the earth anew",
+          "Rise all green from the waves again;",
+          "The cataracts fall, and the eagle flies,",
+          "And fish he catches beneath the cliffs."
+        ]
+      },
+      "label": "attested",
+      "use": [
+        "daily"
+      ],
+      "theme": "renewal",
+      "checked": true
+    }
+  ]
+}
