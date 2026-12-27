@@ -33,7 +33,7 @@ critique it while Phase 0 runs. Ticked means built, not approved: all the writin
 - [ ] Tap any line or word to hear it, at normal or slow speed (done for the rites, the nine phrases and the daily verses; most full-poem stanzas have no recording)
 - [ ] Human recordings of the rite and the nine hearth phrases
 - [x] Daily rite, morning and evening
-- [ ] Verse of the day with context (90 to start; 90 drafted, waiting for Mike's review)
+- [x] Verse of the day with context (first 90, approved by Mike 2026-12-26)
 - [x] Feast calendar with a choice of reckoning
 - [x] Lore reader and search
 - [x] Blót builder

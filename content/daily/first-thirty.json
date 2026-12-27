@@ -207,7 +207,7 @@
       ],
       "context": "The road was dangerous. A traveler was at the mercy of the house.",
       "deed": "Be patient with a stranger who is lost, slow or new.",
-      "approved": false,
+      "approved": true,
       "audio": "audio/practice/verses/day16-n.mp3"
     },
     {
@@ -220,7 +220,7 @@
       ],
       "context": "The source of our evening words, gjöf við gjöf. The last line is a warning: this rule runs both ways.",
       "deed": "Return a kindness you've been meaning to return.",
-      "approved": false,
+      "approved": true,
       "audio": "audio/practice/verses/day17-n.mp3"
     },
     {
@@ -233,7 +233,7 @@
       ],
       "context": "There is always somebody tougher in the next hall.",
       "deed": "Where you hold the upper hand today, go easy.",
-      "approved": false,
+      "approved": true,
       "audio": "audio/practice/verses/day18-n.mp3"
     },
     {
@@ -246,7 +246,7 @@
       ],
       "context": "The full stanza ends with an odd picture of hides hanging up to dry. Scholars still argue over it.",
       "deed": "Ask someone older than you a real question.",
-      "approved": false,
+      "approved": true,
       "audio": "audio/practice/verses/day19-n.mp3"
     },
     {
@@ -259,7 +259,7 @@
       ],
       "context": "Avoiding every risk doesn't get you out of dying.",
       "deed": "Have the conversation you've been avoiding.",
-      "approved": false,
+      "approved": true,
       "audio": "audio/practice/verses/day20-n.mp3"
     },
     {
@@ -272,7 +272,7 @@
       ],
       "context": "The last line is one of the nine hearth phrases: maðr er manns gaman.",
       "deed": "Eat one meal today with somebody.",
-      "approved": false,
+      "approved": true,
       "audio": "audio/practice/verses/day21-n.mp3"
     },
     {
@@ -285,7 +285,7 @@
       ],
       "context": "Naming a wrong comes first. The poem is also blunt about enemies, as its world was.",
       "deed": "Say plainly, and calmly, that something is wrong.",
-      "approved": false,
+      "approved": true,
       "audio": "audio/practice/verses/day22-n.mp3"
     },
     {
@@ -298,7 +298,7 @@
       ],
       "context": "“Bark” is literal: the verb is the one used for dogs.",
       "deed": "Give something to someone who has less, without making them ask.",
-      "approved": false,
+      "approved": true,
       "audio": "audio/practice/verses/day23-n.mp3"
     },
     {
@@ -311,7 +311,7 @@
       ],
       "context": "Distance is mostly a matter of how much you want to go.",
       "deed": "Plan a visit to someone who lives far away.",
-      "approved": false,
+      "approved": true,
       "audio": "audio/practice/verses/day24-n.mp3"
     },
     {
@@ -324,7 +324,7 @@
       ],
       "context": "A short list of what matters: warmth, light, health, honor. No gold on it.",
       "deed": "Stand in the sun for a minute, even in winter.",
-      "approved": false,
+      "approved": true,
       "audio": "audio/practice/verses/day25-n.mp3"
     },
     {
@@ -337,7 +337,7 @@
       ],
       "context": "Wisdom spreads the way fire does, by contact.",
       "deed": "Teach somebody one thing you know.",
-      "approved": false,
+      "approved": true,
       "audio": "audio/practice/verses/day26-n.mp3"
     },
     {
@@ -350,7 +350,7 @@
       ],
       "context": "Nothing else is known of Fitjung's sons, which rather proves the point.",
       "deed": "Give thanks for one thing money didn't buy.",
-      "approved": false,
+      "approved": true,
       "audio": "audio/practice/verses/day27-n.mp3"
     },
     {
@@ -363,7 +363,7 @@
       ],
       "context": "The poem treats loneliness as a danger, as real as hunger.",
       "deed": "Tell someone you trust how you actually are.",
-      "approved": false,
+      "approved": true,
       "audio": "audio/practice/verses/day28-n.mp3"
     },
     {
@@ -376,7 +376,7 @@
       ],
       "context": "About sacrifice: the gods aren't bought with excess. Thund is a name of Odin.",
       "deed": "Give the size of gift you can give again tomorrow.",
-      "approved": false,
+      "approved": true,
       "audio": "audio/practice/verses/day29-n.mp3"
     },
     {
@@ -389,7 +389,7 @@
       ],
       "context": "The seeress, after Ragnarök. The gods knew they would lose, and still the world comes back green.",
       "deed": "Start again on something you gave up.",
-      "approved": false,
+      "approved": true,
       "audio": "audio/practice/verses/day30-n.mp3"
     }
   ]
