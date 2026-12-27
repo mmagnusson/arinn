@@ -21,3 +21,13 @@
 | Which powers are included | All that are attested; each household chooses whom it hails | Phase 1 |
 | Publisher | Folkshaven, once its nonprofit paperwork supports it | Phase 2 |
 | Open source | Yes for code, which also makes iOS builds free. Folkshaven's own rites keep their own terms | Phase 2 |
+
+## Hosting (2026-12-26)
+
+Mike asked for the app on his Cloudflare account, free plan, where only he can see it.
+
+- Cloudflare builds this repo (`npm run build`, then `npx wrangler deploy`) as a Worker named `arinn`.
+- First lock: Cloudflare Access, set by Mike in the dashboard.
+- Second lock: `worker/index.js` checks each sign-in's signature, app and email. With `TEAM` or `AUD` blank in
+  `wrangler.jsonc`, it refuses everyone. `scripts/check-lock.mjs` runs on every build and tries 15 ways past it.
+- It stays locked until the rights to the Old Norse edition are settled.

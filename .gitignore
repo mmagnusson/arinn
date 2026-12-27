@@ -29,3 +29,7 @@ Thumbs.db
 # Downloaded voice models
 tools/voice/vits-piper-*/
 *.onnx
+
+# Cloudflare local files
+.wrangler/
+.dev.vars*

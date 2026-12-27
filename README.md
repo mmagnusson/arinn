@@ -10,6 +10,7 @@ Status: see [STATUS.md](STATUS.md). Plan: see [PLAN.md](PLAN.md).
 ## What's here
 
 - `src/` — the app: React, Vite and TypeScript, no server and no account
+- `worker/`, `wrangler.jsonc` — hosting on Cloudflare, locked to one email
 - `content/lore/` — feasts, powers, answers, nine nights, glosses and runes, every claim labeled
 - `content/poems/` — 16 complete Eddic poems in Old Norse and English
 - `content/rites/` — rites, as text people can read aloud

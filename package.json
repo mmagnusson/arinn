@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "check": "node scripts/check-content.mjs && tsc --noEmit",
+    "check": "node scripts/check-content.mjs && node scripts/check-lock.mjs && tsc --noEmit",
     "build": "npm run check && vite build",
     "build:pack": "npm run check && vite build --mode pack --outDir dist-pack && node scripts/pack-audio.mjs dist-pack",
     "preview": "vite preview"

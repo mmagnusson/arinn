@@ -61,4 +61,10 @@ function App() {
   return <>{view()}{!full && <nav aria-label="Main">{TABS.map(([k, t]) => <button type="button" key={k} aria-current={(PARENT[a] ?? a) === k ? 'page' : undefined} onClick={() => go(k)}>{icons[k]}<span>{t}</span></button>)}</nav>}<Notes /></>
 }
 createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>)
-if (import.meta.env.PROD && 'serviceWorker' in navigator && /\.pages\.dev$|^localhost$|^127\./.test(location.hostname)) navigator.serviceWorker.register('./sw.js').catch(() => {})
+// The test link in Claude can't keep an offline copy, so only the hosted app does.
+if (import.meta.env.PROD && import.meta.env.MODE !== 'pack' && 'serviceWorker' in navigator) {
+  // "?new" means the reader just asked for the latest version: reload once it has been saved.
+  const fresh = location.search === '?new'
+  if (fresh) { history.replaceState(null, '', './'); navigator.serviceWorker.addEventListener('controllerchange', () => location.reload(), { once: true }) }
+  navigator.serviceWorker.register('./sw.js').then(r => { if (fresh) return r.update() }).catch(() => {})
+}

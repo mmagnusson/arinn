@@ -16,7 +16,7 @@ self.addEventListener('fetch',e=>{if(e.request.method==='GET'&&new URL(e.request
 
 export default defineConfig({
   base: './',
-  plugins: [react(), offline(), { name: 'plain-tags', enforce: 'post', transformIndexHtml: h => h.replace(/ crossorigin/g, '') }],
+  plugins: [react(), offline(), { name: 'plain-tags', enforce: 'post', transformIndexHtml: h => h.replace(/ crossorigin(?=[ >])/g, '') }],
   build: {
     assetsInlineLimit: 0,
     modulePreload: false,
