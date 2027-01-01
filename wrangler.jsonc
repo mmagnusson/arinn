@@ -8,5 +8,5 @@
   "preview_urls": false,
   "assets": { "directory": "./dist", "binding": "ASSETS", "run_worker_first": true },
   // TEAM and AUD are names, not secrets. While either is blank, the app refuses everyone.
-  "vars": { "TEAM": "", "AUD": "", "EMAIL": "mike@moonside.solutions" }
+  "vars": { "TEAM": "mike-bc1.cloudflareaccess.com", "AUD": "4ccf1c4b64dc861905487804afa7596fddd720526372a3f1489f6b16d31b18ba", "EMAIL": "mike@moonside.solutions" }
 }

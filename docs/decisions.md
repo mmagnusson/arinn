@@ -30,4 +30,6 @@ Mike asked for the app on his Cloudflare account, free plan, where only he can s
 - First lock: Cloudflare Access, set by Mike in the dashboard.
 - Second lock: `worker/index.js` checks each sign-in's signature, app and email. With `TEAM` or `AUD` blank in
   `wrangler.jsonc`, it refuses everyone. `scripts/check-lock.mjs` runs on every build and tries 15 ways past it.
+- Connected 2027-01-01 at https://arinn.mike-bc1.workers.dev/. `TEAM` and `AUD` came from its sign-in page. If Access is
+  ever turned off and on again, `AUD` may change, and the app says "Arinn is locked." until it's updated here.
 - It stays locked until the rights to the Old Norse edition are settled.

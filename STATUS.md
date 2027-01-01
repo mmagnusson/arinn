@@ -6,14 +6,14 @@ state: active
 phase: "Phase 0: Prove the rite"
 progress: 0/6
 progress_unit: steps
-next: Mike connects the repo to Cloudflare, turns on Access for the arinn Worker, and sends Claude the address
+next: Mike signs in at the app address and confirms it opens, then adds it to his home screen
 blocked_on:
-resume: Hosting is ready in the repo but refuses everyone until TEAM and AUD are filled in wrangler.jsonc; read them from the sign-in redirect once Mike sends the address (docs/decisions.md), then his app notes. All 90 daily verses were approved by Mike 2026-12-26.
+resume: Hosting is connected and both locks are set for Mike only (docs/decisions.md); once he confirms he can get in, take his app notes. All 90 daily verses were approved by Mike 2026-12-26.
 details: docs/decisions.md
 cadence: weekly
-url:
+url: https://arinn.mike-bc1.workers.dev/
 words:
-updated: 2026-12-26
+updated: 2027-01-01
 ---
 
 # Status notes
